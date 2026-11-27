@@ -201,6 +201,15 @@ article h4{font-size:18px;margin:26px 0 8px;color:var(--navy)}
 .warn p{margin:0 0 6px}
 footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:22px;text-align:center}
 
+.bankbox{margin:32px 0 36px;border:1px solid #f0dcd5;border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 6px 18px rgba(148,8,8,.05)}
+.bb-hd{background:var(--cream);padding:12px 20px;font-weight:900;color:var(--navy);border-bottom:1px solid #f3e1d6}
+.bb-row{display:grid;grid-template-columns:60px minmax(0,1fr);gap:14px;align-items:start;padding:16px 20px;border-bottom:1px dashed var(--line)}
+.cur{background:var(--brand);color:#fff;border-radius:8px;text-align:center;font-size:14px;font-weight:700;padding:5px 0;line-height:1.4}
+.bb-pills{display:flex;flex-wrap:wrap;gap:8px}
+.bb-pills i{font-style:normal;font-size:15px;font-weight:500;color:var(--navy);background:var(--cream);border:1px solid #f0dcd5;border-radius:999px;padding:3px 14px;line-height:1.6}
+.bb-note{padding:14px 20px 16px;font-size:14.5px;line-height:1.75;color:var(--muted);background:#fcfaf9}
+.bb-note b{display:block;color:var(--ink);margin-bottom:2px}
+@media (max-width:520px){.bb-row{grid-template-columns:52px minmax(0,1fr);gap:10px;padding:14px 16px}.bb-hd,.bb-note{padding-left:16px;padding-right:16px}.bb-pills i{font-size:14px;padding:2px 12px}}
 .tip.ok{background:var(--oksoft)}
 .tip.ok::before{color:var(--ok)}
 .lb{position:fixed;inset:0;background:rgba(20,16,15,.88);display:grid;place-items:center;z-index:50;padding:20px;cursor:zoom-out}
@@ -317,12 +326,12 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
       <li>入金帳戶最多可約定 3 個。</li>
       <li>出金帳戶可以和入金帳戶不同。</li>
     </ul>
-    <p style="margin-bottom:8px"><b>目前我們配合的銀行有：</b></p>
-    <div class="banks">
-      <span>台幣</span><div class="pills"><i>華南</i><i>國泰</i><i>中信</i><i>台新</i><i>台企銀</i></div>
-      <span>外幣</span><div class="pills"><i>華南</i><i>國泰</i><i>中信</i></div>
+    <div class="bankbox">
+      <div class="bb-hd">目前我們配合的銀行有：</div>
+      <div class="bb-row"><span class="cur">台幣</span><div class="bb-pills"><i>華南</i><i>國泰</i><i>中信</i><i>台新</i><i>台企銀</i></div></div>
+      <div class="bb-row"><span class="cur">外幣</span><div class="bb-pills"><i>華南</i><i>國泰</i><i>中信</i></div></div>
+      <div class="bb-note"><b>其他銀行（含郵局）也可以約定</b>差別在於非配合銀行轉帳入金時，銀行會收取跨行轉帳手續費；出金手續費則由我們吸收。</div>
     </div>
-    <p style="font-size:15.5px;color:#555">其他銀行（含郵局）也可以約定，差別在於非配合銀行轉帳入金時，銀行會收取跨行轉帳手續費；出金手續費則由我們吸收。</p>
     <div class="duo">
       <figure><img src="img/bank1.webp" alt="實體存摺拍攝範例" width="800" height="600" loading="lazy"><figcaption>實體存摺：保留完整姓名、帳號、分行</figcaption></figure>
       <figure><img src="img/bank2.webp" alt="數位存摺封面範例" width="800" height="600" loading="lazy"><figcaption>數位帳戶：輸出存摺封面後上傳</figcaption></figure>
