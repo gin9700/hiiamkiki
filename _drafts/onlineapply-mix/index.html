@@ -296,26 +296,27 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
     </div>
 
     <h4>基本資料這樣填</h4>
+    <div class="slider" data-prefix="b" data-count="5" data-caps="英文姓名|戶籍地址|開戶縣市、分公司|營業員姓名|買賣報告書、家庭年收入"></div>
     <ul class="dots-list">
       <li><b>英文姓名</b>：填中文姓名的羅馬拼音，不確定可參考信用卡或護照。</li>
       <li><b>戶籍地址</b>：務必與身分證背面一模一樣，包含鄰、里和樓層的寫法。</li>
       <li><b>買賣報告書寄送處</b>：不想收紙本對帳單，記得選「同意以電子方式交付」。</li>
       <li><b>家庭年收入</b>：因為包含自己，不能選低於個人年收入的選項。</li>
     </ul>
-    <div class="fill"><div class="hd">這三欄請照填</div>
+    <div class="fill"><div class="hd">這三欄請留意是否有正確</div>
       <dl>
-        <dt>開戶縣市</dt><dd>台北市</dd><dd class="c"><button type="button" data-copy="台北市">複製</button></dd>
-        <dt>開戶分公司</dt><dd>台北期貨總公司</dd><dd class="c"><button type="button" data-copy="台北期貨總公司">複製</button></dd>
+        <dt>開戶縣市</dt><dd>台北市</dd><dd class="c"></dd>
+        <dt>開戶分公司</dt><dd>台北期貨總公司</dd><dd class="c"></dd>
         <dt>營業員姓名</dt><dd>謝雯菁</dd><dd class="c"><button type="button" data-copy="謝雯菁">複製</button></dd>
       </dl>
     </div>
-    <div class="slider" data-prefix="b" data-count="5" data-caps="英文姓名|戶籍地址|開戶縣市、分公司|營業員姓名|買賣報告書、家庭年收入"></div>
 
     <h3 class="step" id="s2"><span class="n">2</span>財力證明</h3>
     <div class="tip" data-label="KiKi 小提醒">建議先勾選「不提供財力證明」。若之後需要調升額度，開戶完成後再與營業員聯繫，獨立處理會比較順利。</div>
     <div class="slider" data-prefix="c" data-count="2" data-caps="財力證明頁面|勾選不提供財力證明"></div>
 
     <h3 class="step" id="s3"><span class="n">3</span>約定帳戶</h3>
+    <div class="slider" data-prefix="d" data-count="4" data-caps="選擇台幣／外幣|入金帳戶最多 3 個|上傳存摺|出金帳戶"></div>
     <p>約定帳戶分為台幣與外幣，不需要約定外幣就不用點選。入金帳戶最多可約定 3 個；出金帳戶可以和入金帳戶不同。</p>
     <div class="banks">
       <span>台幣</span><div class="pills"><i>華南</i><i>國泰</i><i>中信</i><i>台新</i><i>台企銀</i></div>
@@ -326,7 +327,6 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
       <figure><img src="img/bank1.webp" alt="實體存摺拍攝範例" width="800" height="600" loading="lazy"><figcaption>實體存摺：保留完整姓名、帳號、分行</figcaption></figure>
       <figure><img src="img/bank2.webp" alt="數位存摺封面範例" width="800" height="600" loading="lazy"><figcaption>數位帳戶：輸出存摺封面後上傳</figcaption></figure>
     </div>
-    <div class="slider" data-prefix="d" data-count="4" data-caps="選擇台幣／外幣|入金帳戶最多 3 個|上傳存摺|出金帳戶"></div>
     <div class="tip" data-label="還沒有華南銀行帳戶？">可以線上申辦<a href="https://pfpa.hncb.com.tw/pfpaip/web/sny-account" target="_blank" rel="noopener">華南銀行 SnY 數位帳戶</a>，順便完成銀行開戶。</div>
 
     <h3 class="step" id="s4"><span class="n">4</span>交易認知</h3>
@@ -432,7 +432,6 @@ document.querySelectorAll('.slider').forEach(s => {
     if (caps[i - 1]) { const c = document.createElement('figcaption'); c.textContent = `${i}. ${caps[i - 1]}`; f.append(c); }
     track.append(f);
   }
-  const hint = document.createElement('div'); hint.className = 'hint'; hint.textContent = '← 左右滑動看更多 →';
   const ctrl = document.createElement('div'); ctrl.className = 'ctrl';
   const dots = document.createElement('div'); dots.className = 'dots';
   const arrows = document.createElement('div'); arrows.className = 'arrows';
@@ -441,7 +440,7 @@ document.querySelectorAll('.slider').forEach(s => {
   const count = document.createElement('span'); arrows.append(prev, count, next);
   const slides = [...track.children];
   slides.forEach((_, i) => { const d = document.createElement('button'); d.type = 'button'; d.setAttribute('aria-label', `第 ${i + 1} 張`); d.onclick = () => go(i); dots.append(d); });
-  ctrl.append(dots, arrows); s.append(hint, track, ctrl);
+  ctrl.append(dots, arrows); s.append(track, ctrl);
   const cur = () => { const x = track.scrollLeft; let b = 0, bd = 1e9; slides.forEach((sl, i) => { const d = Math.abs(sl.offsetLeft - track.offsetLeft - x); if (d < bd) { bd = d; b = i } }); return b; };
   const go = i => { i = Math.max(0, Math.min(n - 1, i)); track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' }); };
   const atEnd = () => track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
