@@ -34,7 +34,7 @@ h1,h2,h3{text-wrap:balance}
 .nav{display:flex;align-items:center;gap:24px;font-size:15px;font-weight:700}
 .nav a{color:#333;text-decoration:none}
 .nav a.on{color:var(--brand)}
-.nav .pill{background:var(--brand);color:#fff;padding:7px 16px;border-radius:999px}
+.nav .pill{background:var(--line-green);color:#fff;padding:7px 16px;border-radius:999px}
 @media (max-width:900px){.nav a:not(.pill){display:none}}
 
 /* 主視覺：A 排版、B 色調 */
@@ -77,7 +77,6 @@ h1,h2,h3{text-wrap:balance}
 /* 內文＋右側進度條（A） */
 .body{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:56px;padding-block:40px 88px}
 @media (max-width:1000px){.body{grid-template-columns:minmax(0,1fr)}.rail{display:none}}
-@media (max-width:700px){.body{padding-bottom:110px}}
 article{min-width:0;max-width:800px}
 article p{margin:0 0 1em}
 article h2{font-size:26px;line-height:1.4;margin:60px 0 20px;padding:14px 20px;background:var(--block);border-left:8px solid var(--accent);color:#333}
@@ -202,12 +201,8 @@ article h4{font-size:18px;margin:26px 0 8px;color:var(--navy)}
 .warn p{margin:0 0 6px}
 footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:22px;text-align:center}
 
-.float{display:none}
-@media (max-width:700px){
-  .float{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;background:var(--card);border-top:1px solid var(--line);
-    padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
-  .float .btn{flex:1;padding:11px 0}
-}
+.tip.ok{background:var(--oksoft)}
+.tip.ok::before{color:var(--ok)}
 .lb{position:fixed;inset:0;background:rgba(20,16,15,.88);display:grid;place-items:center;z-index:50;padding:20px;cursor:zoom-out}
 .lb[hidden]{display:none}
 .lb img{max-height:90vh;width:auto;border-radius:14px}
@@ -317,7 +312,12 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
 
     <h3 class="step" id="s3"><span class="n">3</span>約定帳戶</h3>
     <div class="slider" data-prefix="d" data-count="4" data-caps="選擇台幣／外幣|入金帳戶最多 3 個|上傳存摺|出金帳戶"></div>
-    <p>約定帳戶分為台幣與外幣，不需要約定外幣就不用點選。入金帳戶最多可約定 3 個；出金帳戶可以和入金帳戶不同。</p>
+    <ul class="dots-list">
+      <li>約定帳戶分為台幣與外幣，不需要約定外幣就不用點選。</li>
+      <li>入金帳戶最多可約定 3 個。</li>
+      <li>出金帳戶可以和入金帳戶不同。</li>
+    </ul>
+    <p style="margin-bottom:8px"><b>目前我們配合的銀行有：</b></p>
     <div class="banks">
       <span>台幣</span><div class="pills"><i>華南</i><i>國泰</i><i>中信</i><i>台新</i><i>台企銀</i></div>
       <span>外幣</span><div class="pills"><i>華南</i><i>國泰</i><i>中信</i></div>
@@ -340,7 +340,7 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
     <h3 class="step" id="s6"><span class="n">6</span>合約確認</h3>
     <div class="note"><b>最重要的一步：</b>一定要點進「合約確認」，並按下「同意並回傳開戶文件副本」，整個流程才算真正完成。</div>
     <div class="slider" data-prefix="g" data-count="3" data-caps="合約確認頁面|按「同意並回傳開戶文件副本」|出現「案件審查中」即完成"></div>
-    <div class="tip" data-label="看到「案件審查中」就完成了">完成後頁面下方會顯示「案件審查中」。這時可以通知營業員你已完成線上申請，有助於加快審核。</div>
+    <div class="tip ok" data-label="看到「案件審查中」就完成了">完成後頁面下方會顯示「案件審查中」。這時可以通知營業員你已完成線上申請，有助於加快審核。</div>
 
     <h2 id="after">線上開戶申請完成後</h2>
     <div class="after">
@@ -406,10 +406,6 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
 
 <footer><div class="wrap">© 華南期貨｜KiKi 謝雯菁</div></footer>
 
-<div class="float">
-  <a class="btn line" href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">LINE 詢問</a>
-  <a class="btn" href="https://open.entrust.com.tw/eopenweb/#/home" target="_blank" rel="noopener">線上開戶</a>
-</div>
 
 <div class="lb" id="lb" hidden><img alt=""></div>
 
