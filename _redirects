@@ -1,0 +1,13 @@
+# 標籤頁已移除，轉到期貨文章列表
+/tag/*            /blog/        301
+# 作者頁轉到關於 KIKI
+/author/*         /aboutkiki/   301
+# 部落格第一頁
+/blog/page/1/     /blog/        301
+/blog/page/1      /blog/        301
+# WordPress 專用網址
+/feed/*           /blog/        301
+/feed             /blog/        301
+/wp-admin/*       /             302
+/wp-login.php     /             302
+/xmlrpc.php       /             302

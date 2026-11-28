@@ -8,55 +8,55 @@
 	xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
 	<url>
-		<loc><![CDATA[/category/uncategorized/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/uncategorized/]]></loc>
 		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/category/futures-option/domestic/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/futures-option/domestic/]]></loc>
 		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/category/futures-option/foreign/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/futures-option/foreign/]]></loc>
 		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/category/newbie/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/newbie/]]></loc>
 		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/category/tradetools/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/tradetools/]]></loc>
 		<lastmod><![CDATA[2026-08-14T09:35:46+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/category/tradetools/tradeingapp/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/tradetools/tradeingapp/]]></loc>
 		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/category/tradetools/platfrom/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/tradetools/platfrom/]]></loc>
 		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/category/certificate-password/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/certificate-password/]]></loc>
 		<lastmod><![CDATA[1970-01-01T00:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/category/futures-option/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/category/futures-option/]]></loc>
 		<lastmod><![CDATA[2025-06-25T16:51:15+00:00]]></lastmod>
 		<changefreq><![CDATA[monthly]]></changefreq>
 		<priority><![CDATA[0.3]]></priority>
