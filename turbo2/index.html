@@ -443,6 +443,33 @@ h4.sub{font-size:18px;color:var(--navy);margin:30px 0 10px}
 .caution-end{font-weight:700}
 .caution .pic img{border-color:#f3dc92}
 @media (max-width:600px){.caution{padding:16px 14px 4px}.caution-hd{font-size:17px}}
+
+.tvgrid{margin-bottom:14px}
+.tvc{position:relative;padding-left:52px}
+.tvn{position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--theme);color:#fff;font-size:13px;font-weight:900;display:grid;place-items:center}
+.tvc img{align-self:flex-start;margin:2px 0}
+.tvrow{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:16px 18px 16px 52px;margin-bottom:14px;background:var(--card)}
+.tvrow .tvn{top:16px}
+.tvrow-txt{display:flex;flex-direction:column;gap:6px}
+.tvrow-txt b{color:var(--navy)}
+.tvrow-txt span{font-size:14.5px;color:var(--muted);line-height:1.7}
+.tvrow .pic{margin:0}
+.tvrow .pic.tall img{max-height:300px;width:auto}
+.tvrow.wide{grid-template-columns:minmax(0,1fr)}
+span.tvn,.tvc span.tvn,.tvrow-txt span.tvn{color:#fff;font-size:13px;line-height:1}
+.tvrow{align-items:start}
+kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5dadd;border-bottom-width:2px;border-radius:5px;padding:0 6px;color:var(--navy)}
+@media (max-width:600px){.tvrow{grid-template-columns:minmax(0,1fr);padding-left:52px}.tvrow .pic.tall img{max-height:260px}}
+.tvc,.tvrow{padding-left:18px}
+
+@media (max-width:600px){.tvrow{padding-left:18px}}
+.vcard{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:22px;align-items:center;background:var(--theme-soft);border:1px solid #cfe6e1;border-radius:16px;padding:20px;margin:28px 0 24px}
+.vcard .video{margin:0;box-shadow:0 10px 24px rgba(31,49,74,.18)}
+.vtag{display:inline-flex;align-items:center;gap:6px;background:var(--theme);color:#fff;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 12px 3px 9px}
+.vcard h4{margin:10px 0 6px;font-size:19px;color:var(--navy);line-height:1.4}
+.vcard p{margin:0 0 12px;font-size:14.5px;color:var(--muted);line-height:1.7}
+.vlink{font-weight:700;color:var(--theme);text-decoration:none;font-size:14.5px}
+@media (max-width:760px){.vcard{grid-template-columns:minmax(0,1fr);padding:16px}}
 </style>
 </head>
 <body>
@@ -592,15 +619,28 @@ h4.sub{font-size:18px;color:var(--navy);margin:30px 0 10px}
     <figure class="pic"><img src="img/tv.webp" alt="好神期 Ⅱ 的 TradingView 線圖" width="1024" height="554" loading="lazy"></figure>
     <p>技術分析圖採用 TradingView，畫圖功能更多元、更好用：</p>
     <div class="tvgrid">
-      <div class="tvc"><img src="img/tv1.webp" alt="磁鐵功能" width="311" height="39" loading="lazy"><b>磁鐵功能</b><span>十字線會自動吸附價格，畫趨勢線更方便。</span></div>
-      <div class="tvc"><img src="img/tv2.webp" alt="保持繪圖模式" width="147" height="38" loading="lazy"><b>保持繪圖模式</b><span>要連續畫多條線時，不用每畫一次就重新選工具。</span></div>
-      <div class="tvc"><b>快速組合鍵</b><span>用鍵盤組合鍵快速畫線，Ctrl+Z 復原、Ctrl+Y 重做。</span></div>
-      <div class="tvc"><b>線圖複製貼上</b><span>畫好的線可以按右鍵複製貼上，不用重畫。</span></div>
+      <div class="tvc"><b>磁鐵功能</b><img src="img/tv1.webp" alt="磁鐵功能按鈕" width="311" height="39" loading="lazy"><span>十字線會自動吸附價格，畫趨勢線更方便。</span></div>
+      <div class="tvc"><b>保持繪圖模式</b><img src="img/tv2.webp" alt="保持繪圖模式按鈕" width="147" height="38" loading="lazy"><span>要連續畫多條線時，點一下就不用每畫一條都重新選工具。</span></div>
+      <div class="tvc"><b>線圖複製貼上</b><span>畫好的線，按右鍵複製貼上就能重複放在圖上，不用重畫。</span></div>
+      <div class="tvc"><b>快速跳到需要的 K 棒區間</b><span>輸入日期就能直接跳到那一天的技術分析，不用反覆拖曳。</span></div>
     </div>
-    <div class="slider wide" data-prefix="tv" data-count="2" data-start="3" data-w="1024" data-h="649" data-caps="繪圖組合鍵一覽|設定線圖在哪些週期可見"></div>
-    <p>還能輸入日期，直接跳到該日的 K 棒區間，不用反覆拖曳。</p>
-    <h4 class="sub">好神期 Ⅱ TradingView 繪圖介紹影片</h4>
-    <div class="video"><iframe src="https://www.youtube.com/embed/LNyiLpAcq-s" title="華南好神期 Ⅱ TradingView 繪圖介紹" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="tvrow">
+      <div class="tvrow-txt"><b>快速組合鍵</b><span>用鍵盤組合鍵快速畫出需要的線，例如 Alt+T 趨勢線、Alt+H 水平線。</span><span>另外 <kbd>Ctrl</kbd>+<kbd>Z</kbd> 復原、<kbd>Ctrl</kbd>+<kbd>Y</kbd> 重做。</span></div>
+      <figure class="pic tall"><img src="img/tv3.webp" alt="繪圖工具與組合鍵一覽" width="243" height="567" loading="lazy"></figure>
+    </div>
+    <div class="tvrow wide">
+      <div class="tvrow-txt"><b>線圖時間週期的可見性</b><span>已畫好的線，可以設定要在哪些時間週期顯示，例如只在目前週期，或所有週期都顯示。</span></div>
+      <figure class="pic"><img src="img/tv4.webp" alt="設定線圖在哪些時間週期可見" width="1024" height="649" loading="lazy"></figure>
+    </div>
+    <section class="vcard">
+      <div class="vcard-txt">
+        <span class="vtag"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>影片教學</span>
+        <h4>看影片學 TradingView 畫線</h4>
+        <p>實際操作示範好神期 Ⅱ 的 TradingView 繪圖功能，看完就會用。</p>
+        <a class="vlink" href="https://www.youtube.com/watch?v=LNyiLpAcq-s" target="_blank" rel="noopener">在 YouTube 開啟 →</a>
+      </div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/LNyiLpAcq-s" title="華南好神期 Ⅱ TradingView 繪圖介紹" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    </section>
 
     <h3 class="step" id="f2"><span class="n">2</span>台指買賣力差</h3>
     <figure class="pic"><img src="img/pw.webp" alt="台指買賣力差指標" width="1024" height="556" loading="lazy"></figure>
