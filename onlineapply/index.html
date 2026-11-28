@@ -166,21 +166,22 @@ h1,h2,h3{text-wrap:balance}
 .lead{color:#4a4644;margin:16px 0 22px;max-width:32em}
 .go{display:inline-flex;align-items:center;gap:10px;background:var(--brand);color:#fff;font-weight:900;text-decoration:none;padding:14px 28px;border-radius:14px;font-size:18px;box-shadow:0 10px 22px rgba(148,8,8,.22);transition:background .15s,transform .15s}
 .go:hover{background:var(--brand-hover);transform:translateY(-1px)}
-.flow{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:24px;align-items:center}
-.flow ol{list-style:none;margin:0;padding:0;position:relative}
-.flow ol::before{content:"";position:absolute;left:22px;top:24px;bottom:24px;width:3px;background:var(--rose);opacity:.6}
-.flow li{position:relative;display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center;padding:10px 0}
+.flow{display:flex;flex-direction:column;gap:22px}
+.devices{margin:0;background:var(--card);border-radius:18px;padding:8px;box-shadow:0 18px 40px rgba(31,49,74,.16)}
+.devices img{width:100%;border-radius:12px;cursor:zoom-in}
+.flow ol{list-style:none;margin:0;padding:0;position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.flow ol::before{content:"";position:absolute;left:23px;right:calc(33.33% - 23px);top:22px;height:3px;background:var(--rose);opacity:.6}
+.flow li{position:relative;display:flex;flex-direction:column;gap:8px}
 .flow li i{width:46px;height:46px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);display:grid;place-items:center;font-style:normal;font-weight:900;font-size:19px;position:relative}
 .flow li:last-child i{background:var(--navy);border-color:var(--navy);color:#fff}
-.flow li b{display:block;font-size:17px;line-height:1.4;color:var(--navy)}
-.flow li span{font-size:14px;color:var(--muted);line-height:1.5}
+.flow li b{display:block;font-size:16px;line-height:1.4;color:var(--navy)}
+.flow li span{font-size:13.5px;color:var(--muted);line-height:1.5}
 .phone{background:#1d1d1f;border-radius:24px;padding:6px;box-shadow:0 16px 36px rgba(31,49,74,.22)}
-.phone img{border-radius:18px;width:100%;aspect-ratio:473/1024;object-fit:cover;cursor:zoom-in}
 @media (max-width:860px){
   .hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:28px 36px}
   .hero::after{width:260px;height:260px;right:-130px;top:-100px}
 }
-@media (max-width:520px){.flow{grid-template-columns:minmax(0,1fr) 108px;gap:14px}.go{width:100%;justify-content:center}}
+@media (max-width:520px){.go{width:100%;justify-content:center}.flow ol{grid-template-columns:minmax(0,1fr);gap:4px}.flow ol::before{left:21px;right:auto;top:24px;bottom:24px;width:3px;height:auto}.flow li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center;padding:6px 0}}
 
 /* 開戶資格橫帶（A） */
 .elig{background:var(--block);border-bottom:1px solid var(--line)}
@@ -385,12 +386,12 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
       <a class="go" href="https://open.entrust.com.tw/eopenweb/#/home" target="_blank" rel="noopener">前往開戶網頁 →</a>
     </div>
     <div class="flow">
+      <figure class="devices"><img src="img/devices.webp" alt="華南期貨線上開戶網頁，手機與電腦都能申請" width="900" height="628"></figure>
       <ol>
         <li><i>1</i><div><b>線上申請</b><span>用手機或電腦填寫資料</span></div></li>
         <li><i>2</i><div><b>後台確認資料</b><span>無誤後以 Email 寄出「電子交易初始密碼單」</span></div></li>
         <li><i>✓</i><div><b>取得初始密碼，開戶完成</b><span>開啟 Email 中的密碼單</span></div></li>
       </ol>
-      <div class="phone"><img src="img/o1.webp" alt="華南期貨線上開戶網頁首頁" width="473" height="1024"></div>
     </div>
   </div>
 </section>
@@ -609,7 +610,7 @@ document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click'
 
 // 點圖放大
 const lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
-document.addEventListener('click', e => { const im = e.target.closest('.slide img, .duo img, .phone img'); if (im) { lbImg.src = im.src; lbImg.alt = im.alt; lb.hidden = false; } });
+document.addEventListener('click', e => { const im = e.target.closest('.slide img, .duo img, .phone img, .devices img'); if (im) { lbImg.src = im.src; lbImg.alt = im.alt; lb.hidden = false; } });
 lb.addEventListener('click', () => { lb.hidden = true; });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.hidden = true; });
 
