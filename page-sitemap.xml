@@ -8,7 +8,7 @@
 	xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
 	<url>
-		<loc><![CDATA[/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/]]></loc>
 		<lastmod><![CDATA[2026-10-07T07:47:17+00:00]]></lastmod>
 		<changefreq><![CDATA[always]]></changefreq>
 		<priority><![CDATA[1]]></priority>
@@ -106,7 +106,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/aboutkiki/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/aboutkiki/]]></loc>
 		<lastmod><![CDATA[2026-10-07T07:50:57+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -128,7 +128,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/tradetools/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/tradetools/]]></loc>
 		<lastmod><![CDATA[2026-01-12T08:12:08+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -170,7 +170,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/trading-app/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/trading-app/]]></loc>
 		<lastmod><![CDATA[2024-11-14T02:45:56+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -180,7 +180,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/multicharts-api/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/multicharts-api/]]></loc>
 		<lastmod><![CDATA[2024-08-14T02:30:29+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -246,7 +246,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/catalogue-introduction/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/catalogue-introduction/]]></loc>
 		<lastmod><![CDATA[2024-08-11T11:13:18+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -284,7 +284,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/blog/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/blog/]]></loc>
 		<lastmod><![CDATA[2024-04-12T02:55:29+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -302,7 +302,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/firsttrade/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/firsttrade/]]></loc>
 		<lastmod><![CDATA[2024-04-11T04:51:10+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -316,7 +316,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/contact/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/contact/]]></loc>
 		<lastmod><![CDATA[2024-04-11T04:28:13+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -330,7 +330,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/openaccount/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/openaccount/]]></loc>
 		<lastmod><![CDATA[2024-04-11T02:37:37+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -368,7 +368,7 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/faq/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/faq/]]></loc>
 		<lastmod><![CDATA[2023-12-28T02:38:38+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -378,69 +378,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/trading-platforms/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/trading-platforms/]]></loc>
 		<lastmod><![CDATA[2023-05-10T03:28:32+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2022/07/電腦下單軟體.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/aboutkiki2/]]></loc>
-		<lastmod><![CDATA[2022-06-02T01:19:24+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://hiiamkiki.files.wordpress.com/2021/08/26b99-img_8299.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/our-portfolio/]]></loc>
-		<lastmod><![CDATA[2022-05-29T16:29:29+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/elementor/thumbs/logo2-ppghq97ldii90pafh9ez7kc7xem7ok3ww6omg63twa.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/services/]]></loc>
-		<lastmod><![CDATA[2022-05-28T01:12:00+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://demosoledad.pencidesign.net/soledad-interior-design-multipurpose/wp-content/uploads/sites/42/2019/11/5-1024x683.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://demosoledad.pencidesign.net/soledad-interior-design-multipurpose/wp-content/uploads/sites/42/2019/11/6-1024x683.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://demosoledad.pencidesign.net/soledad-interior-design-multipurpose/wp-content/uploads/sites/42/2019/11/13-1024x683.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/about-us/]]></loc>
-		<lastmod><![CDATA[2022-05-28T01:12:00+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://demosoledad.pencidesign.net/soledad-interior-design-multipurpose/wp-content/uploads/sites/42/elementor/thumbs/12-oh8an7v75qymc9p2hcjzwiupywvig020f7k4l9us1c.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://demosoledad.pencidesign.net/soledad-interior-design-multipurpose/wp-content/uploads/sites/42/2019/11/10-1024x683.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://demosoledad.pencidesign.net/soledad-interior-design-multipurpose/wp-content/uploads/sites/42/2019/11/11-1024x683.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 </urlset>
