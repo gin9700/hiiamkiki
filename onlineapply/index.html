@@ -351,6 +351,12 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
   .nav-links a{display:block!important;padding:11px 4px;border-bottom:1px solid var(--line);font-size:16px}
   .nav-links a:last-child{border-bottom:0}
 }
+@media (max-width:900px){
+  .site-header .wrap{justify-content:center}
+  .site-header .wrap > a img{height:40px}
+  .menu-btn{position:absolute;left:max(16px,env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%)}
+  .nav .pill{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);font-size:12.5px;padding:5px 11px}
+}
 </style>
 </head>
 <body>
