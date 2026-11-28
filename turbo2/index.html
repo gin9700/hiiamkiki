@@ -431,6 +431,18 @@ h4.sub{font-size:18px;color:var(--navy);margin:30px 0 10px}
 .contact{background:var(--sky)}
 .hero::after{display:none}
 .hero{background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 340' preserveAspectRatio='none'><path d='M0 300 L80 270 L140 285 L210 220 L280 240 L350 180 L420 205 L490 140 L560 160 L640 90 L720 110 L800 50' fill='none' stroke='%232b8a7e' stroke-opacity='.28' stroke-width='3'/><path d='M0 300 L80 270 L140 285 L210 220 L280 240 L350 180 L420 205 L490 140 L560 160 L640 90 L720 110 L800 50 L800 340 L0 340Z' fill='%232b8a7e' fill-opacity='.06'/></svg>") right bottom/58% 80% no-repeat,url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><path d='M40 0H0V40' fill='none' stroke='%231f314a' stroke-opacity='.06'/></svg>") 0 0/40px 40px,var(--sky)}
+
+.caution{margin:44px 0 40px;background:#fff8dc;border:2px solid #f0c43c;border-radius:16px;padding:20px 22px 8px;box-shadow:0 6px 18px rgba(217,169,58,.12)}
+.caution-hd{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:900;color:#8a5a00;margin-bottom:10px}
+.caution-ico{flex:none;width:30px;height:30px;border-radius:50%;background:#f0b400;color:#fff;display:grid;place-items:center;font-size:18px;font-weight:900}
+.caution p{margin:0 0 10px;color:#4a3b16}
+.caution b{color:#8a5a00}
+.caution-list{margin:0 0 10px;padding:0;list-style:none;counter-reset:c;display:grid;gap:8px}
+.caution-list li{counter-increment:c;position:relative;padding:10px 14px 10px 46px;background:#fff;border:1px solid #f3dc92;border-radius:10px}
+.caution-list li::before{content:counter(c);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid #e0a800;color:#c48a00;font-weight:900;font-size:13px;display:grid;place-items:center}
+.caution-end{font-weight:700}
+.caution .pic img{border-color:#f3dc92}
+@media (max-width:600px){.caution{padding:16px 14px 4px}.caution-hd{font-size:17px}}
 </style>
 </head>
 <body>
@@ -563,8 +575,16 @@ h4.sub{font-size:18px;color:var(--navy);margin:30px 0 10px}
         <p>當沖功能預設為【關閉】。啟用後，戰鬥閃電的委託單會自動加上當沖 Flag。當沖規則請務必先和營業員確認清楚再啟用。</p>
       </div></details>
     </div>
-    <div class="note"><b>使用戰鬥閃電的注意事項：</b></div>
-    <figure class="pic"><img src="img/warn.webp" alt="戰鬥閃電注意事項" width="1024" height="766" loading="lazy"></figure>
+    <section class="caution">
+      <div class="caution-hd"><span class="caution-ico">!</span>使用戰鬥閃電的注意事項</div>
+      <p>戰鬥閃電可能同時搭配多種下單方式（限價、一般觸價、出場模式的停損、停利、移動停損）。行情急的時候，你可能隨時調整部位。<b>為了避免沒刪掉的限價委託、觸價或出場策略造成多下單</b>，部位平倉後請先確認：</p>
+      <ol class="caution-list">
+        <li>委託回報裡，是否還有<b>未刪除的委託單</b>（觸價單、出場策略）</li>
+        <li>未平倉部位裡，是否還有<b>部位</b></li>
+      </ol>
+      <p class="caution-end">以上兩項都清空後，再關閉軟體。</p>
+      <figure class="pic"><img src="img/warn-crop.webp" alt="戰鬥閃電注意事項：確認委託回報與未平倉部位" width="1024" height="584" loading="lazy"></figure>
+    </section>
 
     <h2 id="feature">特色功能介紹</h2>
 
