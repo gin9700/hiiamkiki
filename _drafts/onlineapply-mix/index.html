@@ -150,7 +150,8 @@ article h4{font-size:18px;margin:26px 0 8px;color:var(--navy)}
 .nums{counter-reset:n;list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px}
 .nums li{counter-increment:n;position:relative;padding-left:36px}
 .nums li::before{content:counter(n);position:absolute;left:0;top:4px;width:24px;height:24px;border-radius:50%;border:2px solid var(--brand);color:var(--brand);font-size:13px;font-weight:900;display:grid;place-items:center;line-height:1}
-.numh{display:flex;align-items:center;gap:12px;margin-top:36px}
+.numh{display:flex;align-items:center;gap:12px;margin:36px 0 2px}
+.numh-sub{margin:0 0 10px 36px!important;font-size:15px;color:var(--muted)}
 .numh span{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--brand);color:var(--brand);font-size:13px;font-weight:900;display:grid;place-items:center;line-height:1}
 .dots-list{padding-left:1.2em;margin:0 0 16px}
 .dots-list li{margin-bottom:6px}
@@ -301,8 +302,9 @@ footer{background:var(--block);color:var(--muted);font-size:13px;padding-block:2
       <figure><img src="img/selfie.webp" alt="手持身分證示範" width="675" height="900" loading="lazy"><figcaption>手持身分證示範</figcaption></figure>
     </div>
 
-    <h4 class="numh"><span>5</span>基本資料這樣填</h4>
-    <div class="slider" data-prefix="b" data-count="5" data-caps="英文姓名|戶籍地址|開戶縣市、分公司、營業員姓名|買賣報告書寄送處|收入狀況、交易經驗等"></div>
+    <h4 class="numh"><span>5</span>基本資料</h4>
+    <p class="numh-sub">（以下為填寫時需特別留意）</p>
+    <div class="slider" data-prefix="b" data-count="5" data-caps="英文姓名|戶籍地址|開戶縣市、分公司、營業員姓名|買賣報告書寄送處|家庭收入狀況"></div>
     <ul class="dots-list">
       <li><b>英文姓名</b>：填中文姓名的羅馬拼音，不確定可參考信用卡或護照。</li>
       <li><b>戶籍地址</b>：務必與身分證背面一模一樣，包含鄰、里和樓層的寫法。</li>
