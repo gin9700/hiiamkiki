@@ -470,6 +470,33 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
 .vcard p{margin:0 0 12px;font-size:14.5px;color:var(--muted);line-height:1.7}
 .vlink{font-weight:700;color:var(--theme);text-decoration:none;font-size:14.5px}
 @media (max-width:760px){.vcard{grid-template-columns:minmax(0,1fr);padding:16px}}
+.hk{margin:8px 0 28px}
+.hk-top{background:var(--navy);border-radius:16px;padding:18px 20px 10px;color:#fff;margin-bottom:16px}
+.hk-hd{font-size:17px;font-weight:900;color:var(--gold);margin-bottom:8px;letter-spacing:.04em}
+.hk-rank{list-style:none;margin:0;padding:0}
+.hk-rank li{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.2fr);gap:6px 14px;align-items:center;padding:11px 0;border-top:1px solid rgba(255,255,255,.12)}
+.hk-rank li:first-child{border-top:0}
+.rk{font-weight:900;color:var(--gold);font-size:14px;letter-spacing:.03em}
+.tk-main{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.tk-main b{font-size:15.5px}
+.hk-rank p{margin:0;font-size:14px;line-height:1.6;color:#c9d3df}
+.hk-rank kbd{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
+.hk-rank .tk-keys{color:#c9d3df;font-size:13.5px}
+.tk-keys{display:inline-flex;flex-wrap:wrap;align-items:center;gap:3px}
+.tk-keys i{font-style:normal;color:var(--muted);font-size:12px}
+.hk-cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.hk-cat:nth-child(3){grid-column:2}
+.hk-cats{grid-template-areas:"d c" "d g"}.hk-cat:nth-child(1){grid-area:d}.hk-cat:nth-child(2){grid-area:c}.hk-cat:nth-child(3){grid-area:g}
+.kr > span:first-child{flex:none}
+.kr .tk-keys{flex-wrap:nowrap}
+.hk-cat{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.hk-cat h5{margin:0;padding:10px 16px;background:var(--theme-soft);color:var(--theme);font-size:15px}
+.kr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 16px;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
+.kr:first-of-type{border-top:0}
+.kr .tk-keys{justify-content:flex-end;text-align:right}
+.kr .txt{font-size:13px;color:var(--muted)}
+@media (max-width:900px){.hk-cats{grid-template-columns:minmax(0,1fr);grid-template-areas:"d" "c" "g"}.kr .tk-keys{flex-wrap:wrap}.kr > span:first-child{flex:1}}
+@media (max-width:600px){.hk-rank li{grid-template-columns:56px minmax(0,1fr)}.hk-rank p{grid-column:2}.hk-top{padding:14px 14px 6px}}
 </style>
 </head>
 <body>
@@ -652,7 +679,56 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
     <p>好神期 Ⅱ 可以交易<b>東京金融交易所</b>的商品（其他華南系統沒有），也能交易<b>天天期貨</b>。</p>
 
     <h3 class="step" id="f4"><span class="n">4</span>技術分析熱門快捷鍵</h3>
-    <figure class="pic"><img src="img/key.webp" alt="技術分析快捷鍵一覽" width="1024" height="572" loading="lazy"></figure>
+    <div class="hk">
+      <div class="hk-top">
+        <div class="hk-hd">超好用熱鍵 TOP 5</div>
+        <ol class="hk-rank">
+<li><span class="rk">TOP 1</span><div class="tk-main"><b>快速變更週期</b><span class="tk-keys"><kbd>任意數字鍵</kbd></span></div><p>按 5＝5 分 K、3H＝3 小時 K、1D＝日 K、1W＝週 K、1M＝月 K</p></li>
+<li><span class="rk">TOP 2</span><div class="tk-main"><b>量測工具</b><span class="tk-keys">按住 <kbd>Shift</kbd> 點滑鼠，放開 Shift 後拖曳</span></div><p>快速抓出範圍內的 K 棒數量、交易日、累積成交量和漲跌幅</p></li>
+<li><span class="rk">TOP 3</span><div class="tk-main"><b>前往指定日期</b><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>G</kbd></span></div><p>把指定日期的起始 K 棒移到畫面中間</p></li>
+<li><span class="rk">TOP 4</span><div class="tk-main"><b>快搜技術指標</b><span class="tk-keys"><kbd>/</kbd></span></div><p>快速叫出想看的技術指標</p></li>
+<li><span class="rk">TOP 5</span><div class="tk-main"><b>縱軸切換單位</b><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>P</kbd></span></div><p>縱軸在數值和百分比之間切換</p></li>
+        </ol>
+      </div>
+      <div class="hk-cats">
+        <section class="hk-cat"><h5>繪圖類</h5>
+<div class="kr"><span>趨勢線</span><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>T</kbd></span></div>
+<div class="kr"><span>水平線</span><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>H</kbd></span></div>
+<div class="kr"><span>水平射線</span><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>J</kbd></span></div>
+<div class="kr"><span>十字線</span><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>C</kbd></span></div>
+<div class="kr"><span>斐波那契回撤</span><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>F</kbd></span></div>
+<div class="kr"><span>矩形</span><span class="tk-keys"><kbd>Shift</kbd><i>+</i><kbd>Alt</kbd><i>+</i><kbd>R</kbd></span></div>
+<div class="kr"><span>正圓</span><span class="tk-keys"><span class="txt">畫橢圓時按住 <kbd>Shift</kbd></span></span></div>
+<div class="kr"><span>畫 45 度角或水平</span><span class="tk-keys"><span class="txt">畫趨勢線、通道時按住 <kbd>Shift</kbd></span></span></div>
+<div class="kr"><span>圖案複選</span><span class="tk-keys"><span class="txt">按住 <kbd>Ctrl</kbd>＋點擊</span></span></div>
+<div class="kr"><span>複製圖形</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>拖曳</kbd></span></div>
+<div class="kr"><span>向左移動圖形</span><span class="tk-keys"><kbd>←</kbd></span></div>
+<div class="kr"><span>向上移動圖形</span><span class="tk-keys"><kbd>↑</kbd></span></div>
+<div class="kr"><span>複製已選圖形</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>C</kbd></span></div>
+<div class="kr"><span>貼上圖形</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>V</kbd></span></div>
+<div class="kr"><span>移除圖形</span><span class="tk-keys"><span class="txt"><kbd>Del</kbd>／<kbd>Backspace</kbd></span></span></div>
+        </section>
+        <section class="hk-cat"><h5>控制類</h5>
+<div class="kr"><span>顛倒 K 棒走勢圖</span><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>I</kbd></span></div>
+<div class="kr"><span>圖表向左移動一根</span><span class="tk-keys"><kbd>←</kbd></span></div>
+<div class="kr"><span>圖表向右移動一根</span><span class="tk-keys"><kbd>→</kbd></span></div>
+<div class="kr"><span>無段放大縮小</span><span class="tk-keys"><kbd>滑鼠滾輪</kbd></span></div>
+<div class="kr"><span>階段放大</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>↑</kbd></span></div>
+<div class="kr"><span>階段縮小</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>↓</kbd></span></div>
+<div class="kr"><span>圖表向左／右移動</span><span class="tk-keys"><kbd>Shift</kbd><i>+</i><kbd>滑鼠滾輪</kbd></span></div>
+<div class="kr"><span>選定 K 棒聚焦縮放</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>滑鼠滾輪</kbd></span></div>
+<div class="kr"><span>移動到最左邊</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>←</kbd></span></div>
+<div class="kr"><span>移動到最右邊</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>→</kbd></span></div>
+<div class="kr"><span>移到最新一根 K 線</span><span class="tk-keys"><kbd>Alt</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>→</kbd></span></div>
+<div class="kr"><span>複製圖表到剪貼簿</span><span class="tk-keys"><kbd>Shift</kbd><i>+</i><kbd>Ctrl</kbd><i>+</i><kbd>S</kbd></span></div>
+<div class="kr"><span>單獨顯示走勢圖或指標</span><span class="tk-keys"><span class="txt">在走勢圖或指標的空白處按兩下</span></span></div>
+        </section>
+        <section class="hk-cat"><h5>通用類</h5>
+<div class="kr"><span>復原</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>Z</kbd></span></div>
+<div class="kr"><span>重做</span><span class="tk-keys"><kbd>Ctrl</kbd><i>+</i><kbd>Y</kbd></span></div>
+        </section>
+      </div>
+    </div>
 
     <div class="tip" data-label="想親自試用？">以上簡單介紹了幾項投資人常用的特色功能，其他就等你直接來體驗！開戶或有任何問題，歡迎私訊粉絲團<a href="https://www.facebook.com/hiiamkiki" target="_blank" rel="noopener">華南期貨｜KiKi 謝雯菁</a>，或直接<a href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">加 LINE</a> 詢問。祝你投資順利 😊</div>
 
