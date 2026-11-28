@@ -151,7 +151,7 @@ article h4{font-size:18px;margin:26px 0 8px;color:var(--navy)}
 .nums li{counter-increment:n;position:relative;padding-left:36px}
 .nums li::before{content:counter(n);position:absolute;left:0;top:4px;width:24px;height:24px;border-radius:50%;border:2px solid var(--brand);color:var(--brand);font-size:13px;font-weight:900;display:grid;place-items:center;line-height:1}
 .numh{display:flex;align-items:center;gap:12px;margin:36px 0 2px}
-.numh-sub{margin:0 0 10px 36px!important;font-size:15px;color:var(--muted)}
+.numh-sub{margin:0 0 10px!important;font-size:15px;color:var(--muted)}
 .numh span{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--brand);color:var(--brand);font-size:13px;font-weight:900;display:grid;place-items:center;line-height:1}
 .dots-list{padding-left:1.2em;margin:0 0 16px}
 .dots-list li{margin-bottom:6px}
@@ -438,7 +438,7 @@ document.querySelectorAll('.slider').forEach(s => {
     const f = document.createElement('figure'); f.className = 'slide';
     const img = new Image(); img.src = `img/${pre}${i}.webp`; img.loading = 'lazy'; img.width = 473; img.height = 1024;
     img.alt = caps[i - 1] || `步驟畫面 ${i}`; f.append(img);
-    if (caps[i - 1]) { const c = document.createElement('figcaption'); c.textContent = `${i}. ${caps[i - 1]}`; f.append(c); }
+    if (caps[i - 1]) { const c = document.createElement('figcaption'); c.textContent = caps[i - 1]; f.append(c); }
     track.append(f);
   }
   const ctrl = document.createElement('div'); ctrl.className = 'ctrl';
