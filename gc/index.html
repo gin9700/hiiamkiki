@@ -564,11 +564,9 @@ p.small{font-size:14px;color:var(--muted)}
 .factors{grid-template-columns:repeat(6,minmax(0,1fr))}
 .f{grid-column:span 2}.f:nth-child(n+4){grid-column:span 3}
 @media (max-width:700px){.factors{grid-template-columns:repeat(2,minmax(0,1fr))}.f,.f:nth-child(n+4){grid-column:span 1}.f:last-child{grid-column:span 2}}
-.btns .btn{background:var(--cocoa);border-color:var(--cocoa);color:#fff}
-.btns .btn.line{background:#fff;border:2px solid var(--theme);color:var(--theme)}
 table.cmp{min-width:680px}
 table.cmp th small{font-weight:400;color:var(--muted)}
-.warn{color:#b3261e}
+.wr{color:#b3261e}
 .lq{display:inline-block;margin-top:4px;font-size:12.5px;font-weight:900;border-radius:999px;padding:0 9px}
 .lq.big{background:#fbe9bd;color:#8a5a00}.lq.low{background:#f0ebe3;color:#6b5d4f}
 tr.liq td.hl{background:#fff6df}
@@ -702,7 +700,7 @@ article h2{border-left-color:var(--accent)}
           <tr><th>主要交易月份</th><td class="hl" colspan="3">雙數月：2、4、6、8、10、12 月</td><td class="off">—</td></tr>
           <tr><th>第一通知日</th><td class="hl">合約月份前一個月的<br>最後一個營業日</td><td class="hl">無（現金交割）</td><td class="hl">合約月份前一個月的<br>最後一個營業日</td><td class="off">無（現金交割）</td></tr>
           <tr class="liq"><th>流動性<br><small>日均成交量</small></th><td class="hl">約 28.2 萬口<br><span class="lq big">成交金額最大</span></td><td class="hl">成交量較少<br><span class="lq low">留意滑價</span></td><td class="hl">約 71.4 萬口<br><span class="lq big">成交口數最多</span></td><td class="off">約 8.7 萬口</td></tr>
-          <tr><th>最後交易日</th><td class="hl">合約月份<br>倒數第 3 個營業日</td><td class="hl">合約月份<b class="warn">前一個月</b>的<br>倒數第 3 個營業日</td><td class="hl">合約月份<br>倒數第 3 個營業日</td><td class="off">—</td></tr>
+          <tr><th>最後交易日</th><td class="hl">合約月份<br>倒數第 3 個營業日</td><td class="hl">合約月份<b class="wr">前一個月</b>的<br>倒數第 3 個營業日</td><td class="hl">合約月份<br>倒數第 3 個營業日</td><td class="off">—</td></tr>
         </tbody>
       </table>
     </div>
