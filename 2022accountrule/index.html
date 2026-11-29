@@ -734,6 +734,11 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
 .rp-c{color:#b8860b}
 .rs p.rs-pos{margin:14px 0 0}
 .rp-t{margin-top:22px}
+.apath{display:grid;grid-template-columns:repeat(2,minmax(0,240px));justify-content:center;gap:24px;margin:0 0 4px}
+.apath figure{position:relative;margin:0;border:1px solid var(--line);border-radius:16px;background:#f6f8fb;padding:12px}
+.apath img{width:100%;height:auto;border-radius:12px;display:block;cursor:zoom-in}
+.apath figcaption{margin-top:8px;text-align:center;font-size:14.5px;line-height:1.6}.apath figcaption b{color:#4f6a8a}
+@media (max-width:520px){.apath{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 
 </style>
 </head>
@@ -856,12 +861,17 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
     <div class="raise">
       <div class="rs"><div><b>人工申請</b><p>向所屬營業員提出，並提供財力證明。</p></div></div>
       <div class="rs"><div><b>線上申請</b><p>線上申請是由系統讀取期貨後台資料</p><p class="rs-pos"><b class="hl">沒有部位</b>：讀取<b>最新</b>的權益數<br><b class="hl">有部位</b>：讀取<b>前一天</b>的（可計算）權益數</p>
-        <b class="rp-t">線上申請路徑<span class="rp-c">（需含有憑證）</span></b>
+        <b class="rp-t">電腦版申請路徑<span class="rp-c">（需含有憑證）</span></b>
     <div class="rpath">
       <figure><span class="rp-n">1</span><img src="img/raise1.webp" alt="華南期貨官網首頁，點選客戶專區" width="1200" height="673" loading="lazy"><figcaption>到華南期貨官網，點「<b>客戶專區</b>」</figcaption></figure>
       <figure><span class="rp-n">2</span><img src="img/raise2.webp" alt="客戶服務專區登入畫面，選擇期貨用戶登入" width="1200" height="673" loading="lazy"><figcaption>選「<b>期貨用戶登入</b>」，輸入帳號密碼後點「<b>登入</b>」</figcaption></figure>
       <figure><span class="rp-n">3</span><img src="img/raise3.webp" alt="個人化服務中的期貨額度調整" width="1200" height="671" loading="lazy"><figcaption>在「個人化服務」點「<b>期貨額度調整</b>」</figcaption></figure>
     </div>
+        <b class="rp-t">手機 APP 申請路徑<span class="rp-c">（需含有憑證）</span></b>
+        <div class="apath">
+          <figure><span class="rp-n">1</span><img src="img/app1.webp" alt="華南永昌證券 APP 首頁，點選客戶專區" width="460" height="1000" loading="lazy"><figcaption>開啟<b>華南永昌證券 APP</b>，點「<b>客戶專區</b>」</figcaption></figure>
+          <figure><span class="rp-n">2</span><img src="img/app2.webp" alt="客戶專區個人化服務，點選期貨額度調整" width="460" height="1000" loading="lazy"><figcaption>在「個人化服務」點「<b>期貨額度調整</b>」</figcaption></figure>
+        </div>
       </div></div>
     </div>
     
