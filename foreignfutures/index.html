@@ -620,6 +620,8 @@ p.small{font-size:14px;color:var(--muted)}
 .rail a.past i{background:var(--olive);border-color:var(--olive)}
 .contact{background:var(--sky)}
 
+#platform + .plat{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:700px){#platform + .plat{grid-template-columns:minmax(0,1fr)}#platform + .plat .pla{flex-direction:row;align-items:center;gap:12px;padding:12px 14px}}
 </style>
 </head>
 <body>
@@ -748,7 +750,7 @@ p.small{font-size:14px;color:var(--muted)}
 
     <div class="qcard">
       <div class="qh"><span class="qn">Q5</span><h3>國外期貨的結算（最後交易）時間？</h3></div>
-      <p>海外期貨商品很多，每個商品的最後交易日都不同，請看華南期貨的<a href="https://events.entrust.com.tw/news/1437" target="_blank" rel="noopener">期貨商品行事曆</a>。特別要注意交割方式：</p>
+      <p>海外期貨商品很多，每個商品的最後交易日都不同，請看華南期貨官網的<a href="https://ft.entrust.com.tw/entrustFutures/productInfo/lastTradingDay.do?area_id=604433353c0000000c75caee842afc7d" target="_blank" rel="noopener">最後交易日</a>。特別要注意交割方式：</p>
       <div class="two">
         <div class="dl2"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 18 C20 10 44 10 44 18 L40 24 C54 30 56 54 32 56 C8 54 10 30 24 24Z" fill="currentColor"/><text x="32" y="47" text-anchor="middle" font-size="20" font-weight="900" fill="#fff">$</text></svg><b>現金交割</b><span>跟台指期一樣，注意<b>最後交易日</b>就好。常見：小道瓊、恆生、日經、A50。</span></div>
         <div class="dl2 phys"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="22" width="44" height="32" rx="4" fill="currentColor"/><path d="M10 30 H54 M32 22 V54" stroke="#fff" stroke-width="3"/><path d="M18 22 L24 10 H40 L46 22" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg><b>實物交割</b><span>為了避免客戶放到結算被要求實物交割，期貨商會在<b>最後交易日（或第一通知日）前幾天</b>請客戶平倉。</span></div>
@@ -830,7 +832,6 @@ p.small{font-size:14px;color:var(--muted)}
     <div class="plat">
       <a class="pla" href="/huananapp/"><span class="pl-tag m">手機</span><b>華南永昌證券 APP</b></a>
       <a class="pla" href="/ewinapp/"><span class="pl-tag m">手機</span><b>華南 e 指贏</b></a>
-      <a class="pla" href="/trading-platforms/"><span class="pl-tag">電腦</span><b>好神期</b></a>
       <a class="pla" href="/turbo2/"><span class="pl-tag">電腦</span><b>好神期 Ⅱ</b></a>
     </div>
 
