@@ -628,8 +628,11 @@ p.small{font-size:14.5px;color:var(--muted)}
 .rail a.on i{background:var(--theme);border-color:var(--theme)}
 .rail a.past i{background:var(--board);border-color:var(--board)}
 .contact{background:var(--sky)}
-
 @media (max-width:860px){.hero{background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='390' height='460'><circle cx='360' cy='40' r='18' fill='%23f0e2c4' opacity='.75'/><circle cx='18' cy='170' r='14' fill='%23d9e4e1' opacity='.85'/><circle cx='372' cy='300' r='14' fill='%23d9e4e1' opacity='.85'/><circle cx='30' cy='430' r='18' fill='%23f0e2c4' opacity='.65'/></svg>") center top/390px 460px repeat-y,#f6f3ee}}
+.note{border-left:0;border-radius:12px}
+.seg button.on{background:var(--theme);color:#fff;font-weight:700}
+@media (max-width:520px){.calc-out .acc-no{font-size:21px}}
+
 </style>
 </head>
 <body>
@@ -764,11 +767,12 @@ p.small{font-size:14.5px;color:var(--muted)}
     <h2 id="cut">什麼是斷頭、強制砍倉？</h2>
     <p>期貨是保證金交易，部位虧損時，帳面浮動虧損會影響帳戶的<b>風險指標</b>。當風險指標<b>低於 25%</b>，期貨商就會代為把部位反向沖銷，這就是常聽到的「斷頭」或「強制砍倉」。</p>
     <div class="calc">
-      <div class="calc-hd">🧮 大台砍倉試算</div>
+      <div class="calc-hd">🧮 砍倉試算</div>
+      <div class="calc-row"><span class="lbl">商品</span><div class="seg" id="prod"><button type="button" class="on" data-m="701000" data-p="200" data-n="大台">大台</button><button type="button" data-m="175250" data-p="50" data-n="小台">小台</button><button type="button" data-m="35050" data-p="10" data-n="微台">微台</button></div></div>
       <div class="calc-row"><label for="eq">帳戶權益數（元）</label><input id="eq" inputmode="numeric" value="800000"></div>
-      <div class="calc-row"><label for="lot">大台口數</label><input id="lot" inputmode="numeric" value="1"></div>
+      <div class="calc-row"><label for="lot">口數</label><input id="lot" inputmode="numeric" value="1"></div>
       <div class="calc-out" id="cutout"></div>
-      <p class="calc-note">以大台原始保證金 701,000 元、風險指標 25% 估算，未計手續費與交易稅，實際以期貨商計算為準。</p>
+      <p class="calc-note" id="cutnote"></p>
     </div>
 
     <h2 id="faq">交易期貨常見 Q&amp;A</h2>
@@ -786,8 +790,6 @@ p.small{font-size:14.5px;color:var(--muted)}
       <div class="sm"><span class="sm-n">2</span><span>期貨是<b>槓桿商品、有時間性</b>，風險大。交易前一定要了解商品規則：合約規格、交易時間、到期時間、結算方式，並留意自己的帳務風險。</span></div>
       <div class="sm warn"><span class="sm-n">!</span><span>交易期貨一定要找<b>合法期貨商</b>。地下期貨陷阱多，因此傾家蕩產的例子聽過太多，務必小心！</span></div>
     </div>
-
-    <div class="tip" data-label="還有問題嗎？">如果還有不清楚的地方，歡迎直接問我。祝大家交易順心順利 😊</div>
 
     <h4 class="sub">延伸閱讀</h4>
     <div class="more">
@@ -894,16 +896,20 @@ const links = [...document.querySelectorAll('#rail a')], ids = links.map(a => a.
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const k = ids.indexOf(e.target.id); links.forEach((a, i) => { a.classList.toggle('on', i === k); a.classList.toggle('past', i < k); }); } }), { rootMargin: '-90px 0px -70% 0px' });
 ids.forEach(id => { const el = document.getElementById(id); if (el) io.observe(el); });
 
-// 大台砍倉試算
+// 砍倉試算（大台／小台／微台）
 (() => {
-  const e = document.getElementById('eq'), l = document.getElementById('lot'), out = document.getElementById('cutout');
+  const e = document.getElementById('eq'), l = document.getElementById('lot'), out = document.getElementById('cutout'), note = document.getElementById('cutnote');
   if (!e) return;
-  const M = 701000;
+  let btn = document.querySelector('#prod button.on');
+  document.querySelectorAll('#prod button').forEach(b => b.addEventListener('click', () => { btn = b; document.querySelectorAll('#prod button').forEach(x => x.classList.toggle('on', x === b)); r(); }));
+  const num = v => parseFloat(String(v).replace(/[^\d.]/g, '')) || 0;
   const r = () => {
-    const eq = parseFloat(String(e.value).replace(/[^\d.]/g, '')) || 0, lots = Math.max(1, Math.round(parseFloat(String(l.value).replace(/[^\d.]/g, '')) || 1));
-    const line = M * lots * 0.25, loss = eq - line, pts = Math.floor(loss / (200 * lots));
-    if (eq < M * lots) { out.innerHTML = '<span class="bank-line">權益數低於 ' + (M * lots).toLocaleString() + ' 元的原始保證金，無法新建 ' + lots + ' 口大台。</span>'; return; }
-    out.innerHTML = '<span class="bank-line">風險指標 25% 時，權益數剩 ' + line.toLocaleString() + ' 元</span><span class="acc-no">約虧 ' + pts.toLocaleString() + ' 點會被砍倉</span><span class="bank-line">相當於虧損 ' + Math.round(loss).toLocaleString() + ' 元</span>';
+    const M = +btn.dataset.m, P = +btn.dataset.p, N = btn.dataset.n;
+    const eq = num(e.value), lots = Math.max(1, Math.round(num(l.value) || 1));
+    const line = M * lots * 0.25, loss = eq - line, pts = Math.floor(loss / (P * lots));
+    note.textContent = '以' + N + '原始保證金 ' + M.toLocaleString() + ' 元、每點 ' + P + ' 元、風險指標 25% 估算，未計手續費與交易稅，實際以期貨商計算為準。';
+    if (eq < M * lots) { out.innerHTML = '<span class="bank-line">權益數低於 ' + (M * lots).toLocaleString() + ' 元的原始保證金，無法新建 ' + lots + ' 口' + N + '。</span>'; return; }
+    out.innerHTML = '<span class="bank-line">風險指標 25% 時，權益數剩 ' + Math.round(line).toLocaleString() + ' 元</span><span class="acc-no">約虧 ' + pts.toLocaleString() + ' 點會被砍倉</span><span class="bank-line">相當於虧損 ' + Math.round(loss).toLocaleString() + ' 元</span>';
   };
   [e, l].forEach(x => x.addEventListener('input', r)); r();
 })();
