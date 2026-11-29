@@ -722,6 +722,14 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
 .rpath figcaption b{color:#4f6a8a}
 .rp-n{position:absolute;left:-10px;top:-10px;width:34px;height:34px;border-radius:50%;background:#1b222b;color:#fff;font-weight:900;display:grid;place-items:center;box-shadow:0 4px 10px rgba(0,0,0,.15)}
 .rnote{margin-top:22px}
+.steps-q{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps-q .sq.warn2{grid-column:1/-1}
+@media (max-width:700px){.steps-q{grid-template-columns:minmax(0,1fr)}}
+.rs > div{flex:1;min-width:0}
+.rp-t{display:block;margin:16px 0 12px;font-size:16px!important;color:#4f6a8a!important}
+.rs .rpath{margin:0 0 4px}
+.rs .rpath figure{background:#f6f8fb}
+@media (max-width:600px){.rs{padding:14px 12px}}
 
 </style>
 </head>
@@ -842,15 +850,17 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
 
     <h2 id="raise">如何申請調升</h2>
     <div class="raise">
-      <div class="rs"><span class="rs-n">1</span><div><b>人工</b><p>向所屬營業員提出，並提供財力證明。</p></div></div>
-      <div class="rs"><span class="rs-n">2</span><div><b>線上</b><p>線上申請是由系統讀取期貨後台資料：<br><b class="hl">沒有部位</b>：讀取<b>最新</b>的權益數<br><b class="hl">有部位</b>：讀取<b>前一天</b>的（可計算）權益數</p></div></div>
-    </div>
-    <h3 class="sub3">線上申請路徑</h3>
+      <div class="rs"><div><b>人工申請</b><p>向所屬營業員提出，並提供財力證明。</p></div></div>
+      <div class="rs"><div><b>線上申請</b><p>線上申請是由系統讀取期貨後台資料<br><b class="hl">沒有部位</b>：讀取<b>最新</b>的權益數<br><b class="hl">有部位</b>：讀取<b>前一天</b>的（可計算）權益數</p>
+        <b class="rp-t">線上申請路徑</b>
     <div class="rpath">
       <figure><span class="rp-n">1</span><img src="img/raise1.webp" alt="華南期貨官網首頁，點選客戶專區" width="1200" height="673" loading="lazy"><figcaption>到華南期貨官網，點「<b>客戶專區</b>」</figcaption></figure>
       <figure><span class="rp-n">2</span><img src="img/raise2.webp" alt="客戶服務專區登入畫面，選擇期貨用戶登入" width="1200" height="673" loading="lazy"><figcaption>選「<b>期貨用戶登入</b>」，輸入帳號密碼後點「<b>登入</b>」</figcaption></figure>
       <figure><span class="rp-n">3</span><img src="img/raise3.webp" alt="個人化服務中的期貨額度調整" width="1200" height="671" loading="lazy"><figcaption>在「個人化服務」點「<b>期貨額度調整</b>」</figcaption></figure>
     </div>
+      </div></div>
+    </div>
+    
     <div class="note rnote"><b>申請時間：</b>後台系統下午 4:30 以後無法處理額度調升，請在<b>平日下午 4:00 前</b>向所屬營業員提出申請。</div>
 
     <h2 id="lots">50 萬額度能留倉幾口？</h2>
