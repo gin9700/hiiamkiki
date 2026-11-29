@@ -530,27 +530,106 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
 .elig h2{color:#fff}
 .elig .chk{color:#f1f1ec}
 
+/* 原版頁首 */
+.oh{letter-spacing:normal;line-height:1.5;font-size:16px;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:#fff;border-bottom:1px solid #ececec;transition:box-shadow .3s}
+.oh.sc{box-shadow:0 2px 12px rgba(0,0,0,.08);border-bottom-color:transparent}
+.oh-in{display:flex;align-items:center;height:100px;transition:height .3s;padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px))}
+.oh-logo{margin-left:-14px}
+.oh-logo img{display:block;height:74px;width:auto;transition:height .3s}
+.oh.sc .oh-in,.oh.sc .oh-menu>li>a{height:80px}.oh.sc .oh-logo img{height:66px}.oh.sc .oh-menu>li>a::before{bottom:22px}
+.oh-nav{margin-left:auto}
+.oh-menu{list-style:none;margin:0;padding:0;display:flex;align-items:center}
+.oh-menu>li{position:relative}
+.oh-menu>li>a{display:flex;align-items:center;height:100px;transition:height .3s,color .2s;padding:0 15px;font-size:18px;font-weight:600;color:#313131;text-decoration:none;position:relative;transition:color .2s}
+.oh-menu>li.dd>a::after{content:"";width:5px;height:5px;border-right:1.3px solid currentColor;border-bottom:1.3px solid currentColor;transform:rotate(45deg);margin:-4px 0 0 7px}
+.oh-menu>li>a::before{content:"";position:absolute;left:15px;right:15px;bottom:30px;height:2px;background:#940808;transform:scaleX(0);transition:transform .25s}
+.oh-menu>li:hover>a,.oh-menu>li.on>a{color:#940808}
+.oh-menu>li:hover>a::before{transform:none}
+.oh-menu ul{list-style:none;margin:0;padding:0 20px;position:absolute;top:100%;left:0;width:240px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,.08);border:1px solid #ececec;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.oh-menu li:hover>ul,.oh-menu li:focus-within>ul{opacity:1;visibility:visible;transform:none}
+.oh-menu ul a{display:block;padding:13px 0;font-size:16px;font-weight:700;color:#313131;text-decoration:none;border-bottom:1px solid #ececec}
+.oh-menu ul li:last-child a{border-bottom:0}
+.oh-menu ul a:hover{color:#940808}
+.oh-tg{display:none}
+.oh-soc{display:flex;align-items:center;gap:12px;margin-left:16px}
+.oh-soc a{text-decoration:none;display:grid;place-items:center;color:#313131;transition:color .2s}
+.oh-soc a:hover{color:#940808}
+@font-face{font-family:"nvFA";src:url(/assets/fonts/fontawesome-webfont.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"nvPenci";src:url(/assets/fonts/penciicon.woff2) format("woff2");font-display:swap}
+.oh-fi{font-style:normal;font-size:26px;line-height:1;width:28px;text-align:center}
+.oh-fi.fb::before,.oh-fi.ig::before,.oh-fi.mail::before{font-family:"nvFA"}
+.oh-fi.fb::before{content:"\f09a"}.oh-fi.ig::before{content:"\f16d"}.oh-fi.mail::before{content:"\f0e0"}
+.oh-fi.line::before{font-family:"nvPenci";content:"\f107"}
+.oh-search,.oh-burger{background:none;border:0;padding:6px;cursor:pointer;color:#313131}
+.oh-search{margin-left:14px}
+.oh-search svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;display:block}
+.oh-burger{display:none;flex-direction:column;gap:5px}
+.oh-burger span{display:block;width:22px;height:2.4px;background:#111;border-radius:1px}
+.oh-sbox{position:absolute;right:max(28px,env(safe-area-inset-right,0px));top:100%;display:flex;gap:6px;background:#fff;border:1px solid #ececec;box-shadow:0 6px 18px rgba(0,0,0,.08);padding:10px;z-index:5}
+.oh-sbox[hidden]{display:none}
+.oh-sbox input[type=search]{width:240px;border:1px solid #ddd;padding:8px 10px;font:inherit;font-size:15px}
+.oh-sbox button{border:0;background:#940808;color:#fff;font:inherit;font-weight:700;padding:0 14px;cursor:pointer}
+.oh-mask{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:39}
+.oh-mask[hidden]{display:none}
+.oh a:focus-visible,.oh button:focus-visible{outline:2px solid #940808;outline-offset:2px}
+@media (max-width:1280px){.oh-menu>li>a{padding:0 10px;font-size:16px}.oh-menu>li>a::before{left:10px;right:10px}.oh-soc{gap:9px;margin-left:10px}.oh-fi{font-size:22px;width:24px}}
+@media (max-width:1100px){
+ .oh-in,.oh.sc .oh-in{height:84px;justify-content:center;position:relative;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+ .oh-logo{margin:0}.oh-logo img,.oh.sc .oh-logo img{height:62px}
+ .oh-burger{display:flex;position:absolute;left:max(12px,env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%)}
+ .oh-search{position:absolute;right:max(12px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);margin:0}
+ .oh-search svg{width:22px;height:22px}
+ .oh-soc{display:none}
+ .oh-nav{position:fixed;top:0;bottom:0;left:0;width:min(300px,82vw);background:#fff;z-index:40;overflow-y:auto;padding:24px 22px calc(24px + env(safe-area-inset-bottom,0px));padding-top:calc(24px + env(safe-area-inset-top,0px));transform:translateX(-100%);transition:transform .3s;margin:0}
+ .oh.open .oh-nav{transform:none}
+ .oh-menu{flex-direction:column;align-items:stretch}
+ .oh-menu>li{display:flex;flex-wrap:wrap;border-bottom:1px solid #ececec}
+ .oh-menu>li>a,.oh.sc .oh-menu>li>a{height:auto;padding:13px 0;flex:1;font-size:16px}
+ .oh-menu>li>a::before,.oh-menu>li.dd>a::after{display:none}
+ .oh-tg{display:block;width:40px;background:none;border:0;cursor:pointer;position:relative}
+ .oh-tg::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;border-right:1.5px solid #313131;border-bottom:1.5px solid #313131;transform:translate(-50%,-70%) rotate(45deg);transition:transform .2s}
+ .oh-menu li.x>.oh-tg::after{transform:translate(-50%,-30%) rotate(-135deg)}
+ .oh-menu ul{position:static;width:100%;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;padding:0 0 6px 14px;display:none}
+ .oh-menu li.x>ul{display:block}
+ .oh-menu ul a{font-size:15px;font-weight:500;padding:9px 0;border-bottom:0}
+ .oh-sbox{left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px))}
+ .oh-sbox input[type=search]{flex:1;width:auto;min-width:0}
+}
 </style>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap">
-    <a href="/" aria-label="華南期貨 KiKi 首頁"><img src="img/logo.webp" alt="華南期貨 HUA NAN FUTURES" width="360" height="165"></a>
-    <nav class="nav">
-      <div class="nav-links" id="navlinks">
-        <a href="/">Home</a>
-        <a href="/aboutkiki/">關於KIKI</a>
-        <a href="/openaccount/">開戶說明</a>
-        <a class="on" href="/tradetools/">下單軟體</a>
-        <a href="/catalogue-introduction/">商品介紹</a>
-        <a href="/multicharts-api/">程式交易</a>
-        <a href="/contact/">聯繫KIKI</a>
-        <a href="/blog/">期貨文章</a>
-      </div>
-      <a class="pill" href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">LINE 詢問</a>
-      <button type="button" class="menu-btn" id="menubtn" aria-label="開啟選單" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
-    </nav>
+<header class="oh" id="oh">
+ <div class="oh-in">
+  <button type="button" class="oh-burger" id="ohBurger" aria-label="開啟選單" aria-expanded="false" aria-controls="ohNav"><span></span><span></span><span></span></button>
+  <a class="oh-logo" href="/" aria-label="華南期貨 KiKi 首頁"><img src="img/logo.webp" alt="華南期貨 HUA NAN FUTURES" width="360" height="165"></a>
+  <nav class="oh-nav" id="ohNav" aria-label="主選單">
+   <ul class="oh-menu">
+    <li><a href="/">Home</a></li>
+    <li><a href="/aboutkiki/">關於KIKI</a></li>
+    <li class="dd"><a href="/openaccount/">開戶說明</a><button type="button" class="oh-tg" aria-label="展開開戶說明"></button>
+     <ul><li><a href="/openaccount/">開戶流程開戶方式</a></li><li><a href="/openaccount/#FAQ">期貨開戶常見問題</a></li><li><a href="/onlineapply/">線上開戶申請操作</a></li></ul></li>
+    <li class="dd"><a href="/faq/">交易相關</a><button type="button" class="oh-tg" aria-label="展開交易相關"></button>
+     <ul><li><a href="/firsttrade/">華南首次交易</a></li><li><a href="/faq/">交易下單FAQ</a></li><li><a href="/passwordlockandforget/#unlock">期貨密碼解鎖</a></li><li><a href="/passwordlockandforget/#reissue">期貨密碼補發</a></li><li><a href="/day-trading/">期貨當沖說明</a></li><li><a href="/2022accountrule/">期貨額度說明</a></li><li><a href="/risk/">風險砍倉說明</a></li><li><a href="/downloadteamviewer/">遠端連線服務</a></li><li><a href="/deposit-withdraw/">入金、出金介紹</a></li><li><a href="https://ft.entrust.com.tw/entrustFutures/productMargin/margin.do?area_id=6045532e8e000000198ed97cfa994f09" target="_blank" rel="noopener">期貨商品保證金</a></li><li><a href="https://ft.entrust.com.tw/entrustFutures/productInfo/lastTradingDay.do?area_id=604433353c0000000c75caee842afc7d" target="_blank" rel="noopener">外期最後交易日</a></li></ul></li>
+    <li class="dd on"><a href="/tradetools/">下單軟體</a><button type="button" class="oh-tg" aria-label="展開下單軟體"></button>
+     <ul><li><a href="/tradetools/#systeam-comparison">下單軟體比較</a></li><li><a href="/trading-platforms/">電腦下單軟體</a></li><li><a href="/trading-app/">手機下單APP</a></li><li><a href="https://www.entrust.com.tw/Marketing/cloudystock/index.html#block2" target="_blank" rel="noopener">雲端下單介紹</a></li><li><a href="https://www.entrust.com.tw/Marketing/cloudystock/weblearn.html" target="_blank" rel="noopener">網頁版教學</a></li><li><a href="https://www.entrust.com.tw/Marketing/cloudystock/applearn.html" target="_blank" rel="noopener">手機版教學</a></li></ul></li>
+    <li><a href="/catalogue-introduction/">商品介紹</a></li>
+    <li><a href="/multicharts-api/">程式交易</a></li>
+    <li><a href="/contact/">聯繫KIKI</a></li>
+    <li><a href="/blog/">期貨文章</a></li>
+   </ul>
+  </nav>
+  <div class="oh-soc">
+   <a href="https://www.facebook.com/hiiamkiki" target="_blank" rel="noopener" aria-label="Facebook"><i class="oh-fi fb"></i></a>
+   <a href="https://www.instagram.com/hnf.kiki" target="_blank" rel="noopener" aria-label="Instagram"><i class="oh-fi ig"></i></a>
+   <a href="mailto:9790@entrust.com.tw" aria-label="Email"><i class="oh-fi mail"></i></a>
+   <a href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener" aria-label="LINE"><i class="oh-fi line"></i></a>
   </div>
+  <button type="button" class="oh-search" id="ohSearchBtn" aria-label="搜尋" aria-expanded="false" aria-controls="ohSearch"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+ </div>
+ <form class="oh-sbox" id="ohSearch" action="https://www.google.com/search" method="get" target="_blank" hidden>
+  <input type="hidden" name="q" id="ohQ"><input type="search" id="ohQin" placeholder="搜尋本站文章…" aria-label="搜尋本站文章"><button type="submit">搜尋</button>
+ </form>
+ <div class="oh-mask" id="ohMask" hidden></div>
 </header>
 
 <section class="hero" id="top">
@@ -745,12 +824,24 @@ lb.addEventListener('click', () => { lb.hidden = true; });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.hidden = true; });
 
 // 手機選單
-const mb = document.getElementById('menubtn'), nl = document.getElementById('navlinks');
-mb.addEventListener('click', () => { const o = nl.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
 // 開戶進度條
 const links = [...document.querySelectorAll('#rail a')], ids = links.map(a => a.getAttribute('href').slice(1));
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const k = ids.indexOf(e.target.id); links.forEach((a, i) => { a.classList.toggle('on', i === k); a.classList.toggle('past', i < k); }); } }), { rootMargin: '-90px 0px -70% 0px' });
 ids.forEach(id => { const el = document.getElementById(id); if (el) io.observe(el); });
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ var b=document.getElementById('ohBurger'),n=document.getElementById('ohNav'),m=document.getElementById('ohMask'),h=document.getElementById('oh');
+ function close(){h.classList.remove('open');b.setAttribute('aria-expanded','false');m.hidden=true;}
+ b.addEventListener('click',function(){var o=!h.classList.contains('open');h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);m.hidden=!o;});
+ m.addEventListener('click',close);
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+ [].forEach.call(document.querySelectorAll('.oh-tg'),function(t){t.addEventListener('click',function(){t.parentNode.classList.toggle('x')})});
+ var sb=document.getElementById('ohSearchBtn'),sf=document.getElementById('ohSearch'),qi=document.getElementById('ohQin'),q=document.getElementById('ohQ');
+ sb.addEventListener('click',function(){sf.hidden=!sf.hidden;sb.setAttribute('aria-expanded',!sf.hidden);if(!sf.hidden)qi.focus();});
+ sf.addEventListener('submit',function(){q.value='site:hiiamkiki.com '+qi.value;});
+ var on=function(){h.classList.toggle('sc',window.scrollY>10)};on();window.addEventListener('scroll',on,{passive:true});
+});
 </script>
 </body>
 </html>
