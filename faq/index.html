@@ -579,6 +579,13 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
 .fq-upd{margin:22px 0 6px;font-size:13px;color:#8a8f96;text-align:right}
 .fq-back{display:inline-block;margin-top:6px;font-weight:900;color:#8a5a3a;text-decoration:none}
 .fq-back:hover{text-decoration:underline}
+.fq-back{display:block;width:260px;margin:18px 0 0;transition:transform .2s}
+.fq-back svg{width:100%;height:auto;display:block}
+.fq-back:hover{transform:translateX(-6px) rotate(-2deg);text-decoration:none}
+/* 頁底留白加大 */
+.nv-foot-ask{padding-top:40px;padding-bottom:34px}
+.nv-foot-row{padding-top:34px;padding-bottom:40px}
+@media (max-width:640px){.nv-foot-ask{padding-top:44px;padding-bottom:36px;gap:22px}.nv-foot-row{padding-top:36px;padding-bottom:44px;gap:26px}.nv-foot-t{gap:12px}}
 
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kameron:wght@700&display=swap">
@@ -734,7 +741,17 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
       <a class="nv-btn" href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">LINE 問 KiKi</a>
     </div>
     <p class="fq-upd">資料更新：2026 年 11 月｜實際規定以華南期貨公告為準，若有疑問請洽營業員。</p>
-    <a class="fq-back" href="/firsttrade/">← 回到華南期貨新手村</a>
+    <a class="fq-back" href="/firsttrade/" aria-label="回到華南期貨新手村">
+      <svg viewBox="0 0 300 120" aria-hidden="true">
+        <rect x="150" y="62" width="14" height="56" rx="3" fill="#8a6a4a" stroke="#4a3f44" stroke-width="3"/>
+        <path d="M44 14 H282 a8 8 0 0 1 8 8 V64 a8 8 0 0 1 -8 8 H44 L12 43 Z" fill="#4a3f44" transform="translate(4 4)"/>
+        <path d="M44 14 H282 a8 8 0 0 1 8 8 V64 a8 8 0 0 1 -8 8 H44 L12 43 Z" fill="#d79b5c" stroke="#4a3f44" stroke-width="3.5" stroke-linejoin="round"/>
+        <g stroke="#b97c3f" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M92 22 H140 M222 64 H262 M240 22 H268"/></g>
+        <circle cx="274" cy="43" r="4" fill="#8a6a4a"/>
+        <g transform="translate(52 28)"><path d="M0 12 L13 1 L26 12 V28 H0 Z" fill="#fff" stroke="#4a3f44" stroke-width="2.5" stroke-linejoin="round"/><path d="M-3 13 L13 -1 L29 13" fill="none" stroke="#c2403b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="9" y="17" width="8" height="11" fill="#c2403b"/></g>
+        <text x="172" y="51" text-anchor="middle" font-size="22" font-weight="900" fill="#3a2a1c" letter-spacing="1">回到新手村</text>
+      </svg>
+    </a>
   </div>
 </section>
 
