@@ -714,6 +714,10 @@ table.cmp td{text-align:center}table.cmp td.hl{white-space:normal}
 .al-case p{margin:6px 0 0;font-size:15px;line-height:1.85}
 .al-list{margin:0 0 8px;padding-left:20px}.al-list li{margin:0 0 6px;font-size:15px;line-height:1.8}
 .alert b{color:#9b2c2c}
+.upd{margin:10px 0 0;font-size:13px;color:var(--muted);text-align:right}
+.ywarn{display:flex;gap:12px;align-items:flex-start;background:#fff8dc;border:2px solid #f0c43c;border-radius:14px;padding:14px 16px;margin-top:12px}
+.yw-ic{flex:none;width:28px;height:28px;border-radius:50%;background:#f0b400;color:#fff;font-weight:900;display:grid;place-items:center}
+.ywarn p{margin:0;font-size:15.5px;line-height:1.8;color:#4a3b16}.ywarn b{color:#8a5a00}
 
 </style>
 </head>
@@ -865,6 +869,7 @@ table.cmp td{text-align:center}table.cmp td.hl{white-space:normal}
         <i>→</i>
         <div class="bad"><span>未處理</span><b>中午 12:00 起代為沖銷</b><small>期貨商代為平倉</small></div>
       </div>
+      <div class="ywarn"><span class="yw-ic">!</span><p><b>注意：</b>隔日開盤後，<b>任一時間點</b>整戶風險指標若低於 25%，一樣會執行代沖銷（<b>鐵則！</b>）。就算還在盤後追繳的補足期限內，也不例外。</p></div>
     </div>
 
     <div class="case" id="c4">
@@ -875,11 +880,11 @@ table.cmp td{text-align:center}table.cmp td.hl{white-space:normal}
           <thead><tr><th>情況</th><th>網路委託</th><th class="hl">多方、空方部位應平倉時間</th></tr></thead>
           <tbody>
             <tr><th>第一通知日（FND）<br>在最後交易日（LTD）<b>之前</b></th><td>只能下到 FND 前 2 個營業日</td><td class="hl">FND（不含當日）前 1 個營業日收盤前</td></tr>
-            <tr><th>第一通知日（FND）<br>在最後交易日（LTD）<b>之後</b></th><td>只能下到 LTD 前 2 個營業日</td><td class="hl">LTD（不含當日）前 1 個營業日收盤前</td></tr>
           </tbody>
         </table>
       </div>
       <div class="note"><b>沒在上述期間內平倉：</b>近月份的多方或空方部位，會在規定營業日的<b>次一營業日強制平倉</b>。各商品電子盤的最後交易時間和最後砍倉時間，可以在官網<a href="https://ft.entrust.com.tw/entrustFutures/productInfo/lastTradingDay.do?area_id=604433353c0000000c75caee842afc7d" target="_blank" rel="noopener">最後交易日</a>查詢，若有疑問可洽詢營業員。</div>
+      <p class="upd">資料更新：2026 年 11 月 29 日，依華南期貨官網<a href="https://ft.entrust.com.tw/entrustFutures/settlement/inner.do?id=603a0d7bc10000005a8ae176f3b3d16a" target="_blank" rel="noopener">〈外期實物交割強制平倉〉</a>核對。</p>
     </div>
 
     <h2 id="calc">風險指標試算：還能虧多少點？</h2>
