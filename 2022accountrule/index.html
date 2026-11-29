@@ -708,6 +708,20 @@ table.cmp td{text-align:center}table.cmp td.hl{background:#f6f8fb;color:#1b222b;
 table.cmp td.mid{background:#fff}.red{color:#c2263b}
 .qart{max-width:460px;width:100%;margin-left:auto}.qart svg{width:100%;height:auto;filter:drop-shadow(0 16px 28px rgba(31,42,54,.16))}
 @media (max-width:860px){.qart{margin:0 auto;max-width:360px}}
+.sq.warn2{border:2px solid #f0c43c;background:#fff8dc}.sq.warn2 .sq-n{background:#c98a00}.sq.warn2 b{color:#8a5a00}
+.raise{display:grid;gap:10px;margin:0 0 14px}
+.rs{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff}
+.rs-n{flex:none;width:34px;height:34px;border-radius:50%;background:#1b222b;color:#fff;font-weight:900;display:grid;place-items:center}
+.rs b{font-size:17px;color:#1b222b}.rs p{margin:4px 0 0;font-size:15px;line-height:1.9}
+.rs b.hl{font-size:14px;color:#fff;background:#4f6a8a;border-radius:6px;padding:1px 8px;margin-right:4px}
+.rs p b:not(.hl){font-size:inherit;color:#c2263b}
+.rpath{display:grid;gap:16px;margin:0 0 14px}
+.rpath figure{position:relative;margin:0;border:1px solid var(--line);border-radius:16px;background:#f6f8fb;padding:12px}
+.rpath img{width:100%;height:auto;border-radius:10px;display:block;cursor:zoom-in}
+.rpath figcaption{margin-top:8px;text-align:center;font-size:15px}
+.rpath figcaption b{color:#4f6a8a}
+.rp-n{position:absolute;left:-10px;top:-10px;width:34px;height:34px;border-radius:50%;background:#1b222b;color:#fff;font-weight:900;display:grid;place-items:center;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.rnote{margin-top:22px}
 
 </style>
 </head>
@@ -798,7 +812,8 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
       <summary>本文目錄</summary>
       <ol>
         <li><a href="#what">什麼是期貨交易額度</a></li>
-        <li><a href="#open">額度怎麼開通與調升</a></li>
+        <li><a href="#open">額度基本額與調升</a></li>
+        <li><a href="#raise">如何申請調升</a></li>
         <li><a href="#lots">50 萬額度能留倉幾口</a></li>
         <li><a href="#split">國內外額度分配</a></li>
         <li><a href="#proof">財力證明</a></li>
@@ -818,13 +833,25 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
     </div>
     <div class="tip" data-label="舉例">額度 50 萬、帳戶入金 100 萬，因為額度只有 50 萬，<b>在倉商品的保證金加起來不能超過 50 萬</b>。超過的委託會因為額度不足被退單。</div>
 
-    <h2 id="open">額度怎麼開通與調升？</h2>
+    <h2 id="open">額度基本額與調升</h2>
     <div class="steps-q">
-      <div class="sq"><span class="sq-n">新開戶</span><b>基本額度 50 萬</b><span>不需要另外提供財力證明。</span></div>
-      <div class="sq"><span class="sq-n">臨櫃調升</span><b>財力證明金額 × KYC 權重</b><span>想要超過 50 萬額度，需提供財力證明並完成 KYC 訪談。</span></div>
-      <div class="sq hl"><span class="sq-n">線上開戶</span><b>財力證明金額 × KYC 權重</b><span>一樣要提供財力＋KYC，<b>不論財力證明金額多高，最高 100 萬</b>。</span></div>
+      <div class="sq"><span class="sq-n">不附財力</span><b>新開戶基本額度 50 萬</b><span>不需要另外提供財力證明。</span></div>
+      <div class="sq"><span class="sq-n">附財力證明</span><b>財力證明金額 × KYC 權重</b><span>想要超過 50 萬額度，需提供財力證明並完成 KYC 訪談。</span></div>
+      <div class="sq warn2"><span class="sq-n">注意⚠️ 線上開戶</span><b>額度開通有最高限制 100 萬</b><span>不論財力證明金額多高，線上開戶額度最高 100 萬。</span></div>
     </div>
-    <div class="note"><b>申請時間：</b>後台系統下午 4:30 以後無法處理額度調升，請在<b>平日下午 4:00 前</b>向所屬營業員提出申請。</div>
+
+    <h2 id="raise">如何申請調升</h2>
+    <div class="raise">
+      <div class="rs"><span class="rs-n">1</span><div><b>人工</b><p>向所屬營業員提出，並提供財力證明。</p></div></div>
+      <div class="rs"><span class="rs-n">2</span><div><b>線上</b><p>線上申請是由系統讀取期貨後台資料：<br><b class="hl">沒有部位</b>：讀取<b>最新</b>的權益數<br><b class="hl">有部位</b>：讀取<b>前一天</b>的（可計算）權益數</p></div></div>
+    </div>
+    <h3 class="sub3">線上申請路徑</h3>
+    <div class="rpath">
+      <figure><span class="rp-n">1</span><img src="img/raise1.webp" alt="華南期貨官網首頁，點選客戶專區" width="1200" height="673" loading="lazy"><figcaption>到華南期貨官網，點「<b>客戶專區</b>」</figcaption></figure>
+      <figure><span class="rp-n">2</span><img src="img/raise2.webp" alt="客戶服務專區登入畫面，選擇期貨用戶登入" width="1200" height="673" loading="lazy"><figcaption>選「<b>期貨用戶登入</b>」，輸入帳號密碼後點「<b>登入</b>」</figcaption></figure>
+      <figure><span class="rp-n">3</span><img src="img/raise3.webp" alt="個人化服務中的期貨額度調整" width="1200" height="671" loading="lazy"><figcaption>在「個人化服務」點「<b>期貨額度調整</b>」</figcaption></figure>
+    </div>
+    <div class="note rnote"><b>申請時間：</b>後台系統下午 4:30 以後無法處理額度調升，請在<b>平日下午 4:00 前</b>向所屬營業員提出申請。</div>
 
     <h2 id="lots">50 萬額度能留倉幾口？</h2>
     <p>用目前保證金計算（大台原始保證金 701,000、小台 175,250、微台 35,050），新開戶的 50 萬基本額度：</p>
@@ -943,11 +970,12 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
     <b>本文目錄</b>
     <ol id="rail">
       <li><a href="#what"><i>1</i>什麼是額度</a></li>
-      <li><a href="#open"><i>2</i>開通與調升</a></li>
-      <li><a href="#lots"><i>3</i>能留倉幾口</a></li>
-      <li><a href="#split"><i>4</i>國內外分配</a></li>
-      <li><a href="#proof"><i>5</i>財力證明</a></li>
-      <li><a href="#compare"><i>6</i>新舊制比較</a></li>
+      <li><a href="#open"><i>2</i>基本額與調升</a></li>
+      <li><a href="#raise"><i>3</i>如何申請調升</a></li>
+      <li><a href="#lots"><i>4</i>能留倉幾口</a></li>
+      <li><a href="#split"><i>5</i>國內外分配</a></li>
+      <li><a href="#proof"><i>6</i>財力證明</a></li>
+      <li><a href="#compare"><i>7</i>新舊制比較</a></li>
       <li><a href="#faq"><i>?</i>常見 Q&amp;A</a></li>
     </ol>
     <a class="go-sm" href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">問額度調升 →</a>
