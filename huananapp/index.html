@@ -915,6 +915,9 @@ article h2{border-left-color:#345a7f}
  .hero .wrap::after{right:28px;width:90px;height:24px;top:8px}
 }
 
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:600px;margin:6px auto 18px}.two .one{margin:0;max-width:none}
+@media(max-width:480px){.two{gap:12px}.two .one figcaption{font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -1052,9 +1055,12 @@ article h2{border-left-color:#345a7f}
 
     <h2 id="account">查帳務：各幣別一目了然</h2>
     <p>這是我最推薦用這個 APP 的原因。以海外期貨為例，路徑是 <b>交易功能 › 海外期貨 › 外期-權益數查詢</b>。</p>
-    <figure class="one"><img src="img/equity.webp" alt="外期-權益數查詢，依幣別列出權益數、可動用保證金、風險指標" width="540" height="1174" loading="lazy"><figcaption>外期-權益數查詢</figcaption></figure>
+    <div class="two">
+      <figure class="one"><img src="img/equity.webp" alt="外期-權益數查詢，基幣、台幣、美元欄位的權益數、可動用保證金與風險指標" width="540" height="1174" loading="lazy"><figcaption>基幣、台幣、美元</figcaption></figure>
+      <figure class="one"><img src="img/equity-2.webp" alt="外期-權益數查詢往右滑，可以看到日圓等其他幣別" width="540" height="1174" loading="lazy"><figcaption>往右滑看日圓等幣別</figcaption></figure>
+    </div>
     <div class="rgrid">
-      <div class="rg"><span class="rg-i">1</span><b>依幣別分欄</b><span>基幣、台幣、美元、歐元、英鎊…分開列出，<b>帳戶裡每個幣別有多少一看就知道</b>，左右滑動可以看到更多幣別。</span></div>
+      <div class="rg"><span class="rg-i">1</span><b>依幣別分欄</b><span>基幣、台幣、美元、歐元、日圓…分開列出，<b>帳戶裡每個幣別有多少一看就知道</b>，左右滑動可以看到更多幣別。</span></div>
       <div class="rg"><span class="rg-i">2</span><b>權益數、可動用保證金</b><span>「可動用（出金）保證金」就是目前可以下新單或出金的金額。</span></div>
       <div class="rg"><span class="rg-i">3</span><b>風險指標</b><span>隨時注意風險指標，避免被代為沖銷。規則請看<a href="/risk/">砍倉說明</a>。</span></div>
     </div>
