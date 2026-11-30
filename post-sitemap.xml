@@ -799,28 +799,12 @@
 	</url>
 	<url>
 		<loc><![CDATA[https://hiiamkiki.com/qff/]]></loc>
-		<lastmod><![CDATA[2025-03-21T08:02:39+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-11-30T12:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2021/02/featureimage-9.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://lh3.googleusercontent.com/-8tmdhy7A4GE/YDb0FD-3ahI/AAAAAAAACaY/PjHAZOw6rHce29_v1vZkWqutyowF9YlBQCLcBGAsYHQ/s16000/image.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[https://lh3.googleusercontent.com/-s_b5C2h2fkg/YDb0J5mZAHI/AAAAAAAACac/4ThQ6RLwlKIMjn0f-0RoZk-CKloQIZs0QCLcBGAsYHQ/s16000/image.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2024/07/IMG_8931.jpeg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2022/06/lineqrcode.jpg]]>			</image:loc>
+				<![CDATA[/qff/img/og.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
