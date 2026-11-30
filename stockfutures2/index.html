@@ -988,7 +988,7 @@ article h2{border-left-color:#345a7f}
 .halt td.ng{color:#c2412c;font-weight:900}.halt td.okc{color:#2f8a6a;font-weight:900}
 @media(max-width:860px){.hero .wrap::before{inset:18px 6px 20px 6px;background:#dcc4e8;clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,0 100%)}.hero .wrap::after{top:18px;right:6px;width:40px;height:40px}.hero .wrap{filter:drop-shadow(6px 6px 0 #7a2f7a)}}
 @media(max-width:600px){.tt.halt{min-width:0;font-size:14px}.tt.halt th,.tt.halt td{padding:9px 8px}}
-.dtl{list-style:none;margin:30px 0 40px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;position:relative}
+.dtl{list-style:none;margin:30px 0 60px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;position:relative}
 .dtl::before{content:"";position:absolute;left:4%;right:4%;top:15px;height:4px;background:#e3d3ea;border-radius:2px}
 .dtl li{position:relative;padding-top:38px;display:flex;flex-direction:column;gap:4px}
 .dtl li::before{content:"";position:absolute;top:6px;left:0;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--c);box-sizing:border-box}
@@ -1001,6 +1001,7 @@ article h2{border-left-color:#345a7f}
 @media(max-width:760px){.dtl{grid-template-columns:minmax(0,1fr);gap:16px;padding-left:34px}.dtl::before{left:9px;right:auto;top:8px;bottom:8px;width:4px;height:auto}.dtl li{padding-top:0}.dtl li::before{left:-34px;top:2px}}
 .dtl-note{margin-top:6px}
 .dtl-h{margin-top:40px}
+.nb{display:inline-block}
 
 </style>
 </head>
@@ -1144,7 +1145,7 @@ article h2{border-left-color:#345a7f}
 
     <h2 id="div">除息怎麼處理</h2>
     <p>台積電目前一年配息 4 次。持有股票期貨雖然不會直接領股利，但期交所會做<b>契約調整</b>，把息值直接加進多單的權益數。有夜盤的股票期貨，契約調整會<b>提前到除息日前一天的夜盤開盤前</b>。</p>
-    <h3 class="sub dtl-h">時間軸：最晚什麼時候要有多單？</h3>
+    <h3 class="sub dtl-h"><span class="nb">Q：如果要參與除息，</span><span class="nb">最晚什麼時候要有部位？</span></h3>
     <p class="small dtl-note">以下用假設的日期：台積電 <b>6/18（四）除息</b>，每股配息 <b>5 元</b>，6/17 日盤結算價 2,280 元。</p>
     <ol class="dtl">
       <li class="k-buy"><span class="dt">6/17（三）13:45 前</span><b>最晚持有時間</b><span>除息日前一天的<b>日盤收盤（13:45）</b>時，手上要有多單，才分得到息值。</span><em>要持有到這裡</em></li>
