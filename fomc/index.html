@@ -965,6 +965,12 @@ article h2{border-left-color:#355a74}
 @media(max-width:600px){.hd{grid-template-columns:minmax(0,1fr)}}
 .sep{display:inline-block;font-size:11.5px;font-weight:900;color:#fff;background:#355a74;border-radius:999px;padding:1px 7px;margin:0 2px;vertical-align:1px}
 @media(max-width:600px){.tt.cal{min-width:0;font-size:14px}.tt.cal th,.tt.cal td{padding:9px 6px;white-space:normal}}
+/* 表格簡化：白底＋淡灰交錯 */
+.tt tbody td{background:#fff}.tt tbody tr:nth-child(even) td{background:#f5f7f9}
+.tt td{border-top-color:#e6eaee}
+.tablewrap{border-color:#e6eaee}
+.cal tr.next td{background:#fff!important}
+.cal tr.next td:first-child{box-shadow:inset 4px 0 0 #355a74}
 
 </style>
 </head>
