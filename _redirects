@@ -49,3 +49,9 @@
 /category/tradetools/tradeingapp    /blog/#tools    301
 /category/uncategorized/    /blog/#other    301
 /category/uncategorized    /blog/#other    301
+
+# 已刪除的憑證舊文章
+/certificate-faq/    /certificate/    301
+/certificate-faq    /certificate/    301
+/iesolution/    /certificate/    301
+/iesolution    /certificate/    301
