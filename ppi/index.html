@@ -969,7 +969,7 @@ article h2{border-left-color:#345a7f}
 
 /* ===== 通膨三兄弟：暖黃底、灰藍房子、奶油雲 ===== */
 :root{--theme:#355a74;--theme-soft:#e8eff4;--gold:#f6c94a;--gold-soft:#fff6da;--sky:#fffaf0;--brown:#2b4a60;--cocoa:#22384a;--brand:#c2412c}
-.hero{background:#fcebb4;color:#22384a;position:relative;overflow:hidden}
+.hero{background:#fbe6a7;color:#22384a;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 120'%3E%3Cg fill='%23c9a54a' opacity='.28'%3E%3Cpath d='M0 120V70l30-30 30 30v-30h24v-20l26-24 26 24v40h20l30-34 30 34v-16h26l26-28 26 28v50h22l28-30 28 30v-10h24l24-26 24 26v60H0z'/%3E%3C/g%3E%3C/svg%3E") 0 100%/480px 120px repeat-x;pointer-events:none}
 .hero .wrap{position:relative;z-index:1;padding:52px max(16px,env(safe-area-inset-right,0px)) 76px max(16px,env(safe-area-inset-left,0px))}
 .hero .wrap::before,.hero .wrap::after{content:none;display:none}
@@ -1029,6 +1029,7 @@ article h2{border-left-color:#355a74}
 .series li.soon b{color:#7b8794}
 .series li.soon em{font-style:normal;align-self:flex-start;font-size:11.5px;font-weight:900;color:#8a7440;background:#fff3cc;border-radius:999px;padding:1px 8px;margin-top:2px}
 @media(max-width:600px){.series ol{grid-template-columns:minmax(0,1fr)}.series li > div,.series li a{flex-direction:row;align-items:center;gap:10px;flex-wrap:wrap}}
+.series li a:hover{border-color:#355a74}
 
 </style>
 </head>
@@ -1128,7 +1129,7 @@ article h2{border-left-color:#355a74}
       <span>美國經濟數據系列</span>
       <ol>
         <li class="on"><div><i>① 通膨</i><b>CPI、PPI、PCE</b><small>你正在看這篇</small></div></li>
-        <li class="soon"><div><i>② 就業</i><b>非農、失業率</b><em>即將上線</em></div></li>
+        <li><a href="/nfp/"><i>② 就業</i><b>非農、失業率</b><small>就業數據</small></a></li>
         <li class="soon"><div><i>③ 利率</i><b>FOMC 利率決策</b><em>即將上線</em></div></li>
       </ol>
     </nav>
@@ -1246,7 +1247,7 @@ article h2{border-left-color:#355a74}
 
     <h4 class="sub">延伸閱讀</h4>
     <div class="more">
-      <a href="/foreignfutures/"><b>認識海外期貨</b><span>第一次交易國外期貨</span></a>
+      <a href="/nfp/"><b>美國就業數據</b><span>非農、失業率、初領失業金</span></a>
       <a href="/mymmesmnq/"><b>微型美股指數</b><span>微型道瓊、那斯達克、S&amp;P</span></a>
       <a href="/gc/"><b>黃金期貨</b><span>避險商品</span></a>
       <a href="/sxf/"><b>美國費城半導體期貨</b><span>在台灣交易費半</span></a>
