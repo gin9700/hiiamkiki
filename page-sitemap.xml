@@ -107,24 +107,16 @@
 	</url>
 	<url>
 		<loc><![CDATA[https://hiiamkiki.com/aboutkiki/]]></loc>
-		<lastmod><![CDATA[2026-10-07T07:50:57+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-11-30T12:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/elementor/thumbs/IMG_8931-qrru5hyhevvnax7hpzegie36sm4hfz1jr5qdtdpui8.jpeg]]>			</image:loc>
+				<![CDATA[/aboutkiki/img/hero.webp]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/elementor/thumbs/img_6130-ppohd5n5hwjv0w98a08indvrd0zt0a5sm02pid2dv4.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/elementor/thumbs/img_6132-ppohdisw5l1vjfq455xamak7of6y01m1bt7i88ivg0.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/elementor/thumbs/IMG_2976-q7vvpe4xvfyq5otyu7am97cj6n29bqc8f19th0stdc.jpg]]>			</image:loc>
+				<![CDATA[/aboutkiki/img/og.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
