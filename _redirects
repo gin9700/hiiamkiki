@@ -65,3 +65,11 @@
 # 遠端連線舊文章改為遠端協助分頁
 /downloadteamviewer/    /remote/    301
 /downloadteamviewer    /remote/    301
+
+# 舊下單軟體頁整併到下單軟體介紹
+/godgood/    /tradetools/#app    301
+/godgood    /tradetools/#app    301
+/trading-app/    /tradetools/#app    301
+/trading-app    /tradetools/#app    301
+/trading-platforms/    /tradetools/#pc    301
+/trading-platforms    /tradetools/#pc    301
