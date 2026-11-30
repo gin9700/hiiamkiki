@@ -850,6 +850,19 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
 .rgrid.two-col{grid-template-columns:1fr 1fr}
 .rgrid.two-col .rg-i{font-size:18px}
 @media(max-width:640px){.rgrid.two-col{grid-template-columns:1fr}}
+/* 天天期貨：淡粉＋珊瑚紅日式 */
+:root{--theme:#d9615a;--theme-soft:#fbe9e7;--gold:#e8908a;--gold-soft:#fbe4e1;--sky:#fdf1ef;--brown:#3a2a2a;--cocoa:#5a3a3a;--brand:#c44a43}
+.hero{background:#f9e8e6}
+.hero::after{background:#f3d3cf}
+.hero h1{color:#2a1f1f}.hero h1 em{color:#c44a43}
+.chip{color:#c44a43;border-color:#efc3bd}
+.go{background:#c44a43;box-shadow:0 10px 22px rgba(196,74,67,.25)}
+.quick{background:#5a3a3a}
+article h2{border-left-color:#d9615a}
+.rg-i{color:#d9615a}
+.tt th{background:#5a3a3a}
+.tt tbody tr:nth-child(even) td{background:#fdf4f3}
+.q{border-left-color:#e8908a}
 
 </style>
 </head>
@@ -900,25 +913,28 @@ table.cmp td.mid{background:#fff}.red{color:#c2263b}
     </div>
     <div class="dqart" aria-hidden="true">
       <svg viewBox="0 0 440 352">
-        <circle cx="226" cy="176" r="146" fill="#e7eef6"/>
-        <circle cx="380" cy="64" r="34" fill="#c8d8ea"/>
-        <circle cx="62" cy="284" r="24" fill="#d7e3ef"/>
-        <g transform="translate(150 70)">
-          <rect width="150" height="160" rx="16" fill="#fff" stroke="#1f314a" stroke-width="4"/>
-          <rect width="150" height="42" rx="16" fill="#c8102e"/><rect y="26" width="150" height="16" fill="#c8102e"/>
-          <path d="M0 42h150" stroke="#1f314a" stroke-width="4"/>
-          <circle cx="40" cy="0" r="7" fill="#1f314a"/><circle cx="110" cy="0" r="7" fill="#1f314a"/>
-          <text x="75" y="30" text-anchor="middle" font-size="18" font-weight="900" fill="#fff" font-family="Noto Sans TC,sans-serif">每日到期</text>
-          <text x="75" y="118" text-anchor="middle" font-size="66" font-weight="900" fill="#1f314a" font-family="Noto Sans TC,sans-serif">¥</text>
-          <text x="75" y="146" text-anchor="middle" font-size="14" font-weight="700" fill="#6e7a88" font-family="Noto Sans TC,sans-serif">日圓計價</text>
+        <circle cx="236" cy="176" r="146" fill="#fbe4e1"/>
+        <g transform="translate(120 96)">
+          <path d="M-14 8 Q 100 -14 214 8 L 206 30 Q 100 12 -6 30 Z" fill="#e8706a" stroke="#4a2f2f" stroke-width="3" stroke-linejoin="round"/>
+          <rect x="14" y="44" width="172" height="16" fill="#e8706a" stroke="#4a2f2f" stroke-width="3"/>
+          <rect x="88" y="30" width="24" height="16" fill="#fff" stroke="#4a2f2f" stroke-width="3"/>
+          <rect x="30" y="28" width="20" height="200" fill="#e8706a" stroke="#4a2f2f" stroke-width="3"/>
+          <rect x="150" y="28" width="20" height="200" fill="#e8706a" stroke="#4a2f2f" stroke-width="3"/>
+          <rect x="22" y="220" width="36" height="12" fill="#4a2f2f"/><rect x="142" y="220" width="36" height="12" fill="#4a2f2f"/>
         </g>
-        <g font-family="Noto Sans TC,sans-serif" font-weight="900" text-anchor="middle">
-          <g transform="translate(92 120)"><circle r="34" fill="#f4c542" stroke="#1f314a" stroke-width="4"/><text y="12" font-size="34" fill="#1f314a">$</text></g>
-          <g transform="translate(354 150)"><circle r="30" fill="#7189a6" stroke="#1f314a" stroke-width="4"/><text y="11" font-size="30" fill="#fff">€</text></g>
-          <g transform="translate(118 268)"><circle r="28" fill="#5f9a78" stroke="#1f314a" stroke-width="4"/><text y="10" font-size="28" fill="#fff">£</text></g>
-          <g transform="translate(330 270)"><circle r="32" fill="#d9786b" stroke="#1f314a" stroke-width="4"/><text y="11" font-size="26" fill="#fff">TRY</text></g>
+        <g transform="translate(220 186)" font-family="Noto Sans TC,sans-serif" font-weight="900" text-anchor="middle">
+          <circle r="34" fill="#fff" stroke="#4a2f2f" stroke-width="3"/><text y="14" font-size="40" fill="#c44a43">¥</text>
         </g>
-        <g fill="none" stroke="#1f314a" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"><path d="M124 132 C 140 150, 150 160, 152 170"/><path d="M324 158 C 312 166, 306 172, 300 178"/><path d="M144 256 C 156 246, 162 240, 168 232"/><path d="M300 258 C 292 248, 288 242, 284 234"/></g>
+        <g fill="#f0a3a0" stroke="#4a2f2f" stroke-width="2">
+          <g transform="translate(62 72)"><circle r="9"/><circle cx="14" cy="-6" r="9"/><circle cx="8" cy="10" r="9"/><circle cx="-8" cy="12" r="8"/></g>
+          <g transform="translate(386 120)"><circle r="9"/><circle cx="-14" cy="-6" r="9"/><circle cx="-8" cy="10" r="9"/></g>
+          <g transform="translate(70 300)"><circle r="8"/><circle cx="12" cy="-8" r="8"/><circle cx="14" cy="8" r="7"/></g>
+        </g>
+        <path d="M40 60 C 70 70, 80 90, 70 120" fill="none" stroke="#4a2f2f" stroke-width="4" stroke-linecap="round"/>
+        <path d="M410 100 C 390 120, 392 150, 400 170" fill="none" stroke="#4a2f2f" stroke-width="4" stroke-linecap="round"/>
+        <g transform="translate(360 250)" stroke="#4a2f2f" stroke-width="2.5" fill="#fff">
+          <path d="M-44 0 Q 0 -44 44 0 Z"/><path d="M-44 0 L 0 -30 L 44 0 M-22 -2 L0 -30 L22 -2" fill="none" stroke-width="1.6"/><path d="M0 0 V 54" fill="none"/>
+        </g>
       </svg>
     </div>
   </div>
