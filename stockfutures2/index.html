@@ -988,6 +988,19 @@ article h2{border-left-color:#345a7f}
 .halt td.ng{color:#c2412c;font-weight:900}.halt td.okc{color:#2f8a6a;font-weight:900}
 @media(max-width:860px){.hero .wrap::before{inset:18px 6px 20px 6px;background:#dcc4e8;clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,0 100%)}.hero .wrap::after{top:18px;right:6px;width:40px;height:40px}.hero .wrap{filter:drop-shadow(6px 6px 0 #7a2f7a)}}
 @media(max-width:600px){.tt.halt{min-width:0;font-size:14px}.tt.halt th,.tt.halt td{padding:9px 8px}}
+.dtl{list-style:none;margin:30px 0 40px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;position:relative}
+.dtl::before{content:"";position:absolute;left:4%;right:4%;top:15px;height:4px;background:#e3d3ea;border-radius:2px}
+.dtl li{position:relative;padding-top:38px;display:flex;flex-direction:column;gap:4px}
+.dtl li::before{content:"";position:absolute;top:6px;left:0;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--c);box-sizing:border-box}
+.dtl .dt{font-size:13px;font-weight:900;color:var(--c)}
+.dtl li > b{font-size:17px;color:var(--cocoa)}.dtl li > span b{font-size:inherit;color:var(--cocoa)}
+.dtl li > span:not(.dt){font-size:14px;line-height:1.7;color:#4a3a4e}
+.dtl em{font-style:normal;align-self:flex-start;margin-top:4px;font-size:13px;font-weight:900;color:#fff;background:var(--c);border-radius:999px;padding:2px 10px}
+.dtl .k-buy{--c:#d9614a}.dtl .k-pay{--c:#2f8a6a}.dtl .k-late{--c:#9a8aa0}.dtl .k-ex{--c:#7a2f7a}
+.dtl .k-late > b{color:#7d6f82}
+@media(max-width:760px){.dtl{grid-template-columns:minmax(0,1fr);gap:16px;padding-left:34px}.dtl::before{left:9px;right:auto;top:8px;bottom:8px;width:4px;height:auto}.dtl li{padding-top:0}.dtl li::before{left:-34px;top:2px}}
+.dtl-note{margin-top:6px}
+.dtl-h{margin-top:40px}
 
 </style>
 </head>
@@ -1130,33 +1143,34 @@ article h2{border-left-color:#345a7f}
     <p>夜盤的完整制度，可以看<a href="/ahtrade/">國內期貨盤後交易制度</a>。</p>
 
     <h2 id="div">除息怎麼處理</h2>
-    <p>台積電目前一年配息 4 次。有夜盤的股票期貨，遇到<b>只有現金股利</b>時，契約調整會<b>提前到除息日前一天開始的夜盤</b>，而且夜盤照常交易：</p>
-    <div class="tl3">
-      <div class="d"><b>除息日前一天</b>
-        <div class="s day"><i>日盤</i>照常交易，收盤後公布結算價</div>
-        <div class="s night hot"><i>夜盤：開盤前完成契約調整</i>照常交易</div>
-      </div>
-      <div class="d"><b>除息日</b>
-        <div class="s day"><i>日盤</i>延續夜盤調整後的契約</div>
-        <div class="s night"><i>夜盤</i>照常交易</div>
-      </div>
-      <div class="d"><b>調整內容</b>
-        <div class="s day" style="min-height:0"><i>代號</i>不變</div>
-        <div class="s night" style="min-height:0"><i>開盤參考價</i>結算價扣掉息值</div>
-        <div class="s night" style="min-height:0"><i>權益數</i>買方加、賣方減</div>
-      </div>
-    </div>
+    <p>台積電目前一年配息 4 次。持有股票期貨雖然不會直接領股利，但期交所會做<b>契約調整</b>，把息值直接加進多單的權益數。有夜盤的股票期貨，契約調整會<b>提前到除息日前一天的夜盤開盤前</b>。</p>
+    <h3 class="sub dtl-h">時間軸：最晚什麼時候要有多單？</h3>
+    <p class="small dtl-note">以下用假設的日期：台積電 <b>6/18（四）除息</b>，每股配息 <b>5 元</b>，6/17 日盤結算價 2,280 元。</p>
+    <ol class="dtl">
+      <li class="k-buy"><span class="dt">6/17（三）13:45 前</span><b>最晚持有時間</b><span>除息日前一天的<b>日盤收盤（13:45）</b>時，手上要有多單，才分得到息值。</span><em>要持有到這裡</em></li>
+      <li class="k-pay"><span class="dt">6/17（三）17:25 夜盤開盤前</span><b>息值入帳</b><span>期交所完成契約調整：<b>多單權益數直接加上息值</b>，空單扣掉同樣金額；開盤參考價從 2,280 變成 2,275。</span><em>小型 ＋500／標準 ＋10,000</em></li>
+      <li class="k-late"><span class="dt">6/17（三）17:25 之後</span><b>這時才買，沒有息</b><span>夜盤交易的已經是<b>除息後的契約</b>，價格已扣掉息值，不會再加權益數。</span><em>沒有息值</em></li>
+      <li class="k-ex"><span class="dt">6/18（四）</span><b>除息日</b><span>現股除息交易。夜盤屬於 6/18 這個交易日，所以息值會出現在 6/18 的對帳單上。</span><em>對帳單看得到</em></li>
+    </ol>
+    <div class="tablewrap"><table class="tt cmp2">
+      <thead><tr><th>同樣想參與除息</th><th>持有現股</th><th>持有台積電股期</th></tr></thead>
+      <tbody>
+        <tr><td>最晚持有時間</td><td>除息前一天收盤前買進</td><td>除息前一天<b>日盤收盤 13:45</b> 時持有</td></tr>
+        <tr><td>息值什麼時候拿到</td><td>等公司公告的<b>發放日</b>才入帳</td><td><b>除息前一天晚上</b>直接加進權益數</td></tr>
+        <tr><td>要不要準備全額</td><td>要，1 張約 228 萬</td><td>不用，小型 1 口保證金約 3 萬</td></tr>
+      </tbody>
+    </table></div>
     <h3 class="sub">試算：假設每股配息 5 元</h3>
     <p>除息日前一天日盤結算價 2,280 元：</p>
     <div class="tablewrap"><table class="tt cmp2">
       <thead><tr><th>項目</th><th>小型台積電（100 股）</th><th>台積電期貨（2,000 股）</th></tr></thead>
       <tbody>
         <tr><td>夜盤開盤參考價</td><td colspan="2">2,280 － 5 ＝ <b>2,275</b></td></tr>
-        <tr><td>買方權益數</td><td class="up">＋500</td><td class="up">＋10,000</td></tr>
-        <tr><td>賣方權益數</td><td class="dn">－500</td><td class="dn">－10,000</td></tr>
+        <tr><td>多單（買方）權益數</td><td class="up">＋500</td><td class="up">＋10,000</td></tr>
+        <tr><td>空單（賣方）權益數</td><td class="dn">－500</td><td class="dn">－10,000</td></tr>
       </tbody>
     </table></div>
-    <p class="small">試算數字為假設，實際配息金額和除息日以台積電公告、期交所契約調整公告為準。</p>
+    <p class="small">日期和配息金額為假設，實際除息日和配息以台積電公告、期交所契約調整公告為準。期貨的息值是用調整權益數的方式給，開盤參考價也同步扣掉息值，所以除息本身不會讓多單多賺或少賺。</p>
     <div class="note"><b>除權、減資、現金增資、合併：</b>這些要調整約定標的物，<b>代號會變更</b>，契約調整維持在生效日日盤生效，<b>生效日前一天的夜盤暫停交易</b>。</div>
 
     <h2 id="halt">什麼情況會暫停交易</h2>
