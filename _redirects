@@ -61,3 +61,7 @@
 # MultiCharts 舊文章整併到程式交易頁
 /multicharts/    /multicharts-api/    301
 /multicharts    /multicharts-api/    301
+
+# 遠端連線舊文章改為遠端協助分頁
+/downloadteamviewer/    /remote/    301
+/downloadteamviewer    /remote/    301
