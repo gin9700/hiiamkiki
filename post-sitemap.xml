@@ -1582,8 +1582,18 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[https://hiiamkiki.com/nfp/]]></loc>
+		<loc><![CDATA[https://hiiamkiki.com/fomc/]]></loc>
 		<lastmod><![CDATA[2026-11-30T12:00:00+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/fomc/img/og.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[https://hiiamkiki.com/nfp/]]></loc>
+		<lastmod><![CDATA[2026-11-30T13:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
@@ -1593,7 +1603,7 @@
 	</url>
 	<url>
 		<loc><![CDATA[https://hiiamkiki.com/ppi/]]></loc>
-		<lastmod><![CDATA[2026-11-30T12:00:00+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-11-30T13:00:00+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
