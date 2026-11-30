@@ -974,6 +974,13 @@ article h2{border-left-color:#355a74}
 .dot{margin:8px 0 16px;border:1px solid #e6eaee;border-radius:16px;background:#fff;padding:14px 14px 10px}
 .dot svg{width:100%;height:auto;display:block}
 .dot figcaption{font-size:13.5px;color:var(--muted);line-height:1.7;margin-top:6px}
+/* 系列導覽：目前這篇用該篇主圖底色，滑過其他篇顯示該篇底色 */
+.series li:nth-child(1){--sc:#fbe6a7;--sb:#e8c96a}
+.series li:nth-child(2){--sc:#dcebf4;--sb:#a9c6da}
+.series li:nth-child(3){--sc:#dcefe2;--sb:#a7cfb3}
+.series li.on > div{background:var(--sc);border-color:var(--sb)}
+.series li.on i{color:#355a74}.series li.on b{color:#22384a}.series li.on small{color:#4a6275}
+.series li a:hover{background:var(--sc);border-color:var(--sb)}
 
 </style>
 </head>
