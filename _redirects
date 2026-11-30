@@ -57,3 +57,7 @@
 /iesolution    /certificate/    301
 /creditcard/    /blog/    301
 /creditcard    /blog/    301
+
+# MultiCharts 舊文章整併到程式交易頁
+/multicharts/    /multicharts-api/    301
+/multicharts    /multicharts-api/    301
