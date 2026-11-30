@@ -1003,6 +1003,7 @@ article h2{border-left-color:#345a7f}
 .tt th+th,.tt td+td{border-left:1.5px solid #fff}
 .tt tbody td{background:#f5f8fb}.tt tbody tr:nth-child(even) td{background:#e9f0f7}
 .cmp3 td:last-child{background:#e4effa}.cmp3 tbody tr:nth-child(even) td:last-child{background:#d8e7f6}
+.sub.sqh{display:flex;align-items:flex-start;gap:9px;margin-top:32px}.sub.sqh::before{content:"";flex:none;width:10px;height:10px;margin-top:.5em;background:#2f7fc1}
 
 </style>
 </head>
@@ -1121,7 +1122,7 @@ article h2{border-left-color:#345a7f}
         <tr><td>小型 ETF 期貨</td><td>1,000 單位</td><td>3 檔</td></tr>
       </tbody>
     </table></div>
-    <h3 class="sub">合約規格</h3>
+    <h3 class="sub sqh">合約規格</h3>
     <div class="tablewrap"><table class="tt cmp2">
       <thead><tr><th>項目</th><th>內容</th></tr></thead>
       <tbody>
@@ -1154,7 +1155,7 @@ article h2{border-left-color:#345a7f}
       <div class="card2"><span class="ct">買 1 口個股期貨</span><b>54,000 元</b><span>200 × 270，只要原始保證金，大約是現股的 13.5%。</span></div>
     </div>
     <p>每檔股票屬於哪個級距，請查<a href="https://www.taifex.com.tw/cht/5/stockMargining" target="_blank" rel="noopener">期交所股票期貨保證金一覽表</a>。ETF 期貨的保證金是公告固定金額，不用比例計算。</p>
-    <h3 class="sub">保證金試算</h3>
+    <h3 class="sub sqh">保證金試算</h3>
     <div class="calc" id="scalc">
       <div class="calc-in">
         <label>契約<select id="s-u"><option value="2000" selected>個股期貨（2,000 股）</option><option value="100">小型（100 股）</option></select></label>
@@ -1208,7 +1209,7 @@ article h2{border-left-color:#345a7f}
     </ol>
     <p class="small">停券期是停止過戶日前 6 個營業日起，停止融券賣出 4 天。實際日期請查證交所「停資停券預告表」；有夜盤的股票期貨，除息契約調整會提前到除息前一天的夜盤，請看<a href="/stockfutures2/#div">台積電股期夜盤</a>。</p>
 
-    <h3 class="sub">用股期參與填息</h3>
+    <h3 class="sub sqh">用股期參與填息</h3>
     <p>假設 A 股除息前 200 元，配息 5 元，除息參考價 195 元。<b>如果之後填息回到 200 元</b>：</p>
     <div class="vs">
       <div class="vs-c">
@@ -1236,7 +1237,7 @@ article h2{border-left-color:#345a7f}
     </div>
     <p>契約調整後的新代號和內容，可以看<a href="https://www.taifex.com.tw/cht/11/adjustContract" target="_blank" rel="noopener">期交所契約調整公告</a>。</p>
 
-    <h3 class="sub">除權息會影響損益嗎？</h3>
+    <h3 class="sub sqh">除權息會影響損益嗎？</h3>
     <p><b>不會。</b>除息是在權益數加減，除權是調整股數讓契約價值不變，所以計算損益時要用<b>調整後的契約價值</b>相減：</p>
     <div class="tablewrap"><table class="tt cmp2">
       <thead><tr><th>例子</th><th>怎麼調整</th></tr></thead>
@@ -1245,7 +1246,7 @@ article h2{border-left-color:#345a7f}
         <tr><td>B 股除權<br><small>每股股票股利 0.5 元（0.05 股）</small></td><td>原股價 21 元，契約價值 21 × 2,000 ＝ 42,000<br>調整後股價 21 ÷ 1.05 ＝ 20 元，股數 2,100 股，契約價值 20 × 2,100 ＝ 42,000 不變</td></tr>
       </tbody>
     </table></div>
-    <h3 class="sub">實例：同時除權息</h3>
+    <h3 class="sub sqh">實例：同時除權息</h3>
     <p>C 股 6/17 除權息，現金股利 1 元、股票股利 0.2 元（0.02 股）。6/16 賣出 1 口在 71 元，6/17 買回在 68 元：</p>
     <ol class="steps-ol">
       <li><b>除息：</b>71 元扣掉 1 元變成 70 元，契約價值 70 × 2,000 ＝ 140,000。看起來多賺了 1 元，但空單權益數會扣掉 2,000 元。</li>
