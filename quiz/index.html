@@ -894,6 +894,12 @@ body{background:var(--paper)}
 .nv-foot{margin-top:0!important}
 :root{--red:#8c1c13}
 .nv-foot{margin-top:40px}
+
+.qzbody .more{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.qzbody .more{grid-template-columns:minmax(0,1fr)}}
+.qz-back{display:block;width:240px;margin:22px 0 0 auto;transition:transform .2s}
+.qz-back svg{width:100%;height:auto;display:block;filter:url(#skRough)}
+.qz-back:hover{transform:translateX(-6px) rotate(-2deg)}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kameron:wght@700&display=swap">
 </head>
@@ -1016,8 +1022,18 @@ body{background:var(--paper)}
       <a href="/risk/"><b>期貨砍倉說明</b><span>強制代沖銷 4 種情況</span></a>
       <a href="/ahtrade/#risk"><b>夜盤風險指標怎麼算</b><span>豁免與非豁免商品</span></a>
       <a href="/day-trading/"><b>期貨當沖</b><span>保證金減半規則</span></a>
-      <a href="/firsttrade/"><b>回新手村</b><span>8 個任務開始交易</span></a>
     </div>
+    <a class="fq-back qz-back" href="/firsttrade/" aria-label="回到華南期貨新手村">
+      <svg class="sk" viewBox="0 0 300 120" aria-hidden="true">
+        <rect x="150" y="62" width="14" height="56" rx="3" fill="#c9a27a" stroke="#3a2f2c" stroke-width="3"/>
+        
+        <path d="M44 14 H282 a8 8 0 0 1 8 8 V64 a8 8 0 0 1 -8 8 H44 L12 43 Z" fill="#e6c28f" stroke="#3a2f2c" stroke-width="2.4" stroke-linejoin="round"/>
+        <g stroke="#b97c3f" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M92 22 H140 M222 64 H262 M240 22 H268"/></g>
+        <circle cx="274" cy="43" r="4" fill="#c9a27a"/>
+        <g transform="translate(52 28)"><path d="M0 12 L13 1 L26 12 V28 H0 Z" fill="#fff" stroke="#3a2f2c" stroke-width="2.5" stroke-linejoin="round"/><path d="M-3 13 L13 -1 L29 13" fill="none" stroke="#b8432f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="9" y="17" width="8" height="11" fill="#b8432f"/></g>
+        <text x="172" y="51" text-anchor="middle" font-size="22" font-weight="700" fill="#3a2f2c" font-family="LXGW WenKai TC,serif" letter-spacing="2">回到新手村</text>
+      </svg>
+    </a>
 
   </article>
 </div>
