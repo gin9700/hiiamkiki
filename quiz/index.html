@@ -1045,10 +1045,10 @@ body{background:var(--paper)}
   document.getElementById('qzN').textContent=n;document.getElementById('qzS').textContent=s;
   var end=document.getElementById('qzEnd');end.hidden=n<N;
   if(n===N){document.getElementById('qzF').textContent=s;
-   var t,p;if(s===N){t='傳說級冒險者！';p='10 關全部過關，村長可以放心讓你出村了！交易時一樣記得設停損、不要滿倉喔～';}
-   else if(s>=N-2){t='老練冒險者！';p='只差一點點就滿分了～答錯的關卡點「看詳細說明」補一下裝備，有問題隨時找村長。';}
-   else if(s>=5){t='見習冒險者';p='答錯的關卡點「看詳細說明」補補裝備，不懂的地方直接問 KiKi 村長～';}
-   else{t='新手冒險者';p='先別急著出村！因為這些都是交易前一定要懂的觀念，答錯的關卡點再好好「看詳細說明」，不懂的地方也可以直接問 KiKi 村長';}
+   var t,p;if(s===N){t='傳說級冒險者！';p='恭喜 10 關全部過關！村長可以放心讓你出村了，交易時一樣記得設停損、帳戶不要過於滿倉留意風險喔！';}
+   else if(s>=N-2){t='老練冒險者！';p='只差一點點就滿分了～沒關係，答錯的關卡點「看詳細說明」再加強一下，有問題隨時找村長。';}
+   else if(s>=6){t='見習冒險者';p='答錯的關卡點「看詳細說明」再加強一下，不懂的地方可以直接問 KiKi 村長。';}
+   else{t='新手冒險者';p='先別急著出村！因為這些都是交易前一定要懂的觀念，答錯的關卡點「看詳細說明」補強補強，不懂的地方也可以直接問 KiKi 村長。';}
    document.getElementById('qzT').textContent=t;document.getElementById('qzP').textContent=p;}
  }
  qs.forEach(function(q){q.querySelectorAll('.qz-b button').forEach(function(b){b.addEventListener('click',function(){
