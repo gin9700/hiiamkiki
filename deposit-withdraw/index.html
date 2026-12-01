@@ -617,6 +617,12 @@ mark{background:linear-gradient(transparent 55%,#f8dfb8 55%);color:inherit;font-
  </style>
  <div class="oh-mask" id="ohMask" hidden></div>
 </header>
+<button type="button" class="kk-top" id="kkTop" aria-label="回到最上方"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg></button>
+<style>.kk-top{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:30;width:46px;height:46px;border-radius:50%;border:0;padding:0;background:rgba(29,26,23,.78);box-shadow:0 6px 16px rgba(0,0,0,.18);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .2s}
+.kk-top.on{opacity:1;visibility:visible;transform:none}.kk-top:hover{background:#940808}
+.kk-top svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:640px){.kk-top{width:42px;height:42px;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px))}}</style>
+<script>(function(){var t=document.getElementById('kkTop');if(!t)return;var f=function(){t.classList.toggle('on',window.scrollY>500)};f();window.addEventListener('scroll',f,{passive:true});t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});})();</script>
 
 <section class="hero" id="top">
   <div class="wrap">
