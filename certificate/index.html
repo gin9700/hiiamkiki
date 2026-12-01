@@ -747,6 +747,11 @@ table.cmp td{text-align:center}table.cmp td.hl{white-space:normal}
  .oh-sbox{left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px))}
  .oh-sbox input[type=search]{flex:1;width:auto;min-width:0}
 }
+.way.on{border-color:var(--rose,#b3261e);box-shadow:0 0 0 2px rgba(179,38,30,.12);background:#fffaf8}
+.way.on span{color:var(--rose,#b3261e)}
+.js-ways .wpane{display:none}.js-ways .wpane.on{display:block;animation:wpIn .25s ease}
+@keyframes wpIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.wtip{margin:4px 0 22px;padding:12px 16px;border:1px dashed var(--line);border-radius:12px;color:#8a7b6d;font-size:14.5px;text-align:center}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "BlogPosting", "@id": "https://hiiamkiki.com/certificate/#article", "headline": "電腦憑證下載｜客戶專區憑證、Webca 憑證申請", "description": "手機憑證和電腦憑證各自獨立，要分開申請。用電腦下單前，請先裝好「客戶專區憑證」和「Webca 憑證」，這篇一步步教你申請華南期貨的兩種電腦憑證。", "image": "https://hiiamkiki.com/certificate/img/og.png", "url": "https://hiiamkiki.com/certificate/", "mainEntityOfPage": "https://hiiamkiki.com/certificate/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2021-10-22T00:53:41+08:00", "dateModified": "2026-11-30T19:35:27+00:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/certificate/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "期貨文章", "item": "https://hiiamkiki.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "電腦憑證下載", "item": "https://hiiamkiki.com/certificate/"}]}]}</script>
 </head>
@@ -900,30 +905,36 @@ table.cmp td{text-align:center}table.cmp td.hl{white-space:normal}
       <a class="way" href="#w-web"><span>方式 D</span><b>網頁下載小幫手</b></a>
     </div>
 
-    <h3 class="sub3" id="w-turbo">方式 A：透過好神期 Ⅱ</h3>
+    <div class="wpane" id="w-turbo">
+    <h3 class="sub3">方式 A：透過好神期 Ⅱ</h3>
     <p>登入畫面就有「<b>申請憑證</b>」按鈕，輸入基本資料後按登入，登入成功後再按「<b>憑證申請</b>」。</p>
     <div class="pair">
       <figure><img src="img/w01.webp" alt="好神期二登入畫面的申請憑證按鈕" width="411" height="457" loading="lazy"></figure>
       <figure><img src="img/w02.webp" alt="憑證管理工具登入後按憑證申請" width="444" height="777" loading="lazy"></figure>
     </div>
-
-    <h3 class="sub3" id="w-thor">方式 B：透過雷神</h3>
+    </div>
+    <div class="wpane" id="w-thor">
+    <h3 class="sub3">方式 B：透過雷神</h3>
     <p>登入後，在上方表頭找到「<b>憑證作業</b>」→「<b>查詢新版憑證狀態</b>」，再按「<b>憑證申請</b>」。</p>
     <div class="pair">
       <figure class="wide"><img src="img/w03.webp" alt="雷神表頭的憑證作業" width="624" height="99" loading="lazy"></figure>
       <figure><img src="img/w04.webp" alt="查詢新版憑證狀態，按憑證申請" width="456" height="238" loading="lazy"></figure>
     </div>
-
-    <h3 class="sub3" id="w-efa">方式 C：透過華南 e指發</h3>
+    </div>
+    <div class="wpane" id="w-efa">
+    <h3 class="sub3">方式 C：透過華南 e指發</h3>
     <p>登入後，在上方表頭找到「<b>功能</b>」→「<b>憑證作業</b>」→「<b>憑證申請</b>」。</p>
     <figure class="single"><img src="img/w05.webp" alt="e指發功能選單中的憑證作業" width="1002" height="860" loading="lazy"></figure>
-
-    <h3 class="sub3" id="w-web">方式 D：網頁下載憑證小幫手</h3>
+    </div>
+    <div class="wpane" id="w-web">
+    <h3 class="sub3">方式 D：網頁下載憑證小幫手</h3>
     <p>直接下載「<b>憑證管理工具</b>」：<a href="https://www.entrust.com.tw/upload/entrust/ftdownload/ft_software/HNWebCATool.zip" target="_blank" rel="noopener">HNWebCATool.zip</a>，下載後先<b>解壓縮</b>，再<b>開啟</b>裡面的 HNWebCATool.exe，登入後按「<b>憑證申請</b>」。</p>
     <div class="pair">
       <figure class="wide"><img src="img/w06.webp" alt="開啟下載的 HNWebCATool" width="868" height="253" loading="lazy"></figure>
       <figure><img src="img/w02.webp" alt="憑證管理工具登入後按憑證申請" width="444" height="777" loading="lazy"></figure>
     </div>
+    </div>
+    <p class="wtip" id="wTip" hidden>👆 點選上方你使用的方式，就會打開對應的說明</p>
 
     <h3 class="sub3">按下「憑證申請」之後（4 種方式都一樣）</h3>
     <div class="steps phones2">
@@ -1054,6 +1065,16 @@ document.addEventListener('DOMContentLoaded',function(){
  sf.addEventListener('submit',function(){q.value='site:hiiamkiki.com '+qi.value;});
  var on=function(){h.classList.toggle('sc',window.scrollY>10)};on();window.addEventListener('scroll',on,{passive:true});
 });
+</script>
+<script>
+(function(){var box=document.querySelector('.ways');if(!box)return;var root=document.documentElement;root.classList.add('js-ways');
+var ws=[].slice.call(box.querySelectorAll('.way')),tip=document.getElementById('wTip');
+function show(id,scroll){var ok=false;ws.forEach(function(w){var on=w.getAttribute('href')==='#'+id;w.classList.toggle('on',on);w.setAttribute('aria-expanded',on);ok=ok||on});
+ [].forEach.call(document.querySelectorAll('.wpane'),function(p){p.classList.toggle('on',p.id===id)});
+ if(tip)tip.hidden=ok;if(ok&&scroll){var p=document.getElementById(id);var y=p.getBoundingClientRect().top+scrollY-110;window.scrollTo({top:y,behavior:'smooth'})}}
+ws.forEach(function(w){w.addEventListener('click',function(e){e.preventDefault();var id=w.getAttribute('href').slice(1);history.replaceState(null,'','#'+id);show(id,false)})});
+var h=location.hash.slice(1);if(/^w-/.test(h)){show(h,false);setTimeout(function(){show(h,true)},300)}else show('',false);
+window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(/^w-/.test(h))show(h,true)});})();
 </script>
 </body>
 </html>
