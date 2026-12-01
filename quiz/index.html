@@ -826,7 +826,76 @@ body{background:var(--paper)}
 .qz-btns .btn.ghost{background:#fff;color:var(--ink);border-color:#4a3f44}
 .qzbody .more a{font-family:var(--hand)}
 
+.nv-q.nv-warn{background:#fff5f4}
+.nv-ask{display:flex;align-items:center;gap:18px;justify-content:space-between;background:#2b2d31;color:#fff;border-radius:20px;padding:20px 24px;margin:0 0 10px}
+.nv-ask b{font-size:19px}
+.nv-ask p{margin:4px 0 0;color:#d8d9db}
+.nv-ask-b{display:flex;gap:10px;flex-wrap:wrap}
+.nv-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:900;border-radius:999px;padding:10px 22px;background:#06c755;color:#fff;border:2px solid #06c755;white-space:nowrap}
+.nv-btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.nv-done-all .nv-btn{box-shadow:3px 3px 0 #4a3f44;border-color:#4a3f44}
+@media (max-width:640px){.nv-ask{flex-direction:column;align-items:flex-start}}
+.nv-foot{padding:34px 0 40px}
+.nv-foot-in{display:flex;align-items:center;gap:28px;background:#3a2f2c;color:#fff;border-radius:22px;padding:26px 30px}
+.nv-foot-t{flex:1;display:flex;flex-direction:column;gap:8px}
+.nv-foot-t b{font-size:17px}
+.nv-foot-t p{margin:0;font-size:14px;line-height:1.85;color:#e6dcd6}
+.nv-warn-t span{display:inline-block;font-size:12.5px;font-weight:900;color:#3a2f2c;background:#f4c542;border-radius:6px;padding:0 8px;margin-right:8px}
+.nv-legal{flex:none;width:130px;height:auto;background:#fff;border-radius:50%;padding:10px}
+@media (max-width:640px){.nv-foot-in{flex-direction:column;align-items:flex-start}.nv-legal{width:110px;align-self:center}}
+.nv-legal{border-radius:18px;padding:12px;width:140px}
+.nv-foot-in{flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden}
+.nv-foot-ask{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 30px;border-bottom:1px solid rgba(255,255,255,.15)}
+.nv-foot-ask b{font-size:19px}
+.nv-foot-ask p{margin:4px 0 0;color:#e6dcd6}
+.nv-foot-row{display:flex;align-items:center;gap:28px;padding:22px 30px 24px}
+.nv-legal{background:transparent;border-radius:0;padding:0;width:130px}
+@media (max-width:640px){.nv-foot-ask,.nv-foot-row{flex-direction:column;align-items:flex-start;padding:20px}.nv-legal{align-self:center}}
+.nv-foot{background:#3a2f2c;padding:0;margin-top:34px}
+.nv-foot-in{background:transparent;border-radius:0;box-shadow:none}
+.nv-foot-ask{padding-left:0;padding-right:0;padding-top:30px}
+.nv-foot-row{padding-left:0;padding-right:0;padding-bottom:32px}
+@media (max-width:640px){.nv-foot-ask,.nv-foot-row{padding-left:0;padding-right:0}}
+.nv-sfoot{background:#2a221f;color:#cbbfb8;padding:0;text-align:center}
+.nv-social{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 30px;padding:20px 0 16px;border-bottom:1px solid rgba(255,255,255,.08)}
+.nv-social a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:13.5px;font-weight:900;letter-spacing:.06em}
+.nv-social a:hover{color:#f4c542}
+.nv-social svg{width:17px;height:17px}
+.nv-copy{margin:0;padding:14px 0 18px;font-size:13px;color:#a99d96}
+.nv-foot{margin-bottom:0}
+/* 頁面模式頁底：沿用原站配色 */
+.nv-sfoot{background:#111111;color:#bdbdbd}
+.nv-social{border-bottom-color:#212121}
+.nv-social a:hover{color:#c69c6d}
+.nv-copy{color:#9a9a9a}
+.nv-social{gap:8px 30px;padding:30px 0 15px;border-bottom:1px solid #212121}
+.nv-social a{gap:0;line-height:20px;letter-spacing:0;font-weight:normal}
+.nv-social a span{font-family:'Kameron',serif;font-weight:700;text-transform:uppercase;font-size:14px;color:#fff;margin-left:10px;transition:color .3s}
+.nv-fi{font-style:normal;font-size:16px;line-height:20px;color:#fff;transition:color .2s}
+.nv-fi.fb::before,.nv-fi.ig::before,.nv-fi.mail::before{font-family:"nvFA"}
+.nv-fi.fb::before{content:"\f09a"}
+.nv-fi.ig::before{content:"\f16d"}
+.nv-fi.mail::before{content:"\f0e0"}
+.nv-fi.line::before{font-family:"nvPenci";content:"\f107"}
+.nv-social a:hover span,.nv-social a:hover .nv-fi{color:#c69c6d}
+.nv-copy{font-size:14px;color:#999;padding:20px 0 22px}
+@media (max-width:767px){.nv-social{gap:8px 20px}.nv-social a span{display:none}.nv-copy{font-size:12px}}
+/* 頁底留白加大 */
+.nv-foot-ask{padding-top:40px;padding-bottom:34px}
+.nv-foot-row{padding-top:34px;padding-bottom:40px}
+@media (max-width:640px){.nv-foot-ask{padding-top:44px;padding-bottom:36px;gap:22px}.nv-foot-row{padding-top:36px;padding-bottom:44px;gap:26px}.nv-foot-t{gap:12px}}
+@media (min-width:641px){.nv-foot-ask{padding-top:50px;padding-bottom:50px}.nv-foot-row{padding-top:50px;padding-bottom:50px}}
+.nv-q.nv-warn::after{background:#fdf3ee;border-color:#b8432f}
+.nv-q.nv-warn{--c:#8c1c13!important}
+.nv-q.nv-warn::after{background:#fbf2ec;border-color:var(--red)}
+.nv-q.nv-warn .nv-qn{color:var(--red)!important}
+.nv-q.nv-warn .nv-qi::before{background:#f7e3dc}
+.nv-q.nv-warn .nv-links a{background-image:linear-gradient(var(--red),var(--red))}
+.nv-foot{margin-top:0!important}
+:root{--red:#8c1c13}
+.nv-foot{margin-top:40px}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kameron:wght@700&display=swap">
 </head>
 <body>
 <header class="oh" id="oh">
@@ -950,35 +1019,6 @@ body{background:var(--paper)}
       <a href="/firsttrade/"><b>回新手村</b><span>8 個任務開始交易</span></a>
     </div>
 
-    <section class="contact">
-      <img src="img/kiki.webp" alt="華南期貨營業員謝雯菁 KiKi" width="480" height="480" loading="lazy">
-      <div>
-        <h3>謝雯菁 KiKi</h3>
-        <div class="role">華南期貨｜業務經理</div>
-        <dl>
-          <dt>地址</dt><dd>台北市民生東路四段 54 號 3 樓之 9</dd>
-          <dt>電話</dt><dd><a href="tel:0227180000,3733">02-2718-0000 轉 3733</a></dd>
-          <dt>手機</dt><dd><a href="tel:0936289643">0936-289-643</a></dd>
-          <dt>LINE ID</dt><dd>gin9700</dd>
-          <dt>Email</dt><dd><a href="mailto:9790@entrust.com.tw">9790@entrust.com.tw</a></dd>
-          <dt>專線</dt><dd>公司 02-2712-7737｜出金 02-2545-0731｜客服 02-412-8889</dd>
-        </dl>
-        <div class="btns">
-          <a class="btn line" href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">LINE 詢問</a>
-          <a class="btn ghost" href="https://m.me/hiiamkiki" target="_blank" rel="noopener">Messenger</a>
-          <a class="btn" href="https://open.entrust.com.tw/eopenweb/#/home" target="_blank" rel="noopener">立即線上開戶</a>
-        </div>
-      </div>
-    </section>
-
-    <div class="warn">
-      <p><b>【警語】</b>期貨交易有一定風險，交易人應評估本身資金及風險，過去績效或未來預期表現不可作為日後績效之保證。</p>
-      <p>期貨及選擇權交易財務槓桿高，交易人請慎重考量自身財務能力，並特別留意控管個人部位及投資風險。</p>
-      <p>下單系統及輔助工具僅供參考，投資人仍需自行判斷。任何系統參數均需由投資人自行設定，假使資料內容錯誤、延誤或中斷傳輸，而導致交易損失，投資人應自行負責，本公司不負任何法律責任。</p>
-      <p>警示下單、複式條件下單、智慧閃電下單、觸價單、OCO二擇一單、停損單、停利單、移動停損單等，觸發系統皆掛在客戶端電腦內運作，故如客戶端電腦當機、關閉下單視窗、網路斷線等，皆會讓智慧單無法執行，投資人需審慎評估使用風險。</p>
-      <p>109年金管期總字第007號｜華南期貨股份有限公司 台北總公司｜地址：台北市松山區民生東路四段54號3樓之9｜公司電話：02 2718-0000</p>
-    </div>
-
   </article>
 </div>
 <script>
@@ -1004,7 +1044,37 @@ body{background:var(--paper)}
 })();
 </script>
 
-<footer><div class="wrap">© 華南期貨｜KiKi 謝雯菁</div></footer>
+<section class="nv-foot">
+  <div class="wrap">
+    <div class="nv-foot-in">
+      <div class="nv-foot-ask">
+        <div><b>找不到想了解的問題嗎？</b><p>直接 LINE 或 Facebook 私訊問我，也歡迎告訴我你還想看哪些內容 😊</p></div>
+        <div class="nv-ask-b">
+          <a class="nv-btn" href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">LINE 詢問</a>
+          <a class="nv-btn ghost" href="https://m.me/hiiamkiki" target="_blank" rel="noopener">Messenger</a>
+        </div>
+      </div>
+      <div class="nv-foot-row">
+      <div class="nv-foot-t">
+        <b>華南期貨股份有限公司 總公司</b>
+        <p>地址：台北市松山區民生東路四段 54 號 3 樓之 9｜公司電話：02-2718-0000｜期貨商許可證照字號：112 年金管期總字第 007 號</p>
+        <p class="nv-warn-t"><span>警語</span>期權交易財務槓桿高，交易人請慎重考量自身財務能力，並留意控管個人部位及投資風險；過去之績效及預期之表現，不得為未來績效之保證，交易人須自行判斷與負責，本公司不負任何法律責任。</p>
+      </div>
+      <img class="nv-legal" src="img/legal.webp" alt="合法期貨" width="160" height="153" loading="lazy">
+    </div>
+    </div>
+  </div>
+</section>
+
+<footer class="nv-sfoot"><div class="wrap">
+  <nav class="nv-social" aria-label="社群連結">
+    <a href="https://www.facebook.com/hiiamkiki" target="_blank" rel="noopener"><i class="nv-fi fb"></i><span>Facebook</span></a>
+    <a href="https://www.instagram.com/hnf.kiki" target="_blank" rel="noopener"><i class="nv-fi ig"></i><span>Instagram</span></a>
+    <a href="mailto:9790@entrust.com.tw"><i class="nv-fi mail"></i><span>Email</span></a>
+    <a href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener"><i class="nv-fi line"></i><span>Line</span></a>
+  </nav>
+  <p class="nv-copy">© 2021–2026 華南期貨 KiKi 謝雯菁．All Rights Reserved.</p>
+</div></footer>
 
 <div class="lb" id="lb" hidden><img alt=""></div>
 
