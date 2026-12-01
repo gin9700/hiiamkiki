@@ -832,6 +832,18 @@ article h2{border-left-color:#345a7f}
 .hero .chip{margin:22px 0 24px}
 @media(max-width:860px){.hero .chip{margin:20px 0 22px}}
 
+
+/* 主圖：雙手機（同預覽圖） */
+.hpart{position:relative;max-width:480px!important;aspect-ratio:480/430}
+.hpart .hp{position:absolute;width:33%;background:#1d1d1f;border-radius:13%/6.4%;padding:1.6%;box-shadow:0 18px 34px rgba(31,49,74,.25)}
+.hpart .hp img{display:block;width:100%;border-radius:11%/5.4%;aspect-ratio:540/1100;object-fit:cover;object-position:top}
+.hpart .hp1{left:6%;top:15%;transform:rotate(-6deg);z-index:1}
+.hpart .hp2{left:39%;top:21%;transform:rotate(7deg);z-index:2}
+.hpart .hnote{position:absolute;right:1%;top:-5%;z-index:3;width:104px;padding:10px 10px 8px;background:#fbe38e;transform:rotate(5deg);box-shadow:3px 4px 0 rgba(29,48,71,.12);font:900 13px/1.5 "Noto Sans TC",sans-serif;color:#1d3047}
+.hpart .hnote b{display:block;font-size:14px;margin-bottom:3px}
+.hpart .hnote b::after{content:"";display:block;height:2.5px;background:#d62b25;border-radius:2px;margin-top:1px}
+.hero .wrap::after{right:330px}
+@media(max-width:860px){.hpart{max-width:340px!important;margin-top:34px!important}.hpart .hnote{width:84px;font-size:11px;padding:7px 7px 5px;top:-15%;right:-1%}.hpart .hnote b{font-size:12px}.hero .wrap::after{right:28px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "BlogPosting", "@id": "https://hiiamkiki.com/huananapp/#article", "headline": "華南永昌證券 APP｜期貨帳務查詢、國內外保證金互轉", "description": "華南永昌證券 APP 是三竹資訊系統，介面熟悉好上手。最好用的是帳務查詢與國內外保證金互轉，各幣別權益數一目了然，外轉內注意事項與可轉金額公式一次看懂。", "image": "https://hiiamkiki.com/huananapp/img/og.png", "url": "https://hiiamkiki.com/huananapp/", "mainEntityOfPage": "https://hiiamkiki.com/huananapp/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2021-07-14T17:06:00+08:00", "dateModified": "2026-11-30T19:35:27+00:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/huananapp/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "期貨文章", "item": "https://hiiamkiki.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "華南永昌證券 APP", "item": "https://hiiamkiki.com/huananapp/"}]}]}</script>
 </head>
@@ -880,59 +892,10 @@ article h2{border-left-color:#345a7f}
       <p class="lead">華南期貨有 3 套手機下單 APP，這篇介紹大家最熟悉的「華南永昌證券」。它是市面上最多券商合作的三竹系統，介面用過的人一看就會；最好用的地方，是查帳務和國內外保證金互轉，帳戶裡各幣別的狀況一目了然。</p>
       <a class="go" href="#account">看怎麼查帳務 ↓</a>
     </div>
-    <div class="dqart" aria-hidden="true">
-      <svg viewBox="-224 -54 674 480" style="overflow:visible" font-family="Noto Sans TC,sans-serif" font-weight="900">
-        <defs><clipPath id="spl"><rect x="9" y="9" width="142" height="294" rx="21"/></clipPath></defs>
-        <g transform="translate(-192 40) rotate(-7 80 156) scale(1.25)">
-          <rect x="4" y="6" width="160" height="312" rx="28" fill="#1d3047" opacity=".12"/>
-          <rect width="160" height="312" rx="28" fill="#14202e"/>
-          <rect x="9" y="9" width="142" height="294" rx="21" fill="#d52b25"/>
-          <image href="img/hero-splash.webp" x="9" y="14" width="142" height="284" preserveAspectRatio="xMidYMid meet" clip-path="url(#spl)"/>
-          <rect x="58" y="14" width="44" height="12" rx="6" fill="#14202e"/>
-        </g>
-        <g transform="translate(116 -6) rotate(6 80 156)">
-          <rect x="4" y="6" width="160" height="312" rx="28" fill="#1d3047" opacity=".12"/>
-          <rect width="160" height="312" rx="28" fill="#14202e"/>
-          <rect x="9" y="9" width="142" height="294" rx="21" fill="#f3f6f9"/>
-          <rect x="58" y="14" width="44" height="12" rx="6" fill="#14202e"/>
-          <rect x="9" y="34" width="142" height="34" fill="#345a7f"/>
-          <text x="80" y="57" text-anchor="middle" font-size="13" fill="#fff">權益數查詢</text>
-          <g font-size="10.5" text-anchor="middle">
-            <rect x="17" y="78" width="126" height="22" rx="5" fill="#d6e2ee"/>
-            <text x="40" y="93" fill="#1d3047">基幣</text><text x="76" y="93" fill="#1d3047">台幣</text><text x="113" y="93" fill="#1d3047">美元</text>
-          </g>
-          <g font-size="11" font-weight="700" text-anchor="middle" fill="#1d3047">
-            <rect x="17" y="104" width="126" height="22" rx="5" fill="#fff"/>
-            <text x="40" y="119">權益</text><text x="76" y="119">8.4萬</text><text x="113" y="119">$2,600</text>
-            <rect x="17" y="130" width="126" height="22" rx="5" fill="#fff"/>
-            <text x="40" y="145">可用</text><text x="76" y="145">6.1萬</text><text x="113" y="145">$1,900</text>
-            <rect x="17" y="156" width="126" height="22" rx="5" fill="#fff"/>
-            <text x="40" y="171" fill="#d62b25">風險</text><text x="94" y="171" fill="#d62b25">312%</text>
-          </g>
-          <rect x="17" y="194" width="126" height="40" rx="10" fill="#fff" stroke="#d6e2ee" stroke-width="2"/>
-          <text x="80" y="210" text-anchor="middle" font-size="10" font-weight="700" fill="#6e7a88">互轉與出金申請</text>
-          <text x="80" y="226" text-anchor="middle" font-size="12" fill="#1d3047">外轉內 ⇄ 內轉外</text>
-          <rect x="17" y="246" width="126" height="30" rx="15" fill="#d62b25"/>
-          <text x="80" y="266" text-anchor="middle" font-size="12" fill="#fff">確定</text>
-        <g fill="none" stroke="#d62b25" stroke-width="3" stroke-linecap="round">
-            <path d="M12 117 C 10 98, 150 94, 156 112 C 162 132, 22 136, 10 122"/>
-            <path d="M12 216 C 8 186, 150 184, 156 212 C 162 242, 20 246, 10 220"/>
-          </g>
-        </g>
-        <g fill="none" stroke="#1d3047" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M56 156 C 58 130, 92 120, 126 119"/><path d="M115 110l13 9-11 11"/>
-          <path d="M388 250 C 386 230, 334 208, 284 205"/><path d="M296 196l-13 9 12 10"/>
-        </g>
-        <g fill="#1d3047" font-size="15" text-anchor="middle"><text x="58" y="178">各幣別</text><text x="58" y="198">一目了然</text></g>
-        <g fill="#1d3047" font-size="15" text-anchor="middle"><text x="392" y="272">國內外</text><text x="392" y="292">互轉在這</text></g>
-        <g transform="translate(374 86) rotate(5)">
-          <rect x="-56" y="-58" width="112" height="116" fill="#1d3047" opacity=".12" transform="translate(3 4)"/>
-          <rect x="-56" y="-58" width="112" height="116" fill="#fbe38e"/>
-          <g fill="#1d3047" font-size="13"><text x="-44" y="-26">KiKi 筆記</text>
-          <g font-size="12" font-weight="700"><text x="-44" y="-2">✓ 權益數</text><text x="-44" y="20">✓ 風險指標</text><text x="-44" y="42">✓ 國內外互轉</text></g></g>
-          <path d="M-44 -20 H 30" stroke="#d62b25" stroke-width="2.5" stroke-linecap="round"/>
-        </g>
-      </svg>
+    <div class="dqart hpart" aria-hidden="true">
+      <div class="hp hp1"><img src="img/splash.webp" alt=""></div>
+      <div class="hp hp2"><img src="img/equity.webp" alt=""></div>
+      <div class="hnote"><b>KiKi 筆記</b>✓ 權益數<br>✓ 風險指標<br>✓ 國內外互轉</div>
     </div>
   </div>
 </section>
