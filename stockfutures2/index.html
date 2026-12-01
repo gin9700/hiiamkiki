@@ -930,6 +930,8 @@ article h2{border-left-color:#4a1f4f}
   <button type="button" class="oh-burger" id="ohBurger" aria-label="開啟選單" aria-expanded="false" aria-controls="ohNav"><span></span><span></span><span></span></button>
   <a class="oh-logo" href="/" aria-label="華南期貨 KiKi 首頁"><img src="img/logo.webp" alt="華南期貨 HUA NAN FUTURES" width="360" height="165"></a>
   <nav class="oh-nav" id="ohNav" aria-label="主選單">
+   <div class="oh-dtop"><a href="/" aria-label="華南期貨 KiKi 首頁"><img src="/assets/home/logo.webp" alt="華南期貨 HUA NAN FUTURES" width="360" height="165"></a><i class="oh-dline"></i>
+    <div class="oh-dsoc"><a href="https://www.facebook.com/hiiamkiki" target="_blank" rel="noopener" aria-label="Facebook"><i class="oh-fi fb"></i></a><a href="https://www.instagram.com/hnf.kiki" target="_blank" rel="noopener" aria-label="Instagram"><i class="oh-fi ig"></i></a><a href="https://youtube.com/@goodluckiki?si=QlLJS1YD3w_Z8r7N" target="_blank" rel="noopener" aria-label="YouTube"><i class="oh-fi yt"></i></a><a href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener" aria-label="LINE"><i class="oh-fi line"></i></a></div></div>
    <ul class="oh-menu">
     <li><a href="/">Home</a></li>
     <li><a href="/aboutkiki/">關於KIKI</a></li>
@@ -948,7 +950,7 @@ article h2{border-left-color:#4a1f4f}
   <div class="oh-soc">
    <a href="https://www.facebook.com/hiiamkiki" target="_blank" rel="noopener" aria-label="Facebook"><i class="oh-fi fb"></i></a>
    <a href="https://www.instagram.com/hnf.kiki" target="_blank" rel="noopener" aria-label="Instagram"><i class="oh-fi ig"></i></a>
-   <a href="mailto:9790@entrust.com.tw" aria-label="Email"><i class="oh-fi mail"></i></a>
+   <a href="https://youtube.com/@goodluckiki?si=QlLJS1YD3w_Z8r7N" target="_blank" rel="noopener" aria-label="YouTube"><i class="oh-fi yt"></i></a>
    <a href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener" aria-label="LINE"><i class="oh-fi line"></i></a>
   </div>
   <button type="button" class="oh-search" id="ohSearchBtn" aria-label="搜尋" aria-expanded="false" aria-controls="ohSearch"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
@@ -956,6 +958,20 @@ article h2{border-left-color:#4a1f4f}
  <form class="oh-sbox" id="ohSearch" action="https://www.google.com/search" method="get" target="_blank" hidden>
   <input type="hidden" name="q" id="ohQ"><input type="search" id="ohQin" placeholder="搜尋本站文章…" aria-label="搜尋本站文章"><button type="submit">搜尋</button>
  </form>
+ <button type="button" class="oh-x" id="ohX" aria-label="關閉選單"></button>
+ <style>.oh-dtop,.oh-x{display:none}
+ .oh-fi.yt::before{font-family:"nvFA";content:"\f16a"}
+ @media (max-width:1180px){
+ .oh-dtop{display:flex;flex-direction:column;align-items:center;padding:4px 0 26px}
+ .oh-dtop img{height:72px;width:auto}
+ .oh-dline{display:block;width:96px;height:2px;background:#b3261e;margin:8px 0 18px}
+ .oh-dsoc{display:flex;gap:16px;align-items:center}.oh-dsoc a{text-decoration:none;color:#222}.oh-dsoc .oh-fi{font-size:24px;width:26px;color:#222}
+ .oh-menu>li:first-child>a{text-transform:uppercase;font-weight:500}
+ .oh-x{position:fixed;z-index:41;top:calc(16px + env(safe-area-inset-top,0px));left:calc(min(300px,82vw) + 10px);width:32px;height:32px;border-radius:50%;border:0;background:#fff;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+ .oh.open .oh-x{display:block}
+ .oh-x::before,.oh-x::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2.6px;background:#111;border-radius:2px;transform:translate(-50%,-50%) rotate(45deg)}
+ .oh-x::after{transform:translate(-50%,-50%) rotate(-45deg)}}
+ </style>
  <div class="oh-mask" id="ohMask" hidden></div>
 </header>
 
@@ -1240,7 +1256,7 @@ document.addEventListener('DOMContentLoaded',function(){
  var b=document.getElementById('ohBurger'),n=document.getElementById('ohNav'),m=document.getElementById('ohMask'),h=document.getElementById('oh');
  function close(){h.classList.remove('open');b.setAttribute('aria-expanded','false');m.hidden=true;}
  b.addEventListener('click',function(){var o=!h.classList.contains('open');h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);m.hidden=!o;});
- m.addEventListener('click',close);
+ m.addEventListener('click',close);var x=document.getElementById('ohX');if(x)x.addEventListener('click',close);
  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
  [].forEach.call(document.querySelectorAll('.oh-tg'),function(t){t.addEventListener('click',function(){t.parentNode.classList.toggle('x')})});
  var sb=document.getElementById('ohSearchBtn'),sf=document.getElementById('ohSearch'),qi=document.getElementById('ohQin'),q=document.getElementById('ohQ');
