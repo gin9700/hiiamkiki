@@ -765,6 +765,7 @@ table.cmp.rk2{min-width:520px}table.cmp.rk2 td:first-child{text-align:left}table
 table.cmp th+th,table.cmp td+td{border-left:1.5px solid var(--line)}
 .up{color:#c2263b;font-weight:700}.dn{color:#2f7d55;font-weight:700}
 @media (max-width:600px){table.cmp.rk,table.cmp.rk2{min-width:0;font-size:13.5px}table.cmp.rk th,table.cmp.rk td,table.cmp.rk2 th,table.cmp.rk2 td{padding:8px 6px}table.cmp.rk th small{display:none}table.cmp.rk2 td small{display:block}}
+table.cmp.rk3 td{color:#2b2b2b}table.cmp.rk3 tr.warn td{background:#fdf5f3;color:#2b2b2b;opacity:1}table.cmp.rk3 td.bad,table.cmp.rk3 td.bad b{color:#c2263b}table.cmp.rk3 td small{display:block;color:var(--muted);font-size:12.5px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "BlogPosting", "@id": "https://hiiamkiki.com/ahtrade/#article", "headline": "期貨盤後交易（夜盤）｜交易時間、豁免商品與線上簽署", "description": "期貨盤後交易（夜盤）把台指期交易時間延長到 19 小時。整理夜盤的交易時間、可交易商品、部位歸屬、豁免代為沖銷商品，以及華南期貨的線上簽署方式。", "image": "https://hiiamkiki.com/wp-content/uploads/2022/12/期貨盤後交易.png", "url": "https://hiiamkiki.com/ahtrade/", "mainEntityOfPage": "https://hiiamkiki.com/ahtrade/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2022-08-20T10:32:00+08:00", "dateModified": "2026-11-30T19:35:27+00:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/ahtrade/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "期貨文章", "item": "https://hiiamkiki.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "期貨盤後交易（夜盤）", "item": "https://hiiamkiki.com/ahtrade/"}]}]}</script>
 </head>
@@ -959,7 +960,7 @@ table.cmp th+th,table.cmp td+td{border-left:1.5px solid var(--line)}
     </table></div>
     <p class="small">期交所《盤後交易問答手冊》原文：「盤後交易時段豁免代為沖銷商品以結算價計入，且該類商品之未沖銷期貨浮動損益均不計算；非豁免代為沖銷商品則以市價計入，且須計算未沖銷期貨浮動損益。」本日餘額包含期貨平倉損益，依期交所網站〈各項議題彙整表〉名詞彙整表。</p>
 
-    <h3 class="sub3">算算看（數字為假設）</h3>
+    <h3 class="sub3">例一：小台賺錢、非豁免商品賠錢（數字為假設）</h3>
     <p>帳戶本日餘額 <b>300,000 元</b>，留倉 1 口小台（豁免，原始保證金 175,250 元）和 1 口非豁免商品 A（假設原始保證金 50,000 元），所需原始保證金合計 225,250 元。</p>
     <div class="tablewrap"><table class="cmp rk2">
       <thead><tr><th>情況</th><th>算式</th><th>風險指標</th></tr></thead>
@@ -970,6 +971,19 @@ table.cmp th+th,table.cmp td+td{border-left:1.5px solid var(--line)}
       </tbody>
     </table></div>
     <p class="small">未計手續費、期交稅。小台保證金以 2026 年 8 月期交所公告試算，最新金額請看<a href="https://ft.entrust.com.tw/entrustFutures/productMargin/margin.do?area_id=6045532e8e000000198ed97cfa994f09" target="_blank" rel="noopener">華南期貨商品保證金</a>。</p>
+
+    <h3 class="sub3">例二：只有豁免商品，夜盤顯示的風險指標可能「看起來很安全」</h3>
+    <p>客戶在 68 元買進 10 口小型 0050 期貨（豁免商品，1 口 1,000 單位），帳戶入金 120,000 元。日盤收盤結算價 64 元，已經賠了 40,000 元。</p>
+    <div class="tablewrap"><table class="cmp rk2 rk3">
+      <thead><tr><th>時間點</th><th>權益數</th><th>夜盤顯示的風險指標</th><th>如果用日盤算法</th></tr></thead>
+      <tbody>
+        <tr><td>日盤收盤<br><small>結算價 64 元</small></td><td>80,000</td><td><b>92%</b><br><small>80,000 ÷ 87,000</small></td><td><b>92%</b><br><small>高於維持保證金，沒有追繳</small></td></tr>
+        <tr class="warn"><td>夜盤大跌到 58 元<br><small>再賠 60,000 元</small></td><td>20,000</td><td><b>92%</b><br><small>浮動虧損不計入，數字不變</small></td><td class="bad"><b>23%</b><br><small>20,000 ÷ 87,000，已低於 25%</small></td></tr>
+        <tr class="warn"><td>隔天日盤開盤<br><small>價格還在 58 元附近</small></td><td>20,000</td><td colspan="2" class="bad"><b>改用即時市價計算，風險指標 23%，整戶代為沖銷</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">小型 0050 期貨原始保證金 8,700 元、維持保證金 6,700 元（期交所 2026/11/02 公告），10 口合計 87,000／67,000 元；價格為假設，未計手續費、期交稅。股票期貨每日漲跌幅為 10%，夜盤與隔天日盤用同一個開盤參考價。</p>
+    <div class="note"><b>夜盤顯示 92% 不代表安全：</b>豁免商品的夜盤虧損不會反映在風險指標上，所以下單軟體上的數字會一直停在收盤時的 92%。請自己用「實際權益數 ÷ 原始保證金」估算，<b>低於 25% 就要在隔天開盤前補錢或減碼</b>，否則日盤一開盤就會被代為沖銷。</div>
 
     <div class="two">
       <div class="card2"><span class="ct">夜盤什麼時候會砍</span><b>風險指標低於 25%</b><span>且權益數低於所需維持保證金時，<b>只砍非豁免商品</b>，豁免商品夜盤不砍。帳戶如果只有豁免商品，夜盤不會執行代為沖銷。</span></div>
