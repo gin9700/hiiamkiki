@@ -821,6 +821,12 @@ article h2{border-left-color:#e2b04a}
 .grart svg{filter:drop-shadow(0 14px 22px rgba(0,0,0,.3))}
 .quick{background:linear-gradient(180deg,#fdf6e3,#fbf1dc);color:#4a3820;border-bottom:1px solid #ecdcb4}
 .q span{color:#8a7346}.q b{color:#4a3820}.q small{color:#9a8458}
+.qshots{display:grid;grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:16px;margin:0 0 16px}
+.qshots figure{margin:0;border:1px solid #ecdcb4;border-radius:16px;background:#fdf9ef;padding:10px;display:flex;flex-direction:column;gap:8px}
+.qshots img{width:100%;height:auto;border-radius:10px;display:block}
+.qshots figcaption{font-size:14px;line-height:1.6;text-align:center;color:#4a3820}.qshots figcaption b{color:#b9852a}
+@media (max-width:520px){.qshots{gap:10px}.qshots figcaption{font-size:13px}}
+.tt.fr{min-width:520px}
 
 </style>
 </head>
@@ -993,6 +999,21 @@ article h2{border-left-color:#e2b04a}
       <div><span>契約價值</span><b>報價（美分）÷ 100 × 合約大小</b></div>
       <div><span>例：黃豆 1,100 × 1 口大合約</span><b>11 美元 × 5,000 ＝ 55,000 美元</b></div>
     </div>
+    <h3 class="sub sqh">下單軟體上的報價長這樣</h3>
+    <p>打開下單軟體，會看到像 <b>1265 3/4</b> 這樣「整數＋分數」的報價。前面的整數是美分，後面的分數是<b>不到 1 美分的零頭</b>：大合約每次跳 1/4 美分，小型合約每次跳 1/8 美分。</p>
+    <div class="qshots">
+      <figure><img src="img/q-s.webp" alt="下單軟體黃豆大合約報價 1265 3/4" width="560" height="905" loading="lazy"><figcaption><b>黃豆（大合約）</b><br>每格差 1/4 美分＝<b>12.5 美元</b></figcaption></figure>
+      <figure><img src="img/q-yk.webp" alt="下單軟體小型黃豆報價 1265 4/8" width="560" height="905" loading="lazy"><figcaption><b>小型黃豆</b><br>每格差 1/8 美分＝<b>1.25 美元</b></figcaption></figure>
+    </div>
+    <div class="tablewrap"><table class="tt fr">
+      <thead><tr><th>畫面上的報價</th><th>換成美分</th><th>每蒲式耳</th><th>1 口契約價值</th></tr></thead>
+      <tbody>
+        <tr><td>黃豆 <b>1265 3/4</b></td><td>1265.75 美分</td><td>約 12.66 美元</td><td>× 5,000 ≒ <b>63,288 美元</b></td></tr>
+        <tr><td>小型黃豆 <b>1265 4/8</b></td><td>1265.5 美分</td><td>約 12.66 美元</td><td>× 1,000 ≒ <b>12,655 美元</b></td></tr>
+      </tbody>
+    </table></div>
+    <div class="tip" data-label="分數對照">大合約：1/4＝0.25、2/4＝0.5、3/4＝0.75 美分。小型合約：1/8＝0.125、2/8＝0.25……7/8＝0.875 美分。玉米、小麥的報價方式也一樣。</div>
+
     <h3 class="sub sqh">損益試算</h3>
     <div class="calc" id="gcalc">
       <div class="calc-in">
@@ -1011,7 +1032,7 @@ article h2{border-left-color:#e2b04a}
         <div><span>價格變動</span><b id="g-m">+20 美分</b></div>
         <div class="big"><span>損益</span><b id="g-r">+1,000 美元</b></div>
       </div>
-      <p class="calc-note">價格為假設值，未計手續費與稅。實際報價以下單軟體為準。</p>
+      <p class="calc-note">價格為假設值，未計手續費與稅。報價的分數請換成小數輸入，例如 1265 3/4 輸入 1265.75。</p>
     </div>
 
     <h2 id="margin">華南期貨保證金</h2>
