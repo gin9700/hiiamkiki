@@ -547,6 +547,13 @@ ol.circle[start="2"]{counter-reset:c 1}
  .oh-sbox{left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px))}
  .oh-sbox input[type=search]{flex:1;width:auto;min-width:0}
 }
+
+/* 主圖：手機正放左、鎖頭右 */
+.lockart{display:flex!important;align-items:center!important;justify-content:center!important;gap:0!important;max-width:400px!important;margin:0 0 0 auto!important;position:relative!important}
+.lockart .phone.mini{order:1!important;position:relative!important;right:auto!important;bottom:auto!important;transform:none!important;width:150px!important;flex:none!important}
+.lockart svg{order:2!important;width:48%!important;margin:0 0 0 -2%!important;flex:none!important}
+@media (max-width:860px){.lockart{margin:28px auto 6px!important;max-width:290px!important}.lockart .phone.mini{width:118px!important}.lockart svg{width:48%!important}}
+.hero h1 .nw{white-space:nowrap}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "BlogPosting", "@id": "https://hiiamkiki.com/passwordlockandforget/#article", "headline": "期貨密碼解鎖與補發｜輸錯 3 次被鎖、忘記密碼怎麼辦", "description": "密碼輸錯 3 次被鎖、忘記密碼怎麼辦？先確認你是哪一種狀況，跟著步驟操作，手機或電腦都能自己完成華南期貨密碼解鎖與補發。", "image": "https://hiiamkiki.com/passwordlockandforget/img/og.png", "url": "https://hiiamkiki.com/passwordlockandforget/", "mainEntityOfPage": "https://hiiamkiki.com/passwordlockandforget/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2022-01-22T16:13:15+08:00", "dateModified": "2026-11-30T19:35:27+00:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/passwordlockandforget/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "期貨文章", "item": "https://hiiamkiki.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "期貨密碼解鎖與補發", "item": "https://hiiamkiki.com/passwordlockandforget/"}]}]}</script>
 </head>
@@ -590,7 +597,7 @@ ol.circle[start="2"]{counter-reset:c 1}
     <div>
       <div class="crumb">首頁 › 期貨文章 › 憑證密碼</div>
       <span class="chip">操作教學</span>
-      <h1>華南期貨<em>密碼解鎖</em>＆<em class="b">密碼補發</em><small>密碼輸錯 3 次被鎖、忘記密碼都看這篇</small></h1>
+      <h1>華南期貨<em class="nw">密碼解鎖</em><span class="nw">＆<em class="b">密碼補發</em></span><small>密碼輸錯 3 次被鎖、忘記密碼都看這篇</small></h1>
       <div class="meta"><span class="avatar"><img src="img/kiki.webp" alt="" width="36" height="36"></span><span>KiKi 謝雯菁｜華南期貨台北總公司</span></div>
       <p class="lead">被鎖住或忘記密碼別緊張，先看你是哪一種狀況，跟著步驟操作，手機或電腦都能自己處理。</p>
       <a class="go" href="#which">我是哪一種？ ↓</a>
