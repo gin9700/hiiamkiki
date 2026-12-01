@@ -736,6 +736,17 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
 .nv-q.nv-sp .nv-qn::after{content:"選修";margin-left:8px;font-size:12px;padding:1px 8px;border-radius:999px;background:#1f6f9a;color:#fff;font-family:inherit;vertical-align:1px}
 .nv-stop[data-q="q9"] .nv-tag i{background:#1f6f9a;font-size:11px}
 .nv-stop[data-q="q9"] .nv-tag{border-style:dashed}
+
+.nv-exam{position:relative;z-index:0;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:center;margin:26px 0 8px;padding:20px 22px;text-decoration:none;color:var(--ink)}
+.nv-exam::after{content:"";position:absolute;inset:0;border:2px dashed #c2263b;border-radius:16px 22px 14px 20px;background:#fff6f3;z-index:-1;filter:url(#skRough)}
+.nv-exam-i{width:64px;height:64px;display:grid;place-items:center;position:relative;z-index:0}
+.nv-exam-i::before{content:"";position:absolute;inset:0;border-radius:50%;background:#fbe3dc;border:1.6px solid var(--ink);filter:url(#skRough);z-index:-1}
+.nv-exam-t{display:flex;flex-direction:column;gap:2px;font-family:var(--hand)}
+.nv-exam-t small{font-size:14px;color:#c2263b}
+.nv-exam-t b{font-family:var(--serif);font-weight:900;font-size:21px;color:#2b2d31}
+.nv-exam-t span{font-size:15.5px;color:#54493f}
+.nv-exam-go{font-family:var(--hand);font-weight:700;font-size:16px;color:#fff;background:#c2263b;border:2px solid #4a3f44;border-radius:999px;padding:9px 18px;box-shadow:3px 3px 0 #4a3f44;white-space:nowrap}
+@media (max-width:640px){.nv-exam{grid-template-columns:52px minmax(0,1fr)}.nv-exam-i{width:52px;height:52px}.nv-exam-go{grid-column:1/-1;justify-self:stretch;text-align:center}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kameron:wght@700&display=swap">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "WebPage", "@id": "https://hiiamkiki.com/firsttrade/#webpage", "url": "https://hiiamkiki.com/firsttrade/", "name": "期貨首次交易新手村｜8 個任務帶你開始交易", "description": "第一次在華南期貨交易嗎？跟著新手村 8 個任務：首次登入、申請憑證、簽署文件、入金與額度、看懂帳務、避開砍倉、交易成本，一步步開始交易。", "inLanguage": "zh-Hant-TW", "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://hiiamkiki.com/firsttrade/img/og.png"}, "dateModified": "2026-11-30T19:35:27+00:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/firsttrade/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "期貨首次交易新手村", "item": "https://hiiamkiki.com/firsttrade/"}]}]}</script>
@@ -892,6 +903,11 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
       </li>
     </ol>
 
+    <a class="nv-exam" href="/quiz/">
+      <span class="nv-exam-i"><svg class="sk-ic" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" fill="none" stroke="#3a2f2c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h9l3 3v14H6z"/><path d="M15 3.5v3h3"/><path d="M8.6 10.5l1.4 1.4 2.4-2.6M8.6 15.5l1.4 1.4 2.4-2.6"/><path d="M14 11h2.2M14 16h2.2"/></svg></span>
+      <span class="nv-exam-t"><small>任務都看完了嗎？</small><b>來挑戰村長的畢業考！</b><span>10 關是非題，測測你的風險觀念，看看你是哪一級冒險者～</span></span>
+      <span class="nv-exam-go">去挑戰&nbsp;&nbsp;&gt;</span>
+    </a>
     <div class="nv-done-all" id="nvDoneAll" hidden>
       <span class="nv-medal"><svg class="sk-ic" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" fill="none" stroke="#3a2f2c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 9 12 4.6 21.2 9 12 13.4z"/><path d="M6.5 11v4.4c1.6 1.4 3.4 2 5.5 2s3.9-.6 5.5-2V11M21 9v5.2"/></svg></span>
       <div><b>恭喜你從新手村畢業！</b><p>基本功都準備好了，開始交易吧！之後遇到任何問題，隨時找 KiKi 村長。</p></div>
