@@ -827,6 +827,10 @@ main i,main em,main cite,main address{font-style:normal}
 @media (max-width:640px){.nv-foot-ask{padding-top:44px;padding-bottom:36px;gap:22px}.nv-foot-row{padding-top:36px;padding-bottom:44px;gap:26px}.nv-foot-t{gap:12px}}
 @media (min-width:641px){.nv-foot-ask{padding-top:50px;padding-bottom:50px}.nv-foot-row{padding-top:50px;padding-bottom:50px}}
 
+.apipause{display:inline-block;vertical-align:middle;margin:2px 0 4px 10px;padding:3px 10px;border-radius:6px;background:#d62b25;color:#fff;font-family:"Noto Sans TC",sans-serif;font-size:.6em;font-weight:700;line-height:1.5;letter-spacing:.02em;box-shadow:0 0 0 3px rgba(214,43,37,.18),0 6px 16px rgba(214,43,37,.35);animation:apiglow 1.8s ease-in-out infinite}
+@keyframes apiglow{50%{box-shadow:0 0 0 6px rgba(214,43,37,.12),0 6px 22px rgba(214,43,37,.55)}}
+@media (prefers-reduced-motion:reduce){.apipause{animation:none}}
+@media (max-width:600px){.apipause{margin-left:0}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "WebPage", "@id": "https://hiiamkiki.com/multicharts-api/#webpage", "url": "https://hiiamkiki.com/multicharts-api/", "name": "MultiCharts＆程式交易｜券商版費用、申請流程與 API", "description": "華南期貨 MultiCharts 券商版費率方案（月、季、半年、年）、申請流程，以及華南期貨 API 申請步驟。程式交易精準執行策略、克服人性。", "inLanguage": "zh-Hant-TW", "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://hiiamkiki.com/multicharts-api/img/og.png"}, "dateModified": "2026-11-30T19:48:18+00:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/multicharts-api/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "MultiCharts＆程式交易", "item": "https://hiiamkiki.com/multicharts-api/"}]}]}</script>
 </head>
@@ -968,7 +972,7 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="api-t">
    <div class="rv"><span class="eb">API</span><h2>華南期貨 API 申請流程</h2></div>
    <ol class="as">
-    <li class="rv"><span>01</span><div><b>線上或紙本簽署 API 風險預告書</b><p>若為線上申請，後台會致電給您，確認是您本人提出的申請後才會通過審核。</p></div></li>
+    <li class="rv"><span>01</span><div><b>線上或紙本簽署 API 風險預告書<span class="apipause">⚠️ 線上 API 簽署目前暫停中</span></b><p>若為線上申請，後台會致電給您，確認是您本人提出的申請後才會通過審核。</p></div></li>
     <li class="rv"><span>02</span><div><b>下載 API 元件</b><p>可先至官網<a href="https://ft.entrust.com.tw/entrustFutures/tradingPlatform/apiService.do" target="_blank" rel="noopener">下載 API 元件</a>。</p></div></li>
     <li class="rv"><span>03</span><div><b>收到開通信件</b><p>收到華南期貨期貨顧問部的開通信件後，進行報價、下單串接。</p></div></li>
     <li class="rv"><span>04</span><div><b>三個工作天內完成一筆委託</b><p>收到信件後，須於三個工作天內完成一筆透過 API 的委託，即完成申請。</p></div></li>
