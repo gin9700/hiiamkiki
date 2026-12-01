@@ -757,6 +757,14 @@ table.cmp tbody th{text-align:left}
  .oh-sbox{left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px))}
  .oh-sbox input[type=search]{flex:1;width:auto;min-width:0}
 }
+
+.rfm{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px}
+.rfm span{font-size:13px;font-weight:900;color:var(--theme)}.rfm b{font-size:17px;color:var(--cocoa)}.rfm small{font-size:13px;color:var(--muted)}
+table.cmp.rk{min-width:520px}table.cmp.rk td,table.cmp.rk td b{color:#2b2b2b!important;font-weight:400;background:#fff}table.cmp.rk td b{font-weight:700}table.cmp.rk td:first-child{background:#f7f5f1}table.cmp.rk th small{color:#fff!important;opacity:.9!important}table.cmp.rk td:first-child{font-weight:700;text-align:left}table.cmp.rk th small{font-weight:400;font-size:12px;opacity:.85}
+table.cmp.rk2{min-width:520px}table.cmp.rk2 td:first-child{text-align:left}table.cmp.rk2 td small{color:var(--muted);font-size:12.5px}
+table.cmp th+th,table.cmp td+td{border-left:1.5px solid var(--line)}
+.up{color:#c2263b;font-weight:700}.dn{color:#2f7d55;font-weight:700}
+@media (max-width:600px){table.cmp.rk,table.cmp.rk2{min-width:0;font-size:13.5px}table.cmp.rk th,table.cmp.rk td,table.cmp.rk2 th,table.cmp.rk2 td{padding:8px 6px}table.cmp.rk th small{display:none}table.cmp.rk2 td small{display:block}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "BlogPosting", "@id": "https://hiiamkiki.com/ahtrade/#article", "headline": "期貨盤後交易（夜盤）｜交易時間、豁免商品與線上簽署", "description": "期貨盤後交易（夜盤）把台指期交易時間延長到 19 小時。整理夜盤的交易時間、可交易商品、部位歸屬、豁免代為沖銷商品，以及華南期貨的線上簽署方式。", "image": "https://hiiamkiki.com/wp-content/uploads/2022/12/期貨盤後交易.png", "url": "https://hiiamkiki.com/ahtrade/", "mainEntityOfPage": "https://hiiamkiki.com/ahtrade/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2022-08-20T10:32:00+08:00", "dateModified": "2026-11-30T19:35:27+00:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/ahtrade/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "期貨文章", "item": "https://hiiamkiki.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "期貨盤後交易（夜盤）", "item": "https://hiiamkiki.com/ahtrade/"}]}]}</script>
 </head>
@@ -861,6 +869,7 @@ table.cmp tbody th{text-align:left}
         <li><a href="#rules">夜盤交易規則</a></li>
         <li><a href="#limit">每筆委託口數限制</a></li>
         <li><a href="#exempt">豁免與非豁免代為沖銷</a></li>
+        <li><a href="#risk">夜盤風險指標怎麼算</a></li>
         <li><a href="#sign">華南線上簽署</a></li>
         <li><a href="#faq">常見 Q&amp;A</a></li>
       </ol>
@@ -936,6 +945,38 @@ table.cmp tbody th{text-align:left}
     <p class="small">期交所 114 年 6 月 23 日實施版本，最新清單請看<a href="https://www.taifex.com.tw/cht/5/productsExemptedAH" target="_blank" rel="noopener">期交所公告</a>。</p>
     <div class="note"><b>要交易非豁免商品，必須先簽署：</b>期貨商會提供「期貨交易人參與臺灣期貨交易所盤後交易時段交易重點提要檢核表」，<b>沒簽署的人，日盤和夜盤都不能交易非豁免代為沖銷商品</b>。</div>
 
+    <h2 id="risk">夜盤風險指標怎麼算</h2>
+    <p>夜盤的風險指標公式跟日盤一樣，差別在<b>豁免商品和非豁免商品的算法不同</b>：</p>
+    <div class="rfm"><span>風險指標</span><b>（本日餘額 ＋ 未平倉浮動損益）÷ 未平倉部位所需原始保證金</b><small>有選擇權、有價證券抵繳時另外加計，實際以下單軟體顯示為準</small></div>
+    <div class="tablewrap"><table class="cmp rk">
+      <thead><tr><th>夜盤時</th><th>豁免商品<br><small>台指期、小台、微台、台積電期等</small></th><th class="hl">非豁免商品<br><small>美國指數期、黃金期、布蘭特原油期等</small></th></tr></thead>
+      <tbody>
+        <tr><td>價格怎麼算</td><td>固定用當天日盤<b>結算價</b></td><td>用夜盤<b>即時市價</b></td></tr>
+        <tr><td>未平倉的浮動損益</td><td><b>不計入</b>，賺賠都不算</td><td>照市價計入</td></tr>
+        <tr><td>已平倉的損益</td><td colspan="2"><b>都會計入</b>（進到本日餘額）</td></tr>
+        <tr><td>所需原始保證金</td><td colspan="2"><b>都要算</b>（平倉後就不用算）</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">期交所《盤後交易問答手冊》原文：「盤後交易時段豁免代為沖銷商品以結算價計入，且該類商品之未沖銷期貨浮動損益均不計算；非豁免代為沖銷商品則以市價計入，且須計算未沖銷期貨浮動損益。」本日餘額包含期貨平倉損益，依期交所網站〈各項議題彙整表〉名詞彙整表。</p>
+
+    <h3 class="sub3">算算看（數字為假設）</h3>
+    <p>帳戶本日餘額 <b>300,000 元</b>，留倉 1 口小台（豁免，原始保證金 175,250 元）和 1 口非豁免商品 A（假設原始保證金 50,000 元），所需原始保證金合計 225,250 元。</p>
+    <div class="tablewrap"><table class="cmp rk2">
+      <thead><tr><th>情況</th><th>算式</th><th>風險指標</th></tr></thead>
+      <tbody>
+        <tr><td>日盤收盤</td><td>300,000 ÷ 225,250</td><td><b>133%</b></td></tr>
+        <tr><td>夜盤：小台<span class="up">賺 4 萬</span>、A <span class="dn">賠 8 萬</span>（都還沒平倉）</td><td>（300,000 − 80,000）÷ 225,250<br><small>小台的 4 萬不算</small></td><td><b>98%</b></td></tr>
+        <tr><td>夜盤：把小台平倉，<span class="up">實現獲利 4 萬</span></td><td>（340,000 − 80,000）÷ 50,000<br><small>獲利進本日餘額、小台保證金不用算</small></td><td><b>520%</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="small">未計手續費、期交稅。小台保證金以 2026 年 8 月期交所公告試算，最新金額請看<a href="https://ft.entrust.com.tw/entrustFutures/productMargin/margin.do?area_id=6045532e8e000000198ed97cfa994f09" target="_blank" rel="noopener">華南期貨商品保證金</a>。</p>
+
+    <div class="two">
+      <div class="card2"><span class="ct">夜盤什麼時候會砍</span><b>風險指標低於 25%</b><span>且權益數低於所需維持保證金時，<b>只砍非豁免商品</b>，豁免商品夜盤不砍。帳戶如果只有豁免商品，夜盤不會執行代為沖銷。</span></div>
+      <div class="card2"><span class="ct">隔天日盤開盤後</span><b>全部改用即時市價</b><span>豁免商品的浮動損益也開始計算，風險指標低於 25% 就會<b>整戶</b>代為沖銷，豁免商品也一起砍。</span></div>
+    </div>
+    <div class="tip" data-label="KiKi 提醒">夜盤台指期、小台賺的錢<b>沒平倉前不能拿來撐</b>非豁免商品的虧損；反過來，豁免商品夜盤賠錢也不會讓夜盤被砍，但隔天日盤開盤就會算進去。真實案例請看<a href="/risk/">期貨砍倉說明</a>。</div>
+
     <h2 id="sign">華南期貨線上簽署方式</h2>
     <p>華南期貨的客戶可以用手機 APP，或有憑證的電腦到簽署區完成簽署。<b>可簽署時間：上午 8:00～下午 4:00</b>。</p>
     <div class="steps3">
@@ -1001,7 +1042,8 @@ table.cmp tbody th{text-align:left}
       <li><a href="#rules"><i>4</i>夜盤規則</a></li>
       <li><a href="#limit"><i>5</i>委託口數限制</a></li>
       <li><a href="#exempt"><i>6</i>豁免與非豁免</a></li>
-      <li><a href="#sign"><i>7</i>線上簽署</a></li>
+      <li><a href="#risk"><i>7</i>夜盤風險指標</a></li>
+      <li><a href="#sign"><i>8</i>線上簽署</a></li>
       <li><a href="#faq"><i>?</i>常見 Q&amp;A</a></li>
     </ol>
     <a class="go-sm" href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">問期貨手續費&nbsp;&nbsp;&gt;</a>
