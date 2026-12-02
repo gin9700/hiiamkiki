@@ -1371,9 +1371,11 @@ body{background:#fbf7ee}
 .sp-hero{padding-bottom:72px}@media(max-width:860px){.sp-hero{padding-bottom:48px}}
 @media(max-width:860px){.sp-head h1{margin-top:30px}.sp-desk{margin-top:33px}}
 @media(max-width:860px){.sp-chip,.sp-cal{transform:none!important}}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "WebPage", "@id": "https://hiiamkiki.com/settlement/#article", "headline": "2027 期貨結算日行事曆｜台指期、月選、週選到期日一覽", "description": "2027 年台指期結算日是哪天？依期交所期貨市場行事曆，整理台指期、小台、微台、台指月選擇權，以及週三、週五到期週選擇權的最後交易日，遇到假日順延的日期也一併標示。", "image": "https://hiiamkiki.com/settlement/img/og.png", "url": "https://hiiamkiki.com/settlement/", "mainEntityOfPage": "https://hiiamkiki.com/settlement/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2026-12-02T12:00:00+08:00", "dateModified": "2026-12-02T12:00:00+08:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/settlement/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "國內商品結算日", "item": "https://hiiamkiki.com/settlement/"}]}]}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Kameron:wght@700&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "當月的台指期結算日是哪天？", "acceptedAnswer": {"@type": "Answer", "text": "每個月第 3 個星期三，遇到假日順延。最上面就是下一個結算日，「全年月結算日」也可以一次看完。"}}, {"@type": "Question", "name": "期貨、選擇權結算日遇到國定假日，改在哪天？", "acceptedAnswer": {"@type": "Answer", "text": "順延到下一個營業日。例如 2027 年 9 月 15 日（三）是中秋節，9 月的台指期和月選就改在 9 月 16 日（四）結算。"}}, {"@type": "Question", "name": "月結算那週還有週三週選嗎？", "acceptedAnswer": {"@type": "Answer", "text": "沒有。月結算那週的星期三就是月選到期，不會另外加掛週三到期的週選。週五到期的週選照常有。"}}, {"@type": "Question", "name": "結算日當天還有夜盤嗎？", "acceptedAnswer": {"@type": "Answer", "text": "到期的契約沒有夜盤。其他月份的契約晚上照常交易，夜盤規則可以看期貨盤後交易。"}}, {"@type": "Question", "name": "商品代碼的 W、F 是什麼？", "acceptedAnswer": {"@type": "Answer", "text": "下單軟體上的契約代碼，例如 202701W1 是 1 月第 1 週的週三到期週選，202701F1 是週五到期週選，沒有字母的 202701 是 1 月月選。詳細可以看認識選擇權。"}}, {"@type": "Question", "name": "「加入行事曆」要怎麼用？", "acceptedAnswer": {"@type": "Answer", "text": "iPhone 點按鈕後選「加入全部」，就會加到內建行事曆；Android 或電腦可以下載後用 Google 日曆「匯入」。每個結算日前一天會跳出提醒。"}}, {"@type": "Question", "name": "期貨、選擇權的手續費多少呢？", "acceptedAnswer": {"@type": "Answer", "text": "依法規手續費不能公開報價，歡迎直接加 LINE 跟 KiKi 聯繫，我會提供最優惠的價格（期貨選擇權手續費優惠中，問了不吃虧 👍）。"}}]}</script>
 </head>
 <body>
 <header class="oh" id="oh">
@@ -1442,7 +1444,7 @@ body{background:#fbf7ee}
     <div class="sp-head">
       <span class="sp-chip">台指期｜選擇權｜結算日</span>
       <h1>國內商品結算日</h1>
-      <p><span class="nw">2027 台指期、月選、</span><span class="nw">週三週選、週五週選</span><span class="nw">到期日一次查</span></p>
+      <p><span class="nw">2027 期貨結算日：</span><span class="nw">台指期、月選、週三週選、</span><span class="nw">週五週選到期日一次查</span></p>
     </div>
     <div class="sp-desk">
       <div class="sp-cal" id="spNext">
@@ -1494,14 +1496,14 @@ body{background:#fbf7ee}
 <section class="sp-sec alt" id="year">
   <div class="sp-w">
     <div class="sp-h"><span>Monthly</span><h2>全年月結算日</h2><p>台指期、小台、微台、台指月選都在這天結算。</p></div>
-    <div class="tear" id="tear"></div>
+    <div class="tear" id="tear"><div class="tp"><span class="vh">2026 年 12 月 16 日（三）台指期月結算日 12/16</span><span class="tp-m">2026.12</span><b>16</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 1 月 20 日（三）台指期月結算日 1/20</span><span class="tp-m">2027.1</span><b>20</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 2 月 17 日（三）台指期月結算日 2/17</span><span class="tp-m">2027.2</span><b>17</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 3 月 17 日（三）台指期月結算日 3/17</span><span class="tp-m">2027.3</span><b>17</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 4 月 21 日（三）台指期月結算日 4/21</span><span class="tp-m">2027.4</span><b>21</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 5 月 19 日（三）台指期月結算日 5/19</span><span class="tp-m">2027.5</span><b>19</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 6 月 16 日（三）台指期月結算日 6/16</span><span class="tp-m">2027.6</span><b>16</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 7 月 21 日（三）台指期月結算日 7/21</span><span class="tp-m">2027.7</span><b>21</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 8 月 18 日（三）台指期月結算日 8/18</span><span class="tp-m">2027.8</span><b>18</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 9 月 16 日（四）台指期月結算日 9/16</span><span class="tp-m">2027.9</span><b>16</b><span class="tp-w">星期四</span><em>中秋節順延</em></div><div class="tp"><span class="vh">2027 年 10 月 20 日（三）台指期月結算日 10/20</span><span class="tp-m">2027.10</span><b>20</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 11 月 17 日（三）台指期月結算日 11/17</span><span class="tp-m">2027.11</span><b>17</b><span class="tp-w">星期三</span></div><div class="tp"><span class="vh">2027 年 12 月 15 日（三）台指期月結算日 12/15</span><span class="tp-m">2027.12</span><b>15</b><span class="tp-w">星期三</span></div></div>
   </div>
 </section>
 
 <section class="sp-sec" id="shift">
   <div class="sp-w">
     <div class="sp-h"><span>Holiday</span><h2>遇到假日，結算日改哪天？</h2><p>結算日遇到國定假日，會順延到下一個營業日。</p></div>
-    <ol class="stl-tl" id="tl"></ol>
+    <ol class="stl-tl" id="tl"><li class=""><span class="tl-h">行憲紀念日</span><div class="tl-c"><s>2026/12/25（五）</s><b>→ 12/28（一）</b><span class="tl-k k-f">週五週選</span></div></li><li class=""><span class="tl-h">元旦</span><div class="tl-c"><s>2027/1/1（五）</s><b>→ 1/4（一）</b><span class="tl-k k-f">週五週選</span></div></li><li class=""><span class="tl-h">春節</span><div class="tl-c"><s>2027/2/10（三）</s><b>→ 2/11（四）</b><span class="tl-k k-w">週三週選</span></div></li><li class=""><span class="tl-h">勞動節補假</span><div class="tl-c"><s>2027/4/30（五）</s><b>→ 5/3（一）</b><span class="tl-k k-f">週五週選</span></div></li><li class=""><span class="tl-h">端午節</span><div class="tl-c"><s>2027/6/9（三）</s><b>→ 6/10（四）</b><span class="tl-k k-w">週三週選</span></div></li><li class="big"><span class="tl-h">中秋節</span><div class="tl-c"><s>2027/9/15（三）</s><b>→ 9/16（四）</b><span class="tl-k k-m">月結算（台指期＋月選）</span></div></li><li class=""><span class="tl-h">行憲紀念日補假</span><div class="tl-c"><s>2027/12/24（五）</s><b>→ 12/27（一）</b><span class="tl-k k-f">週五週選</span></div></li><li><span class="tl-h">元旦補假</span><div class="tl-c"><s>2027/12/31（五）</s><b>→ 下一個營業日</b><span class="tl-k k-f">週五週選</span><small>2028 年初，以期交所公告為準</small></div></li></ol>
     <p class="sp-src">依期交所 115、116 年期貨市場行事曆整理。遇到颱風等臨時休市也會順延，請以期交所當時公告為準。</p>
   </div>
 </section>
@@ -1521,8 +1523,8 @@ body{background:#fbf7ee}
   <div class="sp-w narrow">
     <div class="sp-h"><span>Q&amp;A</span><h2>常見問題</h2></div>
     <div class="sfaq">
-      <details><summary>當月的台指期哪天結算？</summary><p>每個月<b>第 3 個星期三</b>，遇到假日順延。最上面就是下一個結算日，「全年月結算日」也可以一次看完。</p></details>
-      <details><summary>結算日遇到國定假日，改在哪天結算？</summary><p>順延到<b>下一個營業日</b>。例如 2027 年 9 月 15 日（三）是中秋節，9 月的台指期和月選就改在 <b>9 月 16 日（四）</b>結算。</p></details>
+      <details><summary>當月的台指期結算日是哪天？</summary><p>每個月<b>第 3 個星期三</b>，遇到假日順延。最上面就是下一個結算日，「全年月結算日」也可以一次看完。</p></details>
+      <details><summary>期貨、選擇權結算日遇到國定假日，改在哪天？</summary><p>順延到<b>下一個營業日</b>。例如 2027 年 9 月 15 日（三）是中秋節，9 月的台指期和月選就改在 <b>9 月 16 日（四）</b>結算。</p></details>
       <details><summary>月結算那週還有週三週選嗎？</summary><p>沒有。月結算那週的星期三就是月選到期，不會另外加掛週三到期的週選。<b>週五到期的週選照常有</b>。</p></details>
       <details><summary>結算日當天還有夜盤嗎？</summary><p>到期的契約沒有夜盤。其他月份的契約晚上照常交易，夜盤規則可以看<a href="/ahtrade/">期貨盤後交易</a>。</p></details>
       <details><summary>商品代碼的 W、F 是什麼？</summary><p>下單軟體上的契約代碼，例如 <b>202701W1</b> 是 1 月第 1 週的週三到期週選，<b>202701F1</b> 是週五到期週選，沒有字母的 <b>202701</b> 是 1 月月選。詳細可以看<a href="/option1/">認識選擇權</a>。</p></details>
@@ -1699,7 +1701,7 @@ draw();
 /* 撕日曆 */
 var nm=nextOf(D.M);
 $('tear').innerHTML=D.M.map(function(s){var d=P(s),past=new Date(s.replace(/-/g,'/')+' 13:30')<now;
- return '<div class="tp'+(s===nm?' nx':'')+(past?' past':'')+'"><span class="tp-m">'+d.getFullYear()+'.'+(d.getMonth()+1)+'</span><b>'+d.getDate()+'</b><span class="tp-w">星期'+WK[d.getDay()]+'</span>'+(SH[s]?'<em>'+HN[SH[s][0]]+'順延</em>':'')+(s===nm?'<i>下一次</i>':'')+'</div>'}).join('');
+ return '<div class="tp'+(s===nm?' nx':'')+(past?' past':'')+'"><span class="vh">'+d.getFullYear()+' 年 '+(d.getMonth()+1)+' 月 '+d.getDate()+' 日（'+WK[d.getDay()]+'）台指期月結算日 '+(d.getMonth()+1)+'/'+d.getDate()+'</span><span class="tp-m">'+d.getFullYear()+'.'+(d.getMonth()+1)+'</span><b>'+d.getDate()+'</b><span class="tp-w">星期'+WK[d.getDay()]+'</span>'+(SH[s]?'<em>'+HN[SH[s][0]]+'順延</em>':'')+(s===nm?'<i>下一次</i>':'')+'</div>'}).join('');
 var tn=document.querySelector('.tp.nx');if(tn)$('tear').scrollLeft=tn.offsetLeft-20;
 /* 時間軸 */
 var tl=Object.keys(SH).sort().map(function(s){var o=SH[s][0],c=T[s];
