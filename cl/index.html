@@ -562,6 +562,7 @@ table.cmp{min-width:560px}
 .oh-mask[hidden]{display:none}
 .oh a:focus-visible,.oh button:focus-visible{outline:2px solid #940808;outline-offset:2px}
 /* 選單精緻化 */
+html,body{margin:0}
 .oh-grp{font-size:12px;font-weight:700;color:#9a8f84;letter-spacing:.08em;padding:10px 0 2px;pointer-events:none}
 .oh-soc{gap:14px}
 .oh-soc a{color:#8b8b8b}
@@ -580,6 +581,9 @@ table.cmp{min-width:560px}
  .oh-menu ul a:hover{background:#f6f3ef;color:#940808;padding-left:19px}
  .oh-menu ul .oh-grp{padding:10px 14px 4px}
  .oh-menu ul .oh-grp:not(:first-child){border-top:1px solid #efebe6;margin-top:6px;padding-top:12px}
+ .oh-menu ul.oh-2c{width:480px;column-count:2;column-gap:10px}
+ .oh-menu ul.oh-2c li{break-inside:avoid}
+ .oh-menu ul.oh-2c .oh-grp.cb{break-before:column;border-top:0;margin-top:0;padding-top:10px}
 }
 @media (max-width:1180px){.oh-menu ul .oh-grp:not(:first-child){margin-top:4px}}
 
@@ -624,7 +628,7 @@ table.cmp{min-width:560px}
     <li class="dd"><a href="/openaccount/">開戶說明</a><button type="button" class="oh-tg" aria-label="展開開戶說明"></button>
      <ul><li><a href="/openaccount/">開戶流程開戶方式</a></li><li><a href="/openaccount/#FAQ">期貨開戶常見問題</a></li><li><a href="/onlineapply/">線上開戶申請操作</a></li></ul></li>
     <li class="dd"><a href="/firsttrade/">交易相關</a><button type="button" class="oh-tg" aria-label="展開交易相關"></button>
-     <ul><li class="oh-grp" aria-hidden="true">新手入門</li><li><a href="/firsttrade/">華南首次交易</a></li><li><a href="/faq/">交易下單FAQ</a></li><li><a href="/quiz/">交易觀念挑戰⭐️</a></li><li class="oh-grp" aria-hidden="true">帳戶與資金</li><li><a href="/passwordlockandforget/#unlock">期貨密碼解鎖</a></li><li><a href="/passwordlockandforget/#reissue">期貨密碼補發</a></li><li><a href="/deposit-withdraw/">入金、出金介紹</a></li><li><a href="/2022accountrule/">期貨額度說明</a></li><li><a href="https://ft.entrust.com.tw/entrustFutures/productMargin/margin.do?area_id=6045532e8e000000198ed97cfa994f09" target="_blank" rel="noopener">期貨商品保證金</a></li><li class="oh-grp" aria-hidden="true">交易規則與協助</li><li><a href="/day-trading/">期貨當沖說明</a></li><li><a href="/risk/">風險砍倉說明</a></li><li><a href="/remote/">遠端協助說明</a></li></ul></li>
+     <ul class="oh-2c"><li class="oh-grp" aria-hidden="true">新手入門</li><li><a href="/firsttrade/">華南首次交易</a></li><li><a href="/faq/">交易下單FAQ</a></li><li><a href="/quiz/">交易觀念挑戰⭐️</a></li><li class="oh-grp" aria-hidden="true">帳戶與資金</li><li><a href="/deposit-withdraw/">入金、出金介紹</a></li><li><a href="/passwordlockandforget/#unlock">期貨密碼解鎖</a></li><li><a href="/passwordlockandforget/#reissue">期貨密碼補發</a></li><li><a href="/2022accountrule/">期貨額度說明</a></li><li class="oh-grp cb" aria-hidden="true">交易規則與協助</li><li><a href="/day-trading/">期貨當沖說明</a></li><li><a href="/risk/">風險砍倉說明</a></li><li><a href="/remote/">遠端協助說明</a></li><li class="oh-grp" aria-hidden="true">交易資訊查詢</li><li><a href="https://ft.entrust.com.tw/entrustFutures/productMargin/margin.do?area_id=6045532e8e000000198ed97cfa994f09" target="_blank" rel="noopener">期貨商品保證金</a></li><li><a href="https://ft.entrust.com.tw/entrustFutures/productInfo/lastTradingDay.do?area_id=604433353c0000000c75caee842afc7d" target="_blank" rel="noopener">期貨最後交易日</a></li><li><a href="https://ft.entrust.com.tw/entrustFutures/productInfo/contract.do?area_id=604433353c0000000c75caee842afc7d" target="_blank" rel="noopener">商品合約規格</a></li></ul></li>
     <li class="dd"><a href="/tradetools/">下單軟體</a><button type="button" class="oh-tg" aria-label="展開下單軟體"></button>
      <ul><li><a href="/tradetools/#systeam-comparison">下單軟體比較</a></li><li><a href="/tradetools/#pc">電腦下單軟體</a></li><li><a href="/tradetools/#app">手機下單APP</a></li></ul></li>
     <li class="on"><a href="/catalogue-introduction/">商品介紹</a></li>
