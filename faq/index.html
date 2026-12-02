@@ -509,6 +509,12 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
 .fq-back{display:block;width:260px;margin:18px 0 0;transition:transform .2s}
 .fq-back svg{width:100%;height:auto;display:block}
 .fq-back:hover{transform:translateX(-6px) rotate(-2deg);text-decoration:none}
+.fq-signs{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:18px}
+.fq-signs .fq-back{margin:0}
+.fq-go{display:block;width:260px;transition:transform .2s}
+.fq-go svg{width:100%;height:auto;display:block}
+.fq-go:hover{transform:translateX(6px) rotate(2deg)}
+@media (max-width:600px){.fq-signs .fq-back,.fq-go{width:calc(50% - 8px)}}
 /* 頁底留白加大 */
 .nv-foot-ask{padding-top:40px;padding-bottom:34px}
 .nv-foot-row{padding-top:34px;padding-bottom:40px}
@@ -837,6 +843,7 @@ html,body{margin:0}
       <a class="nv-btn" href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">LINE 問 KiKi</a>
     </div>
     <p class="fq-upd">資料更新：2026 年 11 月｜實際規定以華南期貨公告為準，若有疑問請洽營業員。</p>
+    <div class="fq-signs">
     <a class="fq-back" href="/firsttrade/" aria-label="回到華南期貨新手村">
       <svg class="sk" viewBox="0 0 300 120" aria-hidden="true">
         <rect x="150" y="62" width="14" height="56" rx="3" fill="#c9a27a" stroke="#3a2f2c" stroke-width="3"/>
@@ -848,6 +855,17 @@ html,body{margin:0}
         <text x="172" y="51" text-anchor="middle" font-size="22" font-weight="700" fill="#3a2f2c" font-family="LXGW WenKai TC,serif" letter-spacing="2">回到新手村</text>
       </svg>
     </a>
+    <a class="fq-go" href="/quiz/" aria-label="去做交易觀念挑戰">
+      <svg class="sk" viewBox="0 0 300 120" aria-hidden="true">
+        <rect x="136" y="62" width="14" height="56" rx="3" fill="#c9a27a" stroke="#3a2f2c" stroke-width="3"/>
+        <path d="M256 14 H18 a8 8 0 0 0 -8 8 V64 a8 8 0 0 0 8 8 H256 L288 43 Z" fill="#e6c28f" stroke="#3a2f2c" stroke-width="2.4" stroke-linejoin="round"/>
+        <g stroke="#b97c3f" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M160 22 H208 M38 64 H78 M32 22 H60"/></g>
+        <circle cx="26" cy="43" r="4" fill="#c9a27a"/>
+        <path transform="translate(232 29)" d="M14 0 L18 9 L28 10 L20.5 16.5 L23 26 L14 21 L5 26 L7.5 16.5 L0 10 L10 9 Z" fill="#f2c14e" stroke="#3a2f2c" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="128" y="51" text-anchor="middle" font-size="22" font-weight="700" fill="#3a2f2c" font-family="LXGW WenKai TC,serif" letter-spacing="2">來去做挑戰</text>
+      </svg>
+    </a>
+    </div>
   </div>
 </section>
 
