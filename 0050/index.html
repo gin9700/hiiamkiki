@@ -791,8 +791,6 @@ table.yr td,table.yr th{font-variant-numeric:tabular-nums}
 .hero .meta{color:#cfd5e6}.hero .lead{color:#dde2ee}
 .chip{background:transparent;color:#e8c98c;border-color:#c9a46a}
 .go{background:#c9a46a;color:#182036;box-shadow:0 10px 22px rgba(0,0,0,.25)}.go:hover{background:#d8b87e}
-.e5art svg > circle:first-child{fill:#2a3760}
-.e5art svg > ellipse{fill:#3a4877;opacity:.6}
 .e5art svg{filter:drop-shadow(0 14px 22px rgba(0,0,0,.3))}
 .quick{background:#f6f0e4;color:#182036;border-bottom:1px solid #eadfc8}
 .q{border-left-color:#c9a46a}.q span{color:#8a7346}.q b{color:#182036}.q small{color:#8a7f6a}
@@ -891,8 +889,9 @@ table.cmp.fit tbody th small{display:block;font-weight:400;font-size:12px;color:
     </div>
     <div class="e5art" aria-hidden="true">
       <svg viewBox="0 0 460 360" font-family="Noto Sans TC,sans-serif">
-        <circle cx="236" cy="178" r="150" fill="#e9ecf5"/>
-        <ellipse cx="236" cy="306" rx="176" ry="24" fill="#c9cfe0" opacity=".55"/>
+        <g stroke="#c9a46a" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="3 7"><path d="M24 92 H436"/><path d="M24 150 H436"/><path d="M24 208 H436"/></g>
+        <rect x="36" y="266" width="400" height="14" rx="7" fill="#2a3760"/>
+        <path d="M48 266 H424" stroke="#c9a46a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
         <g transform="translate(58 96)">
           <rect width="112" height="170" rx="18" fill="#fff" stroke="#d9deea" stroke-width="2"/>
           <rect x="14" y="16" width="84" height="26" rx="13" fill="#6b7a99"/>
@@ -901,7 +900,7 @@ table.cmp.fit tbody th small{display:block;font-weight:400;font-size:12px;color:
           <text x="56" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#6a6f80">1 倍・存股</text>
           <path d="M18 150 L40 140 L60 144 L78 130 L96 126" fill="none" stroke="#c62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         </g>
-        <g transform="translate(180 60)">
+        <g transform="translate(180 52)">
           <rect width="118" height="214" rx="20" fill="#fff" stroke="#c9a46a" stroke-width="2.5"/>
           <rect x="14" y="16" width="90" height="26" rx="13" fill="#2f3e6b"/>
           <text x="59" y="34" text-anchor="middle" font-size="14" font-weight="900" fill="#fff">股票期貨</text>
