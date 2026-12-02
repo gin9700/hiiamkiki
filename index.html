@@ -440,6 +440,19 @@ main i,main em,main cite,main address{font-style:normal}
 @media (max-width:640px){.nv-foot-ask{padding-top:44px;padding-bottom:36px;gap:22px}.nv-foot-row{padding-top:36px;padding-bottom:44px;gap:26px}.nv-foot-t{gap:12px}}
 @media (min-width:641px){.nv-foot-ask{padding-top:50px;padding-bottom:50px}.nv-foot-row{padding-top:50px;padding-bottom:50px}}
 
+
+/* 手機 APP 雙手機切換 */
+.pstk{--pw:min(270px,58vw);position:relative;justify-self:center;width:min(420px,100%);height:calc(var(--pw) * 2.067 + 70px);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pstk img{pointer-events:none;-webkit-user-drag:none}
+.pstk .phone{position:absolute;left:50%;top:0;width:var(--pw);margin-left:calc(var(--pw) / -2);transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .6s,opacity .6s;cursor:pointer;will-change:transform}
+.pstk .phone.yc .ph-scr{background:#d62c26}.pstk .phone.yc .ph-scr::before{display:none}.pstk .phone.yc .ph-scr img{height:100%}
+.pstk[data-i="0"] .ps0,.pstk[data-i="1"] .ps1{transform:none;z-index:2;filter:none;cursor:grab}
+.pstk[data-i="0"] .ps1{transform:translateX(30%) scale(.78);z-index:1;filter:brightness(.42) saturate(.7)}
+.pstk[data-i="1"] .ps0{transform:translateX(-30%) scale(.78);z-index:1;filter:brightness(.42) saturate(.7)}
+.pdots{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:8px}
+.pdots button{font:inherit;font-size:13px;letter-spacing:.06em;color:#a89d8e;background:none;border:1px solid rgba(217,183,126,.3);border-radius:999px;padding:5px 14px;cursor:pointer;transition:all .3s}
+.pdots button.on{color:#15120f;background:var(--gold2);border-color:var(--gold2)}
+@media (prefers-reduced-motion:reduce){.pstk .phone{transition:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "WebPage", "@id": "https://hiiamkiki.com/#webpage", "url": "https://hiiamkiki.com/", "name": "謝雯菁 KiKi｜華南期貨營業員・即時回覆用心服務・期貨開戶教學", "description": "華南期貨開戶找謝雯菁 KIKI,華南期貨線上期貨開戶、臨櫃開戶、全台場外開戶,大台小台、選擇權、股票期貨、海外期貨低價手續費優惠中", "inLanguage": "zh-Hant-TW", "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "about": {"@id": "https://hiiamkiki.com/#kiki"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://hiiamkiki.com/assets/home/og.png"}}]}</script>
 </head>
@@ -604,8 +617,12 @@ document.addEventListener('DOMContentLoaded',function(){
    <div class="pt"><span class="eb">PC · TradingView</span><b>好神期 Ⅱ</b><p>喜歡用 TradingView 看盤？好神期 Ⅱ 內建 TradingView 技術分析、台指買賣力差，版面可以自由組合。</p><a class="lk lt" href="/turbo2/">了解好神期 Ⅱ</a></div></div>
   <div class="pn" id="t2"><div class="pv"><img src="/assets/home/sw-rex.webp" alt="雷神 Super 下單畫面" width="900" height="517" loading="lazy"></div>
    <div class="pt"><span class="eb">PC · 大戶系統</span><b>雷神 Super</b><p>受不了軟體慢盤？雷神 Super 是華南期貨的大戶系統，閃電下單、反應快速，適合短線交易。</p><a class="lk lt" href="/rexsuper/">了解雷神 Super</a></div></div>
-  <div class="pn" id="t3"><div class="phone"><div class="ph-scr"><img src="/assets/home/sw-ewin.webp" alt="華南 e 指贏 APP 開啟畫面" width="540" height="1044" loading="lazy"><span class="ph-sb"><b>9:41</b><i></i></span></div><span class="ph-btn a"></span><span class="ph-btn b"></span><span class="ph-btn c"></span></div>
-   <div class="pt"><span class="eb">Mobile</span><b>手機下單 APP</b><p>華南永昌證券 APP、華南 e 指贏、XQ 全球贏家，三個 APP 由不同廠商維護，分散單一程式風險，雲端停損隨時掛單。</p><a class="lk lt" href="/ewinapp/">了解 e 指贏</a></div></div>
+  <div class="pn" id="t3"><div class="pstk" id="pstk" data-i="0" aria-roledescription="輪播" aria-label="手機 APP 畫面，可左右滑動切換">
+    <div class="phone ps0" data-k="0"><div class="ph-scr"><img src="/assets/home/sw-ewin.webp" alt="華南 e 指贏 APP 開啟畫面" width="540" height="1044" loading="lazy" draggable="false"><span class="ph-sb"><b>9:41</b><i></i></span></div><span class="ph-btn a"></span><span class="ph-btn b"></span><span class="ph-btn c"></span></div>
+    <div class="phone ps1 yc" data-k="1"><div class="ph-scr"><img src="/assets/home/sw-yc.webp" alt="華南永昌證券 APP 開啟畫面" width="600" height="1304" loading="lazy" draggable="false"></div><span class="ph-btn a"></span><span class="ph-btn b"></span><span class="ph-btn c"></span></div>
+    <div class="pdots" role="tablist"><button type="button" class="on" data-k="0" aria-label="華南 e 指贏">e 指贏</button><button type="button" data-k="1" aria-label="華南永昌證券 APP">永昌 APP</button></div>
+   </div>
+   <div class="pt"><span class="eb">Mobile</span><b>手機下單 APP</b><p>華南永昌證券 APP、華南 e 指贏、XQ 全球贏家，三個 APP 由不同廠商維護，分散單一程式風險，雲端停損隨時掛單。</p><a class="lk lt" id="pstkLk" href="/ewinapp/">了解 e 指贏</a></div></div>
   <p class="more rv">也提供：華南 E 指發、MultiCharts、報價與下單 API　<a class="lk lt" href="/tradetools/">全部下單軟體</a></p>
  </div>
 </section>
@@ -724,5 +741,20 @@ document.addEventListener('DOMContentLoaded',function(){
   </nav>
   <p class="nv-copy">© 2021–2026 華南期貨 KiKi 謝雯菁．All Rights Reserved.</p>
 </div></footer>
+<script>
+(function(){var st=document.getElementById('pstk');if(!st)return;var lk=document.getElementById('pstkLk');
+var L=[['/ewinapp/','了解 e 指贏'],['/huananapp/','了解華南永昌證券 APP']];
+var ds=[].slice.call(st.querySelectorAll('.pdots button'));
+function go(i){i=(i+2)%2;st.dataset.i=i;ds.forEach(function(d){d.classList.toggle('on',+d.dataset.k===i);d.setAttribute('aria-selected',+d.dataset.k===i)});if(lk){lk.href=L[i][0];lk.textContent=L[i][1]}}
+ds.forEach(function(d){d.addEventListener('click',function(){go(+d.dataset.k)})});
+[].forEach.call(st.querySelectorAll('.phone'),function(p){p.addEventListener('click',function(){if(moved)return;var k=+p.dataset.k;if(k!==+st.dataset.i)go(k)})});
+var x0=null,moved=false;
+st.addEventListener('pointerdown',function(e){x0=e.clientX;moved=false});
+st.addEventListener('pointermove',function(e){if(x0!==null&&Math.abs(e.clientX-x0)>8)moved=true});
+function end(e){if(x0===null)return;var dx=e.clientX-x0;x0=null;if(Math.abs(dx)>40){var i=+st.dataset.i;if(dx<0&&i===0)go(1);else if(dx>0&&i===1)go(0);else go(i+1)}setTimeout(function(){moved=false},0)}
+st.addEventListener('pointerup',end);st.addEventListener('pointercancel',function(){x0=null});
+st.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(+st.dataset.i-1);if(e.key==='ArrowRight')go(+st.dataset.i+1)});
+})();
+</script>
 </body>
 </html>
