@@ -509,12 +509,12 @@ kbd{font-family:inherit;font-size:12.5px;background:#f2f4f5;border:1px solid #d5
 .fq-back{display:block;width:260px;margin:18px 0 0;transition:transform .2s}
 .fq-back svg{width:100%;height:auto;display:block}
 .fq-back:hover{transform:translateX(-6px) rotate(-2deg);text-decoration:none}
-.fq-signs{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:18px}
+.fq-signs{display:flex;justify-content:flex-start;align-items:flex-end;gap:16px 56px;flex-wrap:wrap;margin-top:18px}
 .fq-signs .fq-back{margin:0}
 .fq-go{display:block;width:260px;transition:transform .2s}
 .fq-go svg{width:100%;height:auto;display:block}
 .fq-go:hover{transform:translateX(6px) rotate(2deg)}
-@media (max-width:600px){.fq-signs .fq-back,.fq-go{width:calc(50% - 8px)}}
+@media (max-width:600px){.fq-signs{gap:16px}.fq-signs .fq-back,.fq-go{width:calc(50% - 8px)}}
 /* 頁底留白加大 */
 .nv-foot-ask{padding-top:40px;padding-bottom:34px}
 .nv-foot-row{padding-top:34px;padding-bottom:40px}
