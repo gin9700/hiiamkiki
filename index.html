@@ -442,10 +442,10 @@ main i,main em,main cite,main address{font-style:normal}
 
 
 /* 手機 APP 雙手機切換 */
-.pstk{--pw:min(270px,58vw);position:relative;justify-self:center;width:min(420px,100%);height:calc(var(--pw) * 2.067 + 70px);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pstk{--pw:min(230px,48vw);position:relative;justify-self:center;width:min(420px,100%);height:calc(var(--pw) * 2.067 + 70px);touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .pstk img{pointer-events:none;-webkit-user-drag:none}
 .pstk .phone{position:absolute;left:50%;top:0;width:var(--pw);margin-left:calc(var(--pw) / -2);transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .6s,opacity .6s;cursor:pointer;will-change:transform}
-.pstk .phone.yc .ph-scr{background:#d62c26}.pstk .phone.yc .ph-scr::before{display:none}.pstk .phone.yc .ph-scr img{height:100%}
+.pstk .ph-scr::before{width:32%;height:17px}.pstk .ph-sb{padding:0 9%;font-size:10px}.pstk .phone.yc .ph-scr{background:#d62c26}.pstk .phone.yc .ph-scr::before{display:none}.pstk .phone.yc .ph-scr img{height:100%}
 .pstk[data-i="0"] .ps0,.pstk[data-i="1"] .ps1{transform:none;z-index:2;filter:none;cursor:grab}
 .pstk[data-i="0"] .ps1{transform:translateX(30%) scale(.78);z-index:1;filter:brightness(.42) saturate(.7)}
 .pstk[data-i="1"] .ps0{transform:translateX(-30%) scale(.78);z-index:1;filter:brightness(.42) saturate(.7)}
