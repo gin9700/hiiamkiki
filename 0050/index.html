@@ -932,7 +932,7 @@ table.cmp.fit tbody th small{display:block;font-weight:400;font-size:12px;color:
       <ol>
         <li><a href="#compare">三種工具一張表比較</a></li>
         <li><a href="#spec">小型 0050 期貨規格</a></li>
-        <li><a href="#decay">正 2 耗損是什麼</a></li>
+        <li><a href="#decay">正 2 的組成與耗損</a></li>
         <li><a href="#longrun">長期放下去誰報酬好</a></li>
         <li><a href="#risk">風險各是什麼</a></li>
         <li><a href="#lev">股期不一定是高槓桿</a></li>
@@ -981,7 +981,29 @@ table.cmp.fit tbody th small{display:block;font-weight:400;font-size:12px;color:
     </div>
     <div class="case"><span class="ctag">損益試算</span><p>在 92.4 元買進 1 口，漲到 97.0 元平倉：(97.0 − 92.4) × 1,000 ＝ <b class="up">+4,600 元</b>，跟 1 張 0050 漲 4.6 元的損益一樣。保證金會隨市場變動調整，最新金額以<a href="https://www.taifex.com.tw/cht/5/stockMargining" target="_blank" rel="noopener">期交所公告</a>為準。</p></div>
 
-    <h2 id="decay">正 2 耗損是什麼</h2>
+    <h2 id="decay">正 2 的組成與耗損</h2>
+    <h3 class="sub3">正 2 裡面裝什麼？</h3>
+    <p>正 2 要做到 2 倍，不是買 2 倍的股票，而是<b>主要用期貨</b>來放大。以元大投信公布的 2026/12/01 持股為例：</p>
+    <div class="tablewrap">
+      <table class="cmp fit">
+        <thead><tr><th>持有內容</th><th>權重</th></tr></thead>
+        <tbody>
+          <tr><th>臺股期貨（大台）</th><td><b>157.84%</b></td></tr>
+          <tr><th>台積電（現股）</th><td>34.26%</td></tr>
+          <tr><th>台灣50ETF期貨（0050 股期標準型）</th><td>4.73%</td></tr>
+          <tr><th>台積電期貨</th><td>3.67%</td></tr>
+          <tr><th>合計曝險</th><td><b>約 200%</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li><b>主力是大台</b>：大台追蹤的是加權指數，跟台灣 50 很接近，但台積電占比不同（台灣 50 裡台積電占比更高）。</li>
+      <li><b>再用台積電現股、台積電期貨補差距</b>：元大投信 2026 年 5 月起增持台積電現股，讓正 2 更貼近台灣 50 的 2 倍。</li>
+      <li><b>也有一部分 0050 股期</b>：直接用台灣 50 的期貨補足曝險。</li>
+    </ul>
+    <p>因為主要持有期貨，正 2 每個月都要<b>轉倉</b>，轉倉的價差和交易成本會反映在淨值裡；每天收盤後也要依漲跌<b>調整期貨口數</b>，維持 2 倍，這就是下面說的耗損來源。持股比重每天會變動，最新內容以<a href="https://www.yuantaetfs.com/product/detail/00631L/ratio" target="_blank" rel="noopener">元大投信官網</a>為準。</p>
+
+    <h3 class="sub3">為什麼會耗損</h3>
     <p>正 2 追求的是「<b>每天</b>」漲跌的 2 倍，每天收盤後會重新調整部位。所以只要拉長超過一天，報酬就不會剛好是 2 倍：</p>
     <div class="dec">
       <div class="card2"><span class="ct">來回震盪：被磨損</span><b>漲 10% 再跌 10%</b>
@@ -1189,7 +1211,7 @@ table.cmp.fit tbody th small{display:block;font-weight:400;font-size:12px;color:
     <ol id="rail">
       <li><a href="#compare"><i>1</i>三種工具一張表</a></li>
       <li><a href="#spec"><i>2</i>小型 0050 期貨規格</a></li>
-      <li><a href="#decay"><i>3</i>正 2 耗損是什麼</a></li>
+      <li><a href="#decay"><i>3</i>正 2 的組成與耗損</a></li>
       <li><a href="#longrun"><i>4</i>長期誰報酬好</a></li>
       <li><a href="#risk"><i>5</i>風險各是什麼</a></li>
       <li><a href="#lev"><i>6</i>股期不一定是高槓桿</a></li>
