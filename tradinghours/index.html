@@ -1506,7 +1506,7 @@ body{background:#fbf7ee}
 .hol-n{margin:12px 0 0;font-size:14px;color:#4f4540;background:#f6efe1;border-radius:10px;padding:10px 12px}
 .hol-wait{font-size:15px;color:#4f4540;background:#fff4dc;border:1.8px dashed #d9a14e;border-radius:12px 16px 10px 14px;padding:14px 16px}
 @media(max-width:600px){.hol-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.hol-tabs button{font-size:14px;padding:6px 2px}.hol h3{font-size:16.5px}.hol{padding:12px 12px}.hol-l li{grid-template-columns:6.4em minmax(0,1fr);row-gap:4px}.hol-l .ht{grid-column:2;justify-content:flex-start}}
-.wsh{position:absolute;left:50%;top:50%;width:0;height:0;z-index:0;pointer-events:none;animation:wshR 60s linear infinite}
+.wsh{position:absolute;left:50%;top:50%;width:0;height:0;z-index:0;pointer-events:none;animation:wshR 60s steps(60) infinite}
 .wsh::before{content:"";position:absolute;left:-1px;bottom:-14px;width:2px;height:calc(var(--wr,110px) + 14px);background:rgba(184,101,26,.12);border-radius:2px}
 .wsh::after{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:rgba(184,101,26,.16)}
 @keyframes wshR{to{transform:rotate(360deg)}}
