@@ -75,4 +75,9 @@
     <lastmod>2026-12-03T12:00:00+08:00</lastmod>
     <image:image><image:loc>https://hiiamkiki.com/calendar/img/og.png</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://hiiamkiki.com/lasttradingday/</loc>
+    <lastmod>2026-12-03T12:00:00+08:00</lastmod>
+    <image:image><image:loc>https://hiiamkiki.com/lasttradingday/img/og.png</image:loc></image:image>
+  </url>
 </urlset>
