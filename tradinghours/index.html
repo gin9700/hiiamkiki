@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>期貨交易時間總表｜台指期夜盤、美股期貨、日經恆生幾點開盤｜華南期貨 KiKi</title>
-<meta name="description" content="期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，並即時顯示現在哪些市場正在交易。">
+<title>期貨交易時間總表｜台指期夜盤、美股期貨幾點開盤、2027 美股休市日｜華南期貨 KiKi</title>
+<meta name="description" content="期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，即時顯示現在哪些市場正在交易，另整理 2027 美股、港股、日股休市日。">
 <meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://hiiamkiki.com/tradinghours/">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:site_name" content="華南期貨謝雯菁KIKI｜即時回覆用心服務､期貨交易推薦營業員｜期貨選擇權優惠手續費中 - 華南期貨手續費優惠中－華南期貨入金銀行、商品介紹／華南下單軟體推薦介紹：華南大戶系統、華南期貨Multicharts、華南程式交易">
 <meta property="og:type" content="website">
-<meta property="og:title" content="期貨交易時間總表｜台指期夜盤、美股期貨、日經恆生幾點開盤｜華南期貨 KiKi">
-<meta property="og:description" content="期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，並即時顯示現在哪些市場正在交易。">
+<meta property="og:title" content="期貨交易時間總表｜台指期夜盤、美股期貨幾點開盤、2027 美股休市日｜華南期貨 KiKi">
+<meta property="og:description" content="期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，即時顯示現在哪些市場正在交易，另整理 2027 美股、港股、日股休市日。">
 <meta property="og:url" content="https://hiiamkiki.com/tradinghours/">
 <meta property="og:image" content="https://hiiamkiki.com/tradinghours/img/og.png">
 <meta property="og:image:secure_url" content="https://hiiamkiki.com/tradinghours/img/og.png">
@@ -20,8 +20,8 @@
 <meta property="article:published_time" content="2026-12-02T12:00:00+08:00">
 <meta property="article:modified_time" content="2026-12-02T12:00:00+08:00">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="期貨交易時間總表｜台指期夜盤、美股期貨、日經恆生幾點開盤｜華南期貨 KiKi">
-<meta name="twitter:description" content="期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，並即時顯示現在哪些市場正在交易。">
+<meta name="twitter:title" content="期貨交易時間總表｜台指期夜盤、美股期貨幾點開盤、2027 美股休市日｜華南期貨 KiKi">
+<meta name="twitter:description" content="期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，即時顯示現在哪些市場正在交易，另整理 2027 美股、港股、日股休市日。">
 <meta name="twitter:image" content="https://hiiamkiki.com/tradinghours/img/og.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DD6X4SEM60"></script>
 <script>
@@ -1480,10 +1480,36 @@ body{background:#fbf7ee}
 .th-dst::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.85) 50%,transparent 65%);transform:translateX(-110%);animation:thSweep 4s ease-in-out 1.5s infinite}
 @keyframes thSweep{0%{transform:translateX(-110%)}62.5%,100%{transform:translateX(110%)}}
 @media(prefers-reduced-motion:reduce){.th-dst::after{animation:none;display:none}}
+
+.hol-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 18px}
+.hol-tabs button{font:inherit;font-family:var(--hand);font-weight:700;font-size:16px;border:2px solid var(--ink);background:#fffdf7;color:var(--ink);border-radius:10px 14px 9px 13px;padding:6px 14px;cursor:pointer}
+.hol-tabs button.on{background:var(--p);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.hol{border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(58,47,44,.85);background:#fffdf7;border-radius:14px 18px 12px 16px/16px 12px 18px 14px;padding:16px 18px}
+.hol[hidden]{display:none}
+.hol h3{font-family:var(--hand);font-weight:700;font-size:18px;margin:0 0 8px;color:var(--ink)}
+.hol-l{list-style:none;margin:0;padding:0}
+.hol-l li{display:grid;grid-template-columns:7.2em minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 4px;border-top:1.5px dashed #e7dccb;font-variant-numeric:tabular-nums}
+.hol-l li:first-child{border-top:0}
+.hol-l .hd{font-family:var(--hand);font-weight:700;color:#b8651a}
+.hol-l .hn{display:flex;flex-direction:column}
+.hol-l .hn b{font-weight:500;color:var(--ink)}
+.hol-l .hn small{font-size:12.5px;color:var(--mut)}
+.hol-l .ht{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+.hol-l em{font-style:normal;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:8px 10px 7px 9px;border:1.5px solid currentColor;white-space:nowrap}
+.hol-l .t-x{color:#7a4b3a;background:#f6e7df}
+.hol-l .t-h{color:#b8651a;background:#fff4dc}
+.hol-l .t-f{color:#2f7a5a;background:#e6f3ec}
+.hol-l .t-q{color:#7d7368;background:#f1ede6}
+.hol-l li.nx{background:#fff4dc;border-radius:10px}
+.hol-l li.nx .hd::after{content:"下一個";display:block;font-size:11px;color:#fff;background:#b8651a;border-radius:6px;width:max-content;padding:0 6px;margin-top:2px}
+.hol-l li.pa{opacity:.45}
+.hol-n{margin:12px 0 0;font-size:14px;color:#4f4540;background:#f6efe1;border-radius:10px;padding:10px 12px}
+.hol-wait{font-size:15px;color:#4f4540;background:#fff4dc;border:1.8px dashed #d9a14e;border-radius:12px 16px 10px 14px;padding:14px 16px}
+@media(max-width:600px){.hol-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.hol-tabs button{font-size:14px;padding:6px 2px}.hol h3{font-size:16.5px}.hol{padding:12px 12px}.hol-l li{grid-template-columns:6.4em minmax(0,1fr);row-gap:4px}.hol-l .ht{grid-column:2;justify-content:flex-start}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "WebPage", "@id": "https://hiiamkiki.com/tradinghours/#article", "headline": "期貨交易時間總表｜台指期夜盤、美股期貨、日經恆生幾點開盤", "description": "期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，並即時顯示現在哪些市場正在交易。", "image": "https://hiiamkiki.com/tradinghours/img/og.png", "url": "https://hiiamkiki.com/tradinghours/", "mainEntityOfPage": "https://hiiamkiki.com/tradinghours/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2026-12-02T12:00:00+08:00", "dateModified": "2026-12-02T12:00:00+08:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/tradinghours/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "交易時間總表", "item": "https://hiiamkiki.com/tradinghours/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "WebPage", "@id": "https://hiiamkiki.com/tradinghours/#article", "headline": "期貨交易時間總表｜台指期夜盤、美股期貨、日經恆生幾點開盤", "description": "期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，即時顯示現在哪些市場正在交易，另整理 2027 美股、港股、日股休市日。", "image": "https://hiiamkiki.com/tradinghours/img/og.png", "url": "https://hiiamkiki.com/tradinghours/", "mainEntityOfPage": "https://hiiamkiki.com/tradinghours/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2026-12-02T12:00:00+08:00", "dateModified": "2026-12-02T12:00:00+08:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/tradinghours/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "交易時間總表", "item": "https://hiiamkiki.com/tradinghours/"}]}]}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Kameron:wght@700&display=swap">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "台指期夜盤時間幾點開始？", "acceptedAnswer": {"@type": "Answer", "text": "台指期、小台、微台的夜盤是 15:00～次日 05:00；股票期貨的夜盤比較晚，17:25 才開始。結算日當天到期的契約沒有夜盤。"}}, {"@type": "Question", "name": "選擇權交易時間跟台指期一樣嗎？", "acceptedAnswer": {"@type": "Answer", "text": "一樣。台指選擇權的日盤是 08:45～13:45、夜盤是 15:00～次日 05:00，跟台指期相同；到期的契約在結算日當天 13:30 收盤，沒有夜盤。"}}, {"@type": "Question", "name": "美股期貨台灣時間幾點開盤？", "acceptedAnswer": {"@type": "Answer", "text": "CME 美股指數期貨幾乎 24 小時交易。美國夏令時間是台灣 06:00～次日 05:00，冬令時間是 07:00～次日 06:00，每天中間休息 1 小時。"}}, {"@type": "Question", "name": "美股現貨台灣時間幾點開盤？", "acceptedAnswer": {"@type": "Answer", "text": "美股現貨（紐約證交所、那斯達克）一般交易時間是美東 9:30～16:00，換成台灣時間：夏令 21:30～次日 04:00、冬令 22:30～次日 05:00。美股開盤這段時間，美股期貨和台指期夜盤通常波動最大。"}}, {"@type": "Question", "name": "週末可以交易期貨嗎？", "acceptedAnswer": {"@type": "Answer", "text": "一般不行。國內期貨週五夜盤交易到週六 05:00；美國商品週六清晨收盤，台灣時間週一早上開盤。遇到國定假日或交易所休市也會停止交易。"}}, {"@type": "Question", "name": "夏令時間、冬令時間差在哪？", "acceptedAnswer": {"@type": "Answer", "text": "美國每年 3 月第 2 個星期日開始夏令時間、11 月第 1 個星期日改回冬令時間。冬令時間的開收盤都比夏令晚 1 小時。日本、香港、台灣沒有夏令時間。"}}, {"@type": "Question", "name": "日經、恆生期貨要換算時差嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不用。上面的時間都已經換算成台灣時間，而且日本、香港沒有夏令時間，全年都一樣。"}}, {"@type": "Question", "name": "期貨、選擇權的手續費多少呢？", "acceptedAnswer": {"@type": "Answer", "text": "依法規手續費不能公開報價，歡迎直接加 LINE 跟 KiKi 聯繫，我會提供最優惠的價格（期貨選擇權手續費優惠中，問了不吃虧 👍）。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "台指期夜盤時間幾點開始？", "acceptedAnswer": {"@type": "Answer", "text": "台指期、小台、微台的夜盤是 15:00～次日 05:00；股票期貨的夜盤比較晚，17:25 才開始。結算日當天到期的契約沒有夜盤。"}}, {"@type": "Question", "name": "選擇權交易時間跟台指期一樣嗎？", "acceptedAnswer": {"@type": "Answer", "text": "一樣。台指選擇權的日盤是 08:45～13:45、夜盤是 15:00～次日 05:00，跟台指期相同；到期的契約在結算日當天 13:30 收盤，沒有夜盤。"}}, {"@type": "Question", "name": "美股期貨台灣時間幾點開盤？", "acceptedAnswer": {"@type": "Answer", "text": "CME 美股指數期貨幾乎 24 小時交易。美國夏令時間是台灣 06:00～次日 05:00，冬令時間是 07:00～次日 06:00，每天中間休息 1 小時。"}}, {"@type": "Question", "name": "美股現貨台灣時間幾點開盤？", "acceptedAnswer": {"@type": "Answer", "text": "美股現貨（紐約證交所、那斯達克）一般交易時間是美東 9:30～16:00，換成台灣時間：夏令 21:30～次日 04:00、冬令 22:30～次日 05:00。美股開盤這段時間，美股期貨和台指期夜盤通常波動最大。"}}, {"@type": "Question", "name": "2027 美股休市日有哪些？", "acceptedAnswer": {"@type": "Answer", "text": "2027 年美股全天休市 10 天：1/1 元旦、1/18 馬丁路德金恩紀念日、2/15 總統日、3/26 耶穌受難日、5/31 陣亡將士紀念日、6/18 六月節、7/5 獨立紀念日、9/6 勞動節、11/25 感恩節、12/24 聖誕節；11/26 感恩節隔天美東 13:00 提早收盤。"}}, {"@type": "Question", "name": "日本假日日經期貨有交易嗎？", "acceptedAnswer": {"@type": "Answer", "text": "大部分有。大阪交易所有假日交易，日本國定假日現貨休市，但日經期貨多半照常交易，元旦和 12/31 除外。假日能不能下單，以華南期貨公告為準。"}}, {"@type": "Question", "name": "週末可以交易期貨嗎？", "acceptedAnswer": {"@type": "Answer", "text": "一般不行。國內期貨週五夜盤交易到週六 05:00；美國商品週六清晨收盤，台灣時間週一早上開盤。遇到國定假日或交易所休市也會停止交易。"}}, {"@type": "Question", "name": "夏令時間、冬令時間差在哪？", "acceptedAnswer": {"@type": "Answer", "text": "美國每年 3 月第 2 個星期日開始夏令時間、11 月第 1 個星期日改回冬令時間。冬令時間的開收盤都比夏令晚 1 小時。日本、香港、台灣沒有夏令時間。"}}, {"@type": "Question", "name": "日經、恆生期貨要換算時差嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不用。上面的時間都已經換算成台灣時間，而且日本、香港沒有夏令時間，全年都一樣。"}}, {"@type": "Question", "name": "期貨、選擇權的手續費多少呢？", "acceptedAnswer": {"@type": "Answer", "text": "依法規手續費不能公開報價，歡迎直接加 LINE 跟 KiKi 聯繫，我會提供最優惠的價格（期貨選擇權手續費優惠中，問了不吃虧 👍）。"}}]}</script>
 </head>
 <body>
 <header class="oh" id="oh">
@@ -1636,7 +1662,83 @@ body{background:#fbf7ee}
   </div>
 </section>
 
-<section class="sp-sec" id="faq">
+<section class="sp-sec" id="holiday">
+  <div class="sp-w narrow">
+    <div class="sp-h"><span>Holidays</span><h2>2027 美股、港股、日股休市日</h2><p>點國旗切換市場，日期是當地日期。</p></div>
+    <div class="hol-tabs" role="tablist" aria-label="切換市場">
+      <button type="button" class="on" data-h="us">🇺🇸 美國</button><button type="button" data-h="hk">🇭🇰 香港</button><button type="button" data-h="jp">🇯🇵 日本</button><button type="button" data-h="kr">🇰🇷 韓國</button>
+    </div>
+    <div class="hol on" id="hol-us">
+      <h3>2027 美股休市日（紐約證交所、那斯達克）</h3>
+      <ul class="hol-l">
+          <li data-d="2027-01-01"><span class="hd">1/1（五）</span><span class="hn"><b>元旦</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-01-18"><span class="hd">1/18（一）</span><span class="hn"><b>馬丁路德金恩紀念日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-02-15"><span class="hd">2/15（一）</span><span class="hn"><b>總統日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-03-26"><span class="hd">3/26（五）</span><span class="hn"><b>耶穌受難日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-05-31"><span class="hd">5/31（一）</span><span class="hn"><b>陣亡將士紀念日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-06-18"><span class="hd">6/18（五）</span><span class="hn"><b>六月節（補假）</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-07-05"><span class="hd">7/5（一）</span><span class="hn"><b>獨立紀念日（補假）</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-09-06"><span class="hd">9/6（一）</span><span class="hn"><b>勞動節</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-11-25"><span class="hd">11/25（四）</span><span class="hn"><b>感恩節</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-11-26"><span class="hd">11/26（五）</span><span class="hn"><b>感恩節隔天</b><small>美東 13:00 收盤，台灣時間 11/27 凌晨 02:00</small></span><span class="ht"><em class="t-h">提早收盤</em></span></li>
+          <li data-d="2027-12-24"><span class="hd">12/24（五）</span><span class="hn"><b>聖誕節（補假）</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+      </ul>
+      <p class="hol-n">美國休市日是美國當地日期，台灣時間是<b>當天晚上到隔天清晨</b>沒有美股現貨。CME 美股期貨、黃金、原油在美國假日多半提早收盤，元旦、耶穌受難日、聖誕節等日子可能全天休市，當天交易時間以華南期貨公告為準。</p>
+    </div>
+    <div class="hol" id="hol-hk" hidden>
+      <h3>2027 港股休市日（香港交易所）</h3>
+      <ul class="hol-l">
+          <li data-d="2027-01-01"><span class="hd">1/1（五）</span><span class="hn"><b>元旦</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-02-05"><span class="hd">2/5（五）</span><span class="hn"><b>農曆除夕</b><small>只有上午盤，沒有下午盤和夜盤</small></span><span class="ht"><em class="t-h">半日市</em></span></li>
+          <li data-d="2027-02-08"><span class="hd">2/8（一）</span><span class="hn"><b>農曆年初三</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-02-09"><span class="hd">2/9（二）</span><span class="hn"><b>農曆年初四</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-03-26"><span class="hd">3/26（五）</span><span class="hn"><b>耶穌受難節</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-03-29"><span class="hd">3/29（一）</span><span class="hn"><b>復活節星期一</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-04-05"><span class="hd">4/5（一）</span><span class="hn"><b>清明節</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-05-13"><span class="hd">5/13（四）</span><span class="hn"><b>佛誕</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-06-09"><span class="hd">6/9（三）</span><span class="hn"><b>端午節</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-07-01"><span class="hd">7/1（四）</span><span class="hn"><b>香港特區成立紀念日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-09-16"><span class="hd">9/16（四）</span><span class="hn"><b>中秋節翌日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-10-01"><span class="hd">10/1（五）</span><span class="hn"><b>國慶日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-10-08"><span class="hd">10/8（五）</span><span class="hn"><b>重陽節</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-12-24"><span class="hd">12/24（五）</span><span class="hn"><b>聖誕節前夕</b><small>只有上午盤，沒有下午盤和夜盤</small></span><span class="ht"><em class="t-h">半日市</em></span></li>
+          <li data-d="2027-12-27"><span class="hd">12/27（一）</span><span class="hn"><b>聖誕節後第一個平日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-12-31"><span class="hd">12/31（五）</span><span class="hn"><b>除夕</b><small>只有上午盤，沒有下午盤和夜盤</small></span><span class="ht"><em class="t-h">半日市</em></span></li>
+      </ul>
+      <p class="hol-n">恆生指數期貨在香港假日跟著休市；半日市當天中午 12:00 收盤，沒有夜盤。</p>
+    </div>
+    <div class="hol" id="hol-jp" hidden>
+      <h3>2027 日股休市日（日本交易所集團）</h3>
+      <ul class="hol-l">
+          <li data-d="2027-01-01"><span class="hd">1/1（五）</span><span class="hn"><b>元日</b><small>期貨也休市</small></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-01-11"><span class="hd">1/11（一）</span><span class="hn"><b>成人之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-02-11"><span class="hd">2/11（四）</span><span class="hn"><b>建國紀念日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-02-23"><span class="hd">2/23（二）</span><span class="hn"><b>天皇誕辰</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-03-22"><span class="hd">3/22（一）</span><span class="hn"><b>春分之日（補假）</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-04-29"><span class="hd">4/29（四）</span><span class="hn"><b>昭和之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-05-03"><span class="hd">5/3（一）</span><span class="hn"><b>憲法紀念日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-05-04"><span class="hd">5/4（二）</span><span class="hn"><b>綠之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-05-05"><span class="hd">5/5（三）</span><span class="hn"><b>兒童之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-07-19"><span class="hd">7/19（一）</span><span class="hn"><b>海之日</b><small>交易所預定開放，尚未正式確定</small></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-f">期貨照常</em></span></li>
+          <li data-d="2027-08-11"><span class="hd">8/11（三）</span><span class="hn"><b>山之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-q">期貨待公告</em></span></li>
+          <li data-d="2027-09-20"><span class="hd">9/20（一）</span><span class="hn"><b>敬老之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-q">期貨待公告</em></span></li>
+          <li data-d="2027-09-23"><span class="hd">9/23（四）</span><span class="hn"><b>秋分之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-q">期貨待公告</em></span></li>
+          <li data-d="2027-10-11"><span class="hd">10/11（一）</span><span class="hn"><b>體育之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-q">期貨待公告</em></span></li>
+          <li data-d="2027-11-03"><span class="hd">11/3（三）</span><span class="hn"><b>文化之日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-q">期貨待公告</em></span></li>
+          <li data-d="2027-11-23"><span class="hd">11/23（二）</span><span class="hn"><b>勤勞感謝日</b></span><span class="ht"><em class="t-x">現貨休市</em><em class="t-q">期貨待公告</em></span></li>
+          <li data-d="2027-12-31"><span class="hd">12/31（五）</span><span class="hn"><b>年末休市</b><small>期貨也休市</small></span><span class="ht"><em class="t-x">休市</em></span></li>
+      </ul>
+      <p class="hol-n">大阪交易所有「假日交易」，日本國定假日現貨休市，但<b>日經期貨大多照常交易</b>（元旦、12/31 除外）。標「期貨待公告」的日子，交易所還沒正式確定。假日能不能下單，以華南期貨公告為準。</p>
+    </div>
+    <div class="hol" id="hol-kr" hidden>
+      <h3>2027 韓股休市日（韓國交易所）</h3>
+      <div class="hol-wait">📅 韓國交易所（KRX）每年 12 月下旬公布隔年休市日，<b>公布後會更新在這裡</b>。</div>
+    </div>
+    <p class="sp-src">資料來源：紐約證交所、香港交易所、日本交易所集團、日本內閣府國民祝日，2026 年 12 月整理。遇到臨時休市以交易所公告為準。</p>
+  </div>
+</section>
+
+<section class="sp-sec alt" id="faq">
   <div class="sp-w narrow">
     <div class="sp-h"><span>Q&amp;A</span><h2>常見問題</h2></div>
     <div class="sfaq">
@@ -1644,6 +1746,8 @@ body{background:#fbf7ee}
       <details><summary>選擇權交易時間跟台指期一樣嗎？</summary><p>一樣。台指選擇權的日盤是 <b>08:45～13:45</b>、夜盤是 <b>15:00～次日 05:00</b>，跟台指期相同；到期的契約在結算日當天 13:30 收盤，沒有夜盤。</p></details>
       <details><summary>美股期貨台灣時間幾點開盤？</summary><p>CME 美股指數期貨幾乎 24 小時交易。美國夏令時間是台灣 <b>06:00～次日 05:00</b>，冬令時間是 <b>07:00～次日 06:00</b>，每天中間休息 1 小時。</p></details>
       <details><summary>美股現貨台灣時間幾點開盤？</summary><p>美股現貨（紐約證交所、那斯達克）一般交易時間是美東 9:30～16:00，換成台灣時間：夏令 <b>21:30～次日 04:00</b>、冬令 <b>22:30～次日 05:00</b>。美股開盤這段時間，美股期貨和台指期夜盤通常波動最大。</p></details>
+      <details><summary>2027 美股休市日有哪些？</summary><p>2027 年美股全天休市 10 天：1/1 元旦、1/18 馬丁路德金恩紀念日、2/15 總統日、3/26 耶穌受難日、5/31 陣亡將士紀念日、6/18 六月節、7/5 獨立紀念日、9/6 勞動節、11/25 感恩節、12/24 聖誕節；11/26 感恩節隔天美東 13:00 提早收盤。</p></details>
+      <details><summary>日本假日日經期貨有交易嗎？</summary><p>大部分有。大阪交易所有假日交易，日本國定假日現貨休市，但日經期貨多半照常交易，元旦和 12/31 除外。假日能不能下單，以華南期貨公告為準。</p></details>
       <details><summary>週末可以交易期貨嗎？</summary><p>一般不行。國內期貨週五夜盤交易到週六 05:00；美國商品週六清晨收盤，台灣時間週一早上開盤。遇到國定假日或交易所休市也會停止交易。</p></details>
       <details><summary>夏令時間、冬令時間差在哪？</summary><p>美國每年 3 月第 2 個星期日開始夏令時間、11 月第 1 個星期日改回冬令時間。冬令時間的開收盤都比夏令晚 <b>1 小時</b>。日本、香港、台灣沒有夏令時間。</p></details>
       <details><summary>日經、恆生期貨要換算時差嗎？</summary><p>不用。上面的時間都已經換算成<b>台灣時間</b>，而且日本、香港沒有夏令時間，全年都一樣。</p></details>
@@ -1825,5 +1929,11 @@ drawBar();setInterval(drawBar,60000);
 </script>
 
 
+<script>
+(function(){var B=document.querySelectorAll('.hol-tabs button');
+[].forEach.call(B,function(b){b.onclick=function(){[].forEach.call(B,function(x){x.classList.toggle('on',x===b)});[].forEach.call(document.querySelectorAll('.hol'),function(h){var on=h.id==='hol-'+b.dataset.h;h.hidden=!on;h.classList.toggle('on',on)})}});
+var t=new Date(Date.now()+8*36e5).toISOString().slice(0,10);
+[].forEach.call(document.querySelectorAll('.hol-l'),function(l){var f=0;[].forEach.call(l.children,function(li){var d=li.getAttribute('data-d');if(d<t)li.classList.add('pa');else if(!f){li.classList.add('nx');f=1}})})})();
+</script>
 </body>
 </html>
