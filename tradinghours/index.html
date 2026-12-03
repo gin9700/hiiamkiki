@@ -1453,6 +1453,28 @@ body{background:#fbf7ee}
 .tx-r .ln,.tx-r .sn{all:unset}.tx-r .sn{display:none}@media(max-width:600px){.tx-r .ln{display:none}.tx-r .sn{display:inline}.tlx{--lw:64px}}
 .ds em.stk{background:#2f3e5a;color:#fff;border-color:#2f3e5a}
 .b-st{background:repeating-linear-gradient(135deg,#9aa7b8 0 6px,#c7d0dc 6px 12px)}
+
+.h1w{font-size:.8em;margin-left:.12em;vertical-align:.05em}
+.th-watch{position:relative;justify-self:center;align-self:center;width:100%;max-width:300px;padding:74px 0}
+.th-watch .th-clock{max-width:none;z-index:2;box-shadow:4px 4px 0 rgba(58,47,44,.85),inset 0 0 0 9px #e9dcc4,inset 0 0 0 11px var(--ink)}
+.th-watch .th-clock::before{inset:28px}
+.wb{position:absolute;left:50%;transform:translateX(-50%);width:46%;height:110px;background:#9a6a45;border:2px solid var(--ink);z-index:1;box-shadow:4px 4px 0 rgba(58,47,44,.85)}
+.wb::before{content:"";position:absolute;inset:7px 8px;border:1.5px dashed rgba(255,240,215,.75);border-radius:inherit}
+.wb-t{top:0;border-radius:14px 16px 4px 4px/18px 20px 4px 4px}
+.wb-b{bottom:0;border-radius:4px 4px 16px 14px/4px 4px 20px 18px}
+.wb-b::after{content:"";position:absolute;left:50%;bottom:26px;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:#3a2f2c;box-shadow:0 -22px 0 #3a2f2c}
+.wcr{position:absolute;right:-13px;top:50%;width:16px;height:30px;margin-top:-15px;background:#e2b24a;border:2px solid var(--ink);border-radius:4px 6px 6px 4px;z-index:1;background-image:repeating-linear-gradient(0deg,transparent 0 4px,rgba(58,47,44,.35) 4px 5px)}
+.wtk{position:absolute;inset:13px;border-radius:50%;pointer-events:none;background:repeating-conic-gradient(from -1deg,var(--ink) 0 2deg,transparent 2deg 30deg);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 9px),#000 calc(100% - 8px));mask:radial-gradient(closest-side,transparent calc(100% - 9px),#000 calc(100% - 8px))}
+@media(max-width:760px){.th-watch{max-width:230px;padding:58px 0}.wb{height:86px}.wb-b::after{bottom:20px;box-shadow:0 -18px 0 #3a2f2c}.th-watch .th-clock::before{inset:26px}}
+
+/* 方形錶 */
+.th-watch .th-clock{border-radius:30% 28% 30% 27%/28% 30% 27% 30%;aspect-ratio:1/1.08}
+.th-watch .th-clock::before{border-radius:24% 22% 24% 21%/22% 24% 21% 24%}
+.th-watch .wtk{display:none}
+.wb{width:56%}
+.wcr{right:-12px;margin-top:-30px}
+.wcr::after{content:"";position:absolute;left:-2px;top:44px;width:10px;height:28px;background:#e9dcc4;border:2px solid var(--ink);border-radius:3px 5px 5px 3px}
+@media(min-width:761px){.th-watch{padding:54px 0;max-width:280px}.wb{height:90px}.wb-b::after{bottom:16px;box-shadow:0 -16px 0 #3a2f2c}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hiiamkiki.com/#website", "url": "https://hiiamkiki.com/", "name": "華南期貨 KiKi", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://hiiamkiki.com/#kiki"}}, {"@type": "Person", "@id": "https://hiiamkiki.com/#kiki", "name": "謝雯菁 KiKi", "jobTitle": "華南期貨業務經理", "url": "https://hiiamkiki.com/aboutkiki/", "worksFor": {"@type": "Organization", "name": "華南期貨股份有限公司", "url": "https://ft.entrust.com.tw/"}}, {"@type": "WebPage", "@id": "https://hiiamkiki.com/tradinghours/#article", "headline": "期貨交易時間總表｜台指期夜盤、美股期貨、日經恆生幾點開盤", "description": "期貨交易時間一次查：台指期、選擇權、股票期貨日盤夜盤時間，美股指數、黃金、原油、黃豆玉米小麥、日經、恆生期貨的台灣時間開收盤，夏令冬令自動換算，並即時顯示現在哪些市場正在交易。", "image": "https://hiiamkiki.com/tradinghours/img/og.png", "url": "https://hiiamkiki.com/tradinghours/", "mainEntityOfPage": "https://hiiamkiki.com/tradinghours/", "inLanguage": "zh-Hant-TW", "author": {"@id": "https://hiiamkiki.com/#kiki"}, "publisher": {"@id": "https://hiiamkiki.com/#kiki"}, "isPartOf": {"@id": "https://hiiamkiki.com/#website"}, "datePublished": "2026-12-02T12:00:00+08:00", "dateModified": "2026-12-02T12:00:00+08:00"}, {"@type": "BreadcrumbList", "@id": "https://hiiamkiki.com/tradinghours/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hiiamkiki.com/"}, {"@type": "ListItem", "position": 2, "name": "交易時間總表", "item": "https://hiiamkiki.com/tradinghours/"}]}]}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Kameron:wght@700&display=swap">
@@ -1527,11 +1549,15 @@ body{background:#fbf7ee}
       <p><span class="nw">台指期夜盤、美股期貨、</span><span class="nw">日經、恆生、黃金原油</span><span class="nw">幾點開盤一次查</span></p>
     </div>
     <div class="th-now">
+      <div class="th-watch">
+      <i class="wb wb-t" aria-hidden="true"></i><i class="wb wb-b" aria-hidden="true"></i><i class="wcr" aria-hidden="true"></i>
       <div class="th-clock">
+      <i class="wtk" aria-hidden="true"></i>
         <span class="th-k">現在台灣時間</span>
         <b id="nowT">--:--</b>
         <span id="nowD"></span>
         <span class="th-dst" id="nowS">美國冬令時間</span>
+      </div>
       </div>
       <ul class="th-list" id="nowL" aria-live="polite"></ul>
     </div>
