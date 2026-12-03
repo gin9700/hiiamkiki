@@ -1917,8 +1917,11 @@ function drawNow(){var t=twNow(),dst=usDST(t);
  $('nowS').textContent=dst?'☀️ 美國夏令時間':'❄️ 美國冬令時間';
  $('nowL').innerHTML=M.map(function(m){var s=status(m,t,dst);
   return '<li class="'+(s.open?'op':'cl')+'"><i></i><b>'+m.n+'</b><span>'+(s.open?'交易中・'+(s.end>=1440?'明天 ':'')+fmt(s.end)+' 收盤':(s.next!=null?'休息・'+dayLbl(s.next)+fmt(s.next)+' 開盤':'休息'))+'</span></li>'}).join('')}
-drawNow();setInterval(drawNow,30000);
-(function(){var h=$('wsh'),t=twNow();if(h)h.style.animationDelay=-(t.getSeconds()+t.getMilliseconds()/1000)+'s'})();
+drawNow();
+var lastM=twNow().getMinutes();
+setInterval(function(){var m=twNow().getMinutes();if(m!==lastM){lastM=m;drawNow()}},250);
+function syncHand(){var h=$('wsh'),t=twNow();if(!h)return;h.style.animation='none';void h.offsetWidth;h.style.animation='';h.style.animationDelay=-(t.getSeconds()+t.getMilliseconds()/1000)+'s'}
+syncHand();document.addEventListener('visibilitychange',function(){if(!document.hidden){syncHand();lastM=-1}});
 /* 時間軸 */
 var cur=usDST(twNow())?1:0;
 function drawBar(){var t=twNow(),nowm=t.getHours()*60+t.getMinutes(),h='<div class="tx-ax"><span></span><div>';
