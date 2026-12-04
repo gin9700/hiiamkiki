@@ -1515,6 +1515,39 @@ body{background:#fbf7ee}
 @media(max-width:760px){.th-watch .th-clock{--wr:92px}}
 @media(prefers-reduced-motion:reduce){.wsh{display:none}}
 
+/* 查商品開收盤 */
+.fd-s{display:flex;align-items:center;gap:10px;background:#fffdf7;border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(58,47,44,.85);border-radius:16px;padding:12px 16px;color:var(--mut);cursor:text}
+.fd-s svg{width:22px;height:22px;flex:none}
+.fd-s input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:17px;color:var(--ink)}
+.fd-pop{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;align-items:center;justify-content:center;font-size:14px;color:var(--mut)}
+.fd-pop button,.fd-sug button{font:inherit;cursor:pointer;color:var(--ink);border:1.5px solid #bfae94;background:#fff;border-radius:999px;padding:3px 11px;font-size:13.5px}
+.fd-pop button.on{background:var(--p);border-color:var(--p);color:#fff}
+.fd-sug{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;justify-content:center}
+.fd-sug p{margin:0;font-size:14px;color:var(--mut)}
+.fd-sug button small{color:var(--mut);margin-left:4px}
+.fd-r{margin-top:18px;background:#fffdf7;border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(58,47,44,.85);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.fd-hd b{display:block;font-family:var(--hand);font-size:21px;color:var(--ink)}
+.fd-hd span{font-size:13.5px;color:var(--mut)}
+.fd-st{display:flex;align-items:center;gap:10px;border-radius:12px;padding:10px 12px;font-weight:700;font-size:15.5px;line-height:1.5}
+.fd-st i{width:12px;height:12px;flex:none;border-radius:50%;border:1.8px solid var(--ink)}
+.fd-st.op{background:#e6f5ec;color:#1f7a4c}.fd-st.op i{background:#2fa86a}
+.fd-st.cl{background:#f1ede6;color:#5c5049}.fd-st.cl i{background:#d8d2c8}
+.fd-st small{display:block;font-weight:400;font-size:13px;opacity:.85}
+.fd-tb{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;background:#fbf5ea;border-radius:10px;padding:10px 12px;margin:0}
+.fd-tb dt{font-weight:700;color:#b8651a;font-size:14px}
+.fd-tb dd{margin:0;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.fd-tb dd small{display:block;font-weight:400;font-size:12.5px;color:var(--mut)}
+.fd-k{font-size:13.5px;color:var(--mut);margin:-2px 0 0}
+.fd-nt{font-size:14px;line-height:1.7;background:#fff3c9;border-radius:10px;padding:8px 12px;color:#5c4a1c}
+.fd-ln{display:flex;flex-wrap:wrap;gap:4px 14px}
+.fd-ln a{font-size:14px;font-weight:700;text-decoration:none}
+/* 國外卡片：現在適用的時段 */
+.ex dt.now,.ex dd.now{order:-1}
+.ex dt.now::after{content:"現在";display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:#fff;background:var(--p);border-radius:6px;padding:0 6px;vertical-align:1px}
+.ex dd.now{color:var(--ink)}
+.ex dt.off,.ex dd.off{opacity:.45}
+.ex dt.off{font-weight:500}
+.ex dd.off{font-weight:500}
 /* 框架擺正：卡片不旋轉、圓角一致 */
 main.sp .tp,main.sp .sp-cal,main.sp .tri,main.sp .rc,main.sp .bigcal,main.sp .stl-next,main.sp .stl-tl .tl-c,main.sp .bc-info,main.sp .ds,main.sp .ex,main.sp .hol,main.sp .tlx,main.sp .th-list,main.sp .tw-tb,main.sp .ec-next,main.sp .ec-soon,main.sp .ec-box,main.sp .lt-soon,main.sp .lt-c,main.sp .lt-s,main.sp .sfaq details{transform:none!important}
 main.sp .sp-cal,main.sp .tri,main.sp .rc,main.sp .bigcal,main.sp .stl-next,main.sp .stl-tl .tl-c,main.sp .bc-info,main.sp .sp-ics,main.sp .sp-ct .contact,main.sp .sfaq details,main.sp .tw-tb,main.sp .tw-note,main.sp .tlx,main.sp .th-list,main.sp .hol,main.sp .hol-wait,main.sp .ex,main.sp .ds,main.sp .dst-y > div,main.sp .ec-next,main.sp .ec-soon,main.sp .ec-box,main.sp .lt-soon,main.sp .lt-c,main.sp .lt-s{border-radius:16px!important}
@@ -1605,6 +1638,16 @@ main.sp .tp{border-radius:8px 8px 14px 14px!important}
       </div>
       <ul class="th-list" id="nowL" aria-live="polite"></ul>
     </div>
+  </div>
+</section>
+
+<section class="sp-sec alt" id="find">
+  <div class="sp-w narrow">
+    <div class="sp-h"><span>Quick Search</span><h2>查商品開收盤</h2><p>輸入商品名稱或代碼，馬上看今天台灣時間幾點開盤、幾點收盤。</p></div>
+    <label class="fd-s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="fdQ" type="search" placeholder="例如：小那斯達克、MNQ、黃金、恆指" autocomplete="off" aria-label="搜尋商品"></label>
+    <div class="fd-pop" id="fdPop">常用：</div>
+    <div class="fd-sug" id="fdSug" hidden></div>
+    <div class="fd-r" id="fdR" hidden aria-live="polite"></div>
   </div>
 </section>
 
@@ -1942,6 +1985,102 @@ function drawBar(){var t=twNow(),nowm=t.getHours()*60+t.getMinutes(),h='<div cla
  [].forEach.call(document.querySelectorAll('.seg button'),function(b){b.classList.toggle('on',+b.dataset.s===cur)})}
 [].forEach.call(document.querySelectorAll('.seg button'),function(b){b.onclick=function(){cur=+b.dataset.s;drawBar()}});
 drawBar();setInterval(drawBar,60000);
+
+/* 查商品開收盤 */
+var P=[
+ ['台指期','大台 tx 台指 加權指數期貨','tx',[['/tmf/','微台介紹']],1],
+ ['小台指','小台 mtx 小型台指','tx',[['/tmf/','微台介紹']],1],
+ ['微台指','微台 tmf 微型台指','tx',[['/tmf/','微台介紹']],1],
+ ['台指選擇權','選擇權 txo 台指選 週選','tx',[['/option1/','選擇權介紹']],1],
+ ['類股期貨','電子期 金融期 半導體30 費半 sxf 美國指數期貨 那斯達克100 道瓊 標普500','tx',[]],
+ ['股票期貨、ETF 期貨','股期 個股期貨 台積電期貨 0050 etf期貨','sf',[]],
+ ['小 S&P','小sp mini sp es 標普 s&p500 sp500','us',[['/mymmesmnq/','微型美股指數介紹']]],
+ ['微型 S&P','mes 微型標普 微sp','us',[['/mymmesmnq/','微型美股指數介紹']]],
+ ['小那斯達克','小那 nq 那斯達克 nasdaq','us',[['/mymmesmnq/','微型美股指數介紹']]],
+ ['微型那斯達克','微那 mnq 微型那指','us',[['/mymmesmnq/','微型美股指數介紹']]],
+ ['小道瓊','ym 道瓊 dow','us',[['/mymmesmnq/','微型美股指數介紹']]],
+ ['微型道瓊','mym 微道','us',[['/mymmesmnq/','微型美股指數介紹']]],
+ ['黃金','gc 金 gold comex','gc',[['/gc/','黃金期貨介紹']]],
+ ['小黃金','qo 迷你黃金','gc',[['/gc/','黃金期貨介紹']]],
+ ['微型黃金','mgc 微黃','gc',[['/gc/','黃金期貨介紹']]],
+ ['輕原油','原油 cl 石油 nymex wti','gc',[['/cl/','原油期貨介紹']]],
+ ['小輕原油','小原油 qm 迷你原油','gc',[['/cl/','原油期貨介紹']]],
+ ['微型原油','mcl 微原油','gc',[['/cl/','原油期貨介紹']]],
+ ['黃豆','zs 大豆 cbot 穀物','gr',[['/grains/','黃豆、玉米、小麥期貨']]],
+ ['玉米','zc cbot 穀物','gr',[['/grains/','黃豆、玉米、小麥期貨']]],
+ ['小麥','zw cbot 穀物','gr',[['/grains/','黃豆、玉米、小麥期貨']]],
+ ['日經 225','日經 大阪 ose nk 日經225 日本','jp',[['/ose/','日經期貨介紹']]],
+ ['小日經','迷你日經 mini日經','jp',[['/ose/','日經期貨介紹']]],
+ ['微型日經','微日經','jp',[['/jnu/','微型日經介紹']]],
+ ['恆生指數','恆生 恆指 hsi 香港 港股','hk',[['/hke/','香港指數期貨介紹']]],
+ ['小恆指','小恆生 mhi','hk',[['/hke/','香港指數期貨介紹']]],
+ ['恆生科技','恆科 hti hstech','hk',[['/hke/','香港指數期貨介紹']]],
+ ['天天期貨（東京 TFX）','天天 tfx 外匯 外匯保證金 東京','tfx',[['/tfx/','天天期貨介紹']]]
+];
+var POP=['台指期','小台指','小那斯達克','微型那斯達克','黃金','輕原油','日經 225','恆生指數','黃豆'];
+var LB={tx:['日盤','夜盤'],sf:['日盤','夜盤'],jp:['日盤','夜盤'],hk:['日盤（上午）','日盤（下午）','夜盤'],us:['交易時間'],gc:['交易時間'],gr:['開盤','暫停後續盤']};
+/* 台灣休市日（國內期貨） */
+/* 資料同國內結算日頁（期交所公告） */
+var TWH=[["2026-12-25", "12/25（五）", "行憲紀念日"], ["2027-01-01", "1/1（五）", "元旦"], ["2027-02-02", "2/2（二）", "春節休市"], ["2027-02-03", "2/3（三）", "春節休市"], ["2027-02-04", "2/4（四）", "春節休市"], ["2027-02-05", "2/5（五）", "除夕"], ["2027-02-08", "2/8（一）", "春節"], ["2027-02-09", "2/9（二）", "春節"], ["2027-02-10", "2/10（三）", "春節"], ["2027-03-01", "3/1（一）", "和平紀念日補假"], ["2027-04-05", "4/5（一）", "兒童節"], ["2027-04-06", "4/6（二）", "清明節"], ["2027-04-30", "4/30（五）", "勞動節補假"], ["2027-06-09", "6/9（三）", "端午節"], ["2027-09-15", "9/15（三）", "中秋節"], ["2027-09-28", "9/28（二）", "教師節"], ["2027-10-11", "10/11（一）", "國慶日補假"], ["2027-10-25", "10/25（一）", "光復節"], ["2027-12-24", "12/24（五）", "行憲紀念日補假"], ["2027-12-31", "12/31（五）", "元旦補假"]];
+var MSD=["2026-12-16", "2027-01-20", "2027-02-17", "2027-03-17", "2027-04-21", "2027-05-19", "2027-06-16", "2027-07-21", "2027-08-18", "2027-09-16", "2027-10-20", "2027-11-17", "2027-12-15"];
+var BR={hk:{0:'午休'},gr:{0:'暫停'}};
+var HOL={us:'hol-us',gc:'hol-us',gr:'hol-us',hk:'hol-hk',jp:'hol-jp'};
+function nz(x){return x.toLowerCase().replace(/[\s、・（）()&]/g,'')}
+function sub(n,w){var i=0;for(var j=0;j<n.length&&i<w.length;j++)if(n[j]===w[i])i++;return i===w.length}
+function find(q){var w=nz(q);if(!w)return [];var a=[],b=[];
+ P.forEach(function(p){var n=nz(p[0]),al=p[1].toLowerCase().split(' ');
+  if(n===w||al.indexOf(w)>-1)a.push(p);
+  else if(n.indexOf(w)>-1||al.some(function(x){return x.indexOf(w)>-1}))b.push(p);
+  else if(w.length>1&&w.charCodeAt(0)>127&&sub(n,w))b.push(p)});
+ return a.concat(b)}
+function dur(x){var h=Math.floor(x/60),m=x%60;return (h?h+' 小時 ':'')+m+' 分'}
+function rng(a,b){return fmt(a)+'～'+(b>=1440?'次日 ':'')+fmt(b)}
+function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function hol(k,t){var id=HOL[k];if(!id)return '';var el=$(id);if(!el)return '';
+ var y=new Date(t.getFullYear(),t.getMonth(),t.getDate()-1),e=new Date(t.getFullYear(),t.getMonth(),t.getDate()+7),ys=ymd(y),es=ymd(e),out='';
+ [].some.call(el.querySelectorAll('.hol-l li'),function(li){var d=li.getAttribute('data-d');if(d>=ys&&d<=es){out=li.querySelector('.hd').textContent+' '+li.querySelector('.hn b').textContent;return true}});
+ return out}
+function show(p){var t=twNow(),dst=usDST(t),mins=t.getHours()*60+t.getMinutes(),h='',k=p[2];
+ [].forEach.call($('fdPop').querySelectorAll('button'),function(b){b.classList.toggle('on',b.textContent===p[0])});
+ if(k==='tfx'){
+  h='<div class="fd-hd"><b>'+p[0]+'</b><span>外匯保證金期貨・'+(dst?'目前美國夏令':'目前美國冬令')+'</span></div>'+
+  '<dl class="fd-tb"><dt>週二～四</dt><dd>'+(dst?'05:55～次日 04:55':'06:55～次日 05:55')+'</dd><dt>週一</dt><dd>06:10 開盤</dd><dt>週五</dt><dd>'+(dst?'04:00':'05:00')+' 收盤</dd></dl>';
+ }else{
+  var m=M.filter(function(x){return x.k===k})[0],S=sess(m,dst),st=status(m,t,dst),lb=LB[k]||[];
+  h='<div class="fd-hd"><b>'+p[0]+'</b><span>'+m.n+'・'+(m.fixed?'全年同一時間':(dst?'目前美國夏令時間':'目前美國冬令時間'))+'</span></div>';
+  var tod=ymd(t),twh=(k==='tx'||k==='sf')?TWH.filter(function(x){return x[0]===tod})[0]:null;
+  if(twh)h+='<div class="fd-st cl"><i></i><div>今天台灣休市・'+twh[2]+'<small>下次開盤時間以期交所公告為準</small></div></div>';
+  else if(st.open){var bi=-1;S.forEach(function(x,i){if(x[1]%1440===st.end%1440)bi=i});var br=(BR[k]||{})[bi];
+   h+='<div class="fd-st op"><i></i><div>交易中・'+(st.end>=1440?'明天 ':'今天 ')+fmt(st.end)+(br?' '+br:' 收盤')+'<small>還有 '+dur(st.end-mins)+(br?'・'+fmt(S[bi+1][0])+' 繼續交易':'')+'</small></div></div>'}
+  else if(st.next!=null)h+='<div class="fd-st cl"><i></i><div>休息中・'+(st.next>=1440?dayLbl(st.next):'今天 ')+fmt(st.next)+' 開盤<small>再 '+dur(st.next-mins)+'</small></div></div>';
+  h+='<p class="fd-k">每個交易日的台灣時間</p><dl class="fd-tb">';
+  if(k==='gr')h+='<dt>交易時間</dt><dd>'+rng(S[0][0],S[1][1])+'<small>'+rng(S[0][1],S[1][0]).replace('次日 ','')+' 暫停</small></dd>';
+  else if(k==='hk')h+='<dt>日盤</dt><dd>'+fmt(S[0][0])+'～'+fmt(S[1][1])+'<small>'+fmt(S[0][1])+'～'+fmt(S[1][0])+' 午休</small></dd><dt>夜盤</dt><dd>'+rng(S[2][0],S[2][1])+'</dd>';
+  else S.forEach(function(x,i){h+='<dt>'+(lb[i]||'')+'</dt><dd>'+rng(x[0],x[1])+'</dd>'});
+  h+='</dl>';
+  if(!m.fixed)h+='<p class="fd-k">美國夏令、冬令會差 1 小時，'+(dst?'11 月第一個星期日後改冬令':'3 月第二個星期日後改夏令')+'。</p>';
+  if(p[4]){var e7s=ymd(new Date(t.getFullYear(),t.getMonth(),t.getDate()+7));MSD.forEach(function(x){var a=x.split('-'),dd=new Date(+a[0],+a[1]-1,+a[2]),lb=(+a[1])+'/'+(+a[2])+'（'+WK[dd.getDay()]+'）';
+   if(x===tod)h+='<div class="fd-nt">⚠️ 今天是月結算日：到期的契約 <b>13:30</b> 收盤，當天沒有夜盤。</div>';
+   else if(x>tod&&x<=e7s)h+='<div class="fd-nt">近期月結算日：<b>'+lb+'</b>，到期契約當天 13:30 收盤、沒有夜盤。</div>'})}
+  if(k==='tx'||k==='sf'){var e7=ymd(new Date(t.getFullYear(),t.getMonth(),t.getDate()+7));var G=[];TWH.forEach(function(x){if(x[0]>tod&&x[0]<=e7){var l=G[G.length-1];if(l&&l.n===x[2])l.b=x[1];else G.push({a:x[1],b:'',n:x[2]})}});
+   if(G.length)h+='<div class="fd-nt">近期台灣休市：<b>'+G.map(function(g){return g.a+(g.b?'～'+g.b:'')+' '+g.n}).join('、')+'</b>，國內期貨休市。</div>'}
+  var ho=hol(k,t);if(ho)h+='<div class="fd-nt">近期當地假日：<b>'+ho+'</b>，交易時間可能調整，以華南期貨公告為準。</div>';
+ }
+ h+='<div class="fd-ln">'+p[3].map(function(l){return '<a href="'+l[0]+'">'+l[1]+' ›</a>'}).join('')+'<a href="'+(k==='tx'||k==='sf'?'#tw':'#world')+'">看完整時間表 ›</a></div>';
+ var r=$('fdR');r.innerHTML=h;r.hidden=false;$('fdSug').hidden=true}
+$('fdPop').innerHTML+=POP.map(function(n){return '<button type="button">'+n+'</button>'}).join('');
+[].forEach.call($('fdPop').querySelectorAll('button'),function(b){b.onclick=function(){var p=P.filter(function(x){return x[0]===b.textContent})[0];$('fdQ').value=p[0];show(p)}});
+$('fdQ').addEventListener('input',function(){var q=this.value,R=find(q),sg=$('fdSug');
+ if(!nz(q)){sg.hidden=true;$('fdR').hidden=true;return}
+ if(!R.length){sg.innerHTML='<p>找不到這個商品，可以試試其他名稱或代碼，或<a href="https://line.me/ti/p/4zGcdXcFRZ">問 KiKi</a>。</p>';sg.hidden=false;$('fdR').hidden=true;return}
+ if(R.length===1){show(R[0]);return}
+ show(R[0]);sg.innerHTML=R.slice(1,9).map(function(p,i){return '<button type="button" data-i="'+P.indexOf(p)+'">'+p[0]+'</button>'}).join('');sg.hidden=R.length<2;
+ [].forEach.call(sg.querySelectorAll('button'),function(b){b.onclick=function(){var p=P[+b.dataset.i];$('fdQ').value=p[0];show(p)}})});
+/* 國外卡片：標示現在適用的夏令或冬令 */
+function markNow(){var dst=usDST(twNow());
+ [].forEach.call(document.querySelectorAll('#world .ex dt'),function(dt){var tx=dt.textContent.replace('現在','');if(tx!=='美國夏令'&&tx!=='美國冬令')return;
+  var on=(tx==='美國夏令')===dst,dd=dt.nextElementSibling;[dt,dd].forEach(function(e){e.classList.toggle('now',on);e.classList.toggle('off',!on)})})}
+markNow();setInterval(markNow,60000);
 })();
 </script>
 
