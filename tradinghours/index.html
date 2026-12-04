@@ -1523,10 +1523,11 @@ body{background:#fbf7ee}
 .fd-pop button,.fd-sug button{font:inherit;cursor:pointer;color:var(--ink);border:1.5px solid #bfae94;background:#fff;border-radius:999px;padding:3px 11px;font-size:13.5px}
 .fd-pop button.on{background:var(--p);border-color:var(--p);color:#fff}
 .fd-sug{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;justify-content:center}
-.fd-sug p{margin:0;font-size:14px;color:var(--mut)}
+.fd-sug p{margin:0;font-size:14px;color:var(--mut);align-self:center}
 .fd-sug button small{color:var(--mut);margin-left:4px}
 .fd-r{margin-top:18px;background:#fffdf7;border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(58,47,44,.85);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
 .fd-hd b{display:block;font-family:var(--hand);font-size:21px;color:var(--ink)}
+.fd-hd b em{font-style:normal;font-family:inherit;font-size:14px;color:#b8651a;margin-left:6px}
 .fd-hd span{font-size:13.5px;color:var(--mut)}
 .fd-st{display:flex;align-items:center;gap:10px;border-radius:12px;padding:10px 12px;font-weight:700;font-size:15.5px;line-height:1.5}
 .fd-st i{width:12px;height:12px;flex:none;border-radius:50%;border:1.8px solid var(--ink)}
@@ -1986,96 +1987,113 @@ function drawBar(){var t=twNow(),nowm=t.getHours()*60+t.getMinutes(),h='<div cla
 [].forEach.call(document.querySelectorAll('.seg button'),function(b){b.onclick=function(){cur=+b.dataset.s;drawBar()}});
 drawBar();setInterval(drawBar,60000);
 
-/* 查商品開收盤 */
-var P=[
- ['台指期','大台 tx 台指 加權指數期貨','tx',[['/tmf/','微台介紹']],1],
- ['小台指','小台 mtx 小型台指','tx',[['/tmf/','微台介紹']],1],
- ['微台指','微台 tmf 微型台指','tx',[['/tmf/','微台介紹']],1],
- ['台指選擇權','選擇權 txo 台指選 週選','tx',[['/option1/','選擇權介紹']],1],
- ['類股期貨','電子期 金融期 半導體30 費半 sxf 美國指數期貨 那斯達克100 道瓊 標普500','tx',[]],
- ['股票期貨、ETF 期貨','股期 個股期貨 台積電期貨 0050 etf期貨','sf',[]],
- ['小 S&P','小sp mini sp es 標普 s&p500 sp500','us',[['/mymmesmnq/','微型美股指數介紹']]],
- ['微型 S&P','mes 微型標普 微sp','us',[['/mymmesmnq/','微型美股指數介紹']]],
- ['小那斯達克','小那 nq 那斯達克 nasdaq','us',[['/mymmesmnq/','微型美股指數介紹']]],
- ['微型那斯達克','微那 mnq 微型那指','us',[['/mymmesmnq/','微型美股指數介紹']]],
- ['小道瓊','ym 道瓊 dow','us',[['/mymmesmnq/','微型美股指數介紹']]],
- ['微型道瓊','mym 微道','us',[['/mymmesmnq/','微型美股指數介紹']]],
- ['黃金','gc 金 gold comex','gc',[['/gc/','黃金期貨介紹']]],
- ['小黃金','qo 迷你黃金','gc',[['/gc/','黃金期貨介紹']]],
- ['微型黃金','mgc 微黃','gc',[['/gc/','黃金期貨介紹']]],
- ['輕原油','原油 cl 石油 nymex wti','gc',[['/cl/','原油期貨介紹']]],
- ['小輕原油','小原油 qm 迷你原油','gc',[['/cl/','原油期貨介紹']]],
- ['微型原油','mcl 微原油','gc',[['/cl/','原油期貨介紹']]],
- ['黃豆','zs 大豆 cbot 穀物','gr',[['/grains/','黃豆、玉米、小麥期貨']]],
- ['玉米','zc cbot 穀物','gr',[['/grains/','黃豆、玉米、小麥期貨']]],
- ['小麥','zw cbot 穀物','gr',[['/grains/','黃豆、玉米、小麥期貨']]],
- ['日經 225','日經 大阪 ose nk 日經225 日本','jp',[['/ose/','日經期貨介紹']]],
- ['小日經','迷你日經 mini日經','jp',[['/ose/','日經期貨介紹']]],
- ['微型日經','微日經','jp',[['/jnu/','微型日經介紹']]],
- ['恆生指數','恆生 恆指 hsi 香港 港股','hk',[['/hke/','香港指數期貨介紹']]],
- ['小恆指','小恆生 mhi','hk',[['/hke/','香港指數期貨介紹']]],
- ['恆生科技','恆科 hti hstech','hk',[['/hke/','香港指數期貨介紹']]],
- ['天天期貨（東京 TFX）','天天 tfx 外匯 外匯保證金 東京','tfx',[['/tfx/','天天期貨介紹']]]
-];
-var POP=['台指期','小台指','小那斯達克','微型那斯達克','黃金','輕原油','日經 225','恆生指數','黃豆'];
-var LB={tx:['日盤','夜盤'],sf:['日盤','夜盤'],jp:['日盤','夜盤'],hk:['日盤（上午）','日盤（下午）','夜盤'],us:['交易時間'],gc:['交易時間'],gr:['開盤','暫停後續盤']};
-/* 台灣休市日（國內期貨） */
-/* 資料同國內結算日頁（期交所公告） */
+/* 查商品開收盤（國外商品交易時間：華南期貨官網「合約規格」，夏令時間為準，冬令延後 1 小時） */
+var P=[["台指期", "TX", "大台 台指 加權指數期貨", "tx", "臺灣期貨交易所 TAIFEX", "", ["/tmf/", "微台介紹"], 1], ["小型台指", "MTX", "小台 小台指", "tx", "臺灣期貨交易所 TAIFEX", "", ["/tmf/", "微台介紹"], 1], ["微型台指", "TMF", "微台 微台指", "tx", "臺灣期貨交易所 TAIFEX", "", ["/tmf/", "微台介紹"], 1], ["台指選擇權", "TXO", "選擇權 台指選 週選", "tx", "臺灣期貨交易所 TAIFEX", "", ["/option1/", "選擇權介紹"], 1], ["類股期貨", "", "電子期 金融期 半導體30 費半 sxf 美國指數期貨 那斯達克100 道瓊 標普500", "tx", "臺灣期貨交易所 TAIFEX", "", null, 0], ["股票期貨、ETF 期貨", "", "股期 個股期貨 台積電期貨 0050 etf期貨", "sf", "臺灣期貨交易所 TAIFEX", "", null, 0], ["大阪日經225", "JNI", "大日經 日經 大阪日經", "jp", "大阪證券交易所 OSE", "", ["/ose/", "日經期貨介紹"], 0], ["大阪小日經225", "JNM", "小日經", "jp", "大阪證券交易所 OSE", "", ["/ose/", "日經期貨介紹"], 0], ["大阪微型日經225", "JNU", "微日經", "jp", "大阪證券交易所 OSE", "", ["/jnu/", "微型日經介紹"], 0], ["東證指數", "JTI", "", "jp", "大阪證券交易所 OSE", "", null, 0], ["小東證指數", "JTM", "", "jp", "大阪證券交易所 OSE", "", null, 0], ["日本十年債", "JGB", "日債", "jgb", "大阪證券交易所 OSE", "", null, 0], ["富時台灣指數", "TWN", "摩台 新加坡台指", "twn", "新加坡交易所 SGX", "", null, 0], ["微型富時台灣指數", "MTWN", "微摩台", "twn", "新加坡交易所 SGX", "", null, 0], ["富時中國A50", "CN", "a50 富時中國", "cn", "新加坡交易所 SGX", "", null, 0], ["日經指數225", "NK", "新加坡日經", "nk", "新加坡交易所 SGX", "", null, 0], ["新加坡指數", "SG", "", "sg", "新加坡交易所 SGX", "", null, 0], ["富時越南30指數", "FVN", "", "fvn", "新加坡交易所 SGX", "", null, 0], ["恆生指數", "HSI", "恆指 大恆 恆生", "hk", "香港交易所 HKEX", "16:00", ["/hke/", "香港指數期貨介紹"], 0], ["小型恆生指數", "MHI", "小恆 小恆指", "hk", "香港交易所 HKEX", "16:00", ["/hke/", "香港指數期貨介紹"], 0], ["Ｈ股指數", "HHI", "國企", "hk", "香港交易所 HKEX", "16:00", ["/hke/", "香港指數期貨介紹"], 0], ["小型Ｈ股指數", "MCH", "小國企", "hk", "香港交易所 HKEX", "16:00", ["/hke/", "香港指數期貨介紹"], 0], ["恆生科技指數", "HTI", "恆科", "hk", "香港交易所 HKEX", "16:00", ["/hke/", "香港指數期貨介紹"], 0], ["小道瓊", "YM", "小道 道瓊 dow", "cme", "芝加哥期貨交易所 CBOT", "21:30", ["/mymmesmnq/", "微型美股指數介紹"], 0], ["微型小道瓊", "MYM", "微道 微型道瓊", "cme", "芝加哥期貨交易所 CBOT", "21:30", ["/mymmesmnq/", "微型美股指數介紹"], 0], ["2年美國中期債券", "TU", "", "cme", "芝加哥期貨交易所 CBOT", "", null, 0], ["5年美國中期債券", "FV", "", "cme", "芝加哥期貨交易所 CBOT", "", null, 0], ["10年美國中期債券", "TY", "美債 十年債", "cme", "芝加哥期貨交易所 CBOT", "", null, 0], ["美國長期十年債券", "UN", "", "cme", "芝加哥期貨交易所 CBOT", "", null, 0], ["30年美國長期公債", "US", "美債 長債", "cme", "芝加哥期貨交易所 CBOT", "", null, 0], ["美國超長30年債券", "UB", "", "cme", "芝加哥期貨交易所 CBOT", "", null, 0], ["10年殖利率期貨", "10Y", "", "cme", "芝加哥期貨交易所 CBOT", "03:00", null, 0], ["小麥", "W", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["小型小麥", "YW", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["黃豆", "S", "大豆", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["小型黃豆", "YK", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["微型黃豆", "MZS", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["玉米", "C", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["小型玉米", "YC", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["微型玉米", "MZC", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["黃豆粉", "SM", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["黃豆油", "BO", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["粗米", "RR", "", "rice", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["燕麥", "O", "", "grain", "芝加哥期貨交易所 CBOT", "", ["/grains/", "黃豆、玉米、小麥期貨"], 0], ["小型那斯達克指數", "NQ", "小那 那指 那斯達克 nasdaq", "cme", "芝加哥商品交易所 CME", "21:30", ["/mymmesmnq/", "微型美股指數介紹"], 0], ["微型那斯達克指數", "MNQ", "微那 微型那斯達克", "cme", "芝加哥商品交易所 CME", "21:30", ["/mymmesmnq/", "微型美股指數介紹"], 0], ["小型S&P 500指數", "ES", "小sp 標普 sp500 s&p", "cme", "芝加哥商品交易所 CME", "21:30", ["/mymmesmnq/", "微型美股指數介紹"], 0], ["微型S&P 500指數", "MES", "微sp 微型標普", "cme", "芝加哥商品交易所 CME", "21:30", ["/mymmesmnq/", "微型美股指數介紹"], 0], ["小型羅素2000", "RTY", "羅素", "cme", "芝加哥商品交易所 CME", "21:30", ["/mymmesmnq/", "微型美股指數介紹"], 0], ["微型小羅素2000", "M2K", "微羅素", "cme", "芝加哥商品交易所 CME", "21:30", ["/mymmesmnq/", "微型美股指數介紹"], 0], ["(USD)日經225", "CNK", "", "cme", "芝加哥商品交易所 CME", "", null, 0], ["歐元", "EC", "歐元 歐", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["迷你歐元", "E7", "小歐", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["微型歐元", "ECM", "微歐 微型歐元", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["澳幣", "AD", "澳幣", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["微型澳幣", "ADM", "", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["加幣", "CD", "加幣", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["微型加幣", "CDM", "", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["日圓", "JY", "日幣 日元", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["紐西蘭幣", "NE", "紐幣", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["瑞士法郎", "SF", "瑞郎", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["墨西哥披索", "MP", "披索", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["英鎊", "BP", "英鎊", "cme", "芝加哥商品交易所 CME", "22:16", null, 0], ["瘦肉豬", "LH", "", "meat", "芝加哥商品交易所 CME", "01:00", null, 0], ["肉牛", "FC", "", "meat", "芝加哥商品交易所 CME", "01:00", null, 0], ["活牛", "LC", "", "meat", "芝加哥商品交易所 CME", "", null, 0], ["美元指數", "DX", "美元指數", "dx", "紐約期貨交易所 NYBOT", "", null, 0], ["咖啡", "KC", "", "kc", "紐約期貨交易所 NYBOT", "", null, 0], ["11號糖", "SB", "", "sb", "紐約期貨交易所 NYBOT", "", null, 0], ["可可", "CC", "", "cc", "紐約期貨交易所 NYBOT", "", null, 0], ["凍橘汁", "OJ", "", "oj", "紐約期貨交易所 NYBOT", "", null, 0], ["棉花", "CT", "", "ct", "紐約期貨交易所 NYBOT", "", null, 0], ["倫敦金融時報指數FTSE100", "FFI", "英國富時 ftse", "ffi", "倫敦國際金融交易所 LIFE", "17:15", null, 0], ["英國長債", "FLG", "", "flg", "倫敦國際金融交易所 LIFE", "18:00", null, 0], ["德國指數", "DAX", "德指", "eux", "歐洲期貨交易所 EUREX", "19:00", null, 0], ["小型德國指數", "DXM", "小德指", "eux", "歐洲期貨交易所 EUREX", "19:00", null, 0], ["微型德國指數", "DXS", "微德指", "eux", "歐洲期貨交易所 EUREX", "19:00", null, 0], ["藍籌50指數", "FESX", "歐盤 斯托克 歐洲50", "eux", "歐洲期貨交易所 EUREX", "18:00", null, 0], ["微型藍籌50指數", "FSXE", "微歐盤", "eux", "歐洲期貨交易所 EUREX", "18:00", null, 0], ["摩根中國NTR指數", "FMCH", "", "eux", "歐洲期貨交易所 EUREX", "", null, 0], ["歐元2年債", "FGBS", "", "eux", "歐洲期貨交易所 EUREX", "", null, 0], ["歐元5年債", "FGBM", "", "eux", "歐洲期貨交易所 EUREX", "", null, 0], ["歐元10年債", "FGBL", "", "eux", "歐洲期貨交易所 EUREX", "", null, 0], ["歐元30年債", "FGBX", "", "eux", "歐洲期貨交易所 EUREX", "", null, 0], ["法國十年債", "FOAT", "", "eux", "歐洲期貨交易所 EUREX", "", null, 0], ["波動率(VIX)指數", "VX", "vix 恐慌指數", "cme", "美國 CBOE 期貨交易所 CFE", "21:00", null, 0], ["小波動率(VIX)指數", "VXM", "小vix", "cme", "美國 CBOE 期貨交易所 CFE", "21:00", null, 0], ["黃金", "GC", "金 黃金 gold", "cme", "紐約商業交易所 NYM", "", ["/gc/", "黃金期貨介紹"], 0], ["小型黃金", "QO", "小金 迷你黃金", "cme", "紐約商業交易所 NYM", "", ["/gc/", "黃金期貨介紹"], 0], ["微型黃金", "MGC", "微金 微黃", "cme", "紐約商業交易所 NYM", "", ["/gc/", "黃金期貨介紹"], 0], ["一盎司黃金", "1OZ", "", "cme", "紐約商業交易所 NYM", "", ["/gc/", "黃金期貨介紹"], 0], ["高級銅", "HG", "銅", "cme", "紐約商業交易所 NYM", "", null, 0], ["微型銅", "MHG", "微銅", "cme", "紐約商業交易所 NYM", "", null, 0], ["白銀", "SI", "銀", "cme", "紐約商業交易所 NYM", "", null, 0], ["小白銀", "QI", "", "cme", "紐約商業交易所 NYM", "", null, 0], ["微型白銀", "SIL", "微銀", "cme", "紐約商業交易所 NYM", "", null, 0], ["白金", "PL", "", "cme", "紐約商業交易所 NYM", "", null, 0], ["鈀金", "PA", "", "cme", "紐約商業交易所 NYM", "", null, 0], ["輕原油", "CL", "油 原油 美原油 wti", "cme", "紐約商業交易所 NYM", "", ["/cl/", "原油期貨介紹"], 0], ["小輕原油", "QM", "小油 小原油", "cme", "紐約商業交易所 NYM", "02:30", ["/cl/", "原油期貨介紹"], 0], ["微型輕原油", "MCL", "微原油 微油", "cme", "紐約商業交易所 NYM", "02:30", ["/cl/", "原油期貨介紹"], 0], ["天然氣", "NG", "天然氣", "cme", "紐約商業交易所 NYM", "", null, 0], ["小型天然氣", "QG", "", "cme", "紐約商業交易所 NYM", "", null, 0], ["無鉛汽油", "RB", "", "cme", "紐約商業交易所 NYM", "", null, 0], ["熱燃油", "HO", "", "cme", "紐約商業交易所 NYM", "", null, 0], ["布蘭特原油", "BZ", "布蘭特", "cme", "紐約商業交易所 NYM", "02:30", ["/cl/", "原油期貨介紹"], 0], ["橡膠", "JRU", "", "jru", "東工交易所 TOCOM", "", null, 0], ["黃豆", "JAS", "", "jp", "東工交易所 TOCOM", "", null, 0], ["玉米", "JCR", "", "jp", "東工交易所 TOCOM", "", null, 0], ["紅小豆", "JRB", "", "jp", "東工交易所 TOCOM", "", null, 0], ["黃金", "JAU", "", "jp", "東工交易所 TOCOM", "", null, 0], ["小黃金", "JAM", "", "jp", "東工交易所 TOCOM", "", null, 0], ["白金", "JPL", "", "jp", "東工交易所 TOCOM", "", null, 0], ["小白金", "JPM", "", "jp", "東工交易所 TOCOM", "", null, 0], ["鈀金", "JPA", "", "jp", "東工交易所 TOCOM", "", null, 0], ["白銀", "JSV", "", "jp", "東工交易所 TOCOM", "", null, 0], ["原油", "JCO", "", "jen", "東工交易所 TOCOM", "", null, 0], ["燃油", "JKE", "", "jen", "東工交易所 TOCOM", "", null, 0], ["汽油", "JGL", "", "jen", "東工交易所 TOCOM", "", null, 0], ["里拉天天期貨", "JT1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0], ["波蘭幣天天期貨", "JP1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0], ["南非幣天天期貨", "JS1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0], ["美元天天期貨", "XJ1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0], ["英鎊天天期貨", "JB1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0], ["紐幣天天期貨", "JN1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0], ["歐元天天期貨", "JE1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0], ["加幣天天期貨", "JC1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0], ["澳幣天天期貨", "JA1", "天天", "tfx", "東京金融交易所 TFX", "", ["/tfx/", "天天期貨介紹"], 0]];
+var POP=[['台指期','TX'],['小台指','MTX'],['小那斯達克','NQ'],['微型那斯達克','MNQ'],['黃金','GC'],['輕原油','CL'],['日經 225','JNI'],['恆生指數','HSI'],['黃豆','S']];
+function H(x){var a=x.split(':');return +a[0]*60+ +a[1]}
+function SS(){return [].map.call(arguments,function(x){var a=x.split('-');var b=H(a[1]),c=H(a[0]);return [c,b<=c?b+1440:b]})}
+/* d：us=美國夏冬令、eu=歐洲夏冬令、0=全年不變；lb=時段名稱；br=中間休息；mon/fri=週一開盤、週五收盤（[夏令,冬令]） */
+var SC={
+ tx:{d:0,s:SS('08:45-13:45','15:00-05:00'),lb:['日盤','夜盤']},
+ sf:{d:0,s:SS('08:45-13:45','17:25-05:00'),lb:['日盤','夜盤']},
+ cme:{d:'us',s:SS('06:00-05:00'),lb:['交易時間'],hol:'hol-us'},
+ grain:{d:'us',s:SS('08:00-20:45','21:30-02:20'),lb:['交易時間'],br:{0:'暫停'},hol:'hol-us'},
+ rice:{d:'us',s:SS('08:00-10:00','21:30-02:20'),lb:['早盤','晚盤'],hol:'hol-us'},
+ meat:{d:'us',s:SS('21:30-02:05'),lb:['交易時間'],hol:'hol-us'},
+ dx:{d:'us',s:SS('08:00-05:00'),lb:['交易時間'],mon:['06:00','07:00'],hol:'hol-us'},
+ kc:{d:'us',s:SS('16:15-01:30'),lb:['交易時間'],hol:'hol-us'},
+ sb:{d:'us',s:SS('15:30-01:00'),lb:['交易時間'],hol:'hol-us'},
+ cc:{d:'us',s:SS('16:45-01:30'),lb:['交易時間'],hol:'hol-us'},
+ oj:{d:'us',s:SS('20:00-02:00'),lb:['交易時間'],hol:'hol-us'},
+ ct:{d:'us',s:SS('09:00-02:20'),lb:['交易時間'],hol:'hol-us'},
+ ffi:{d:'eu',s:SS('08:00-04:00'),lb:['交易時間']},
+ flg:{d:'eu',s:SS('15:00-01:00'),lb:['交易時間']},
+ eux:{d:'eu',s:SS('08:15-04:00'),lb:['交易時間']},
+ jp:{d:0,s:SS('07:45-14:45','16:00-05:00'),lb:['日盤','夜盤'],hol:'hol-jp'},
+ jgb:{d:0,s:SS('07:45-10:02','11:30-14:02','14:30-05:00'),lb:['日盤','日盤','夜盤'],br:{0:'午休'},hol:'hol-jp'},
+ jru:{d:0,s:SS('08:00-14:45','16:00-18:00'),lb:['日盤','夜盤'],hol:'hol-jp'},
+ jen:{d:0,s:SS('07:45-14:15','15:30-05:00'),lb:['日盤','夜盤'],hol:'hol-jp'},
+ twn:{d:0,s:SS('08:45-13:50','14:00-05:15'),lb:['日盤','夜盤']},
+ cn:{d:0,s:SS('09:00-16:35','16:45-05:15'),lb:['日盤','夜盤']},
+ nk:{d:0,s:SS('07:30-15:00','15:10-05:15'),lb:['日盤','夜盤']},
+ sg:{d:0,s:SS('08:30-17:25','17:35-05:15'),lb:['日盤','夜盤']},
+ fvn:{d:0,s:SS('09:00-16:05','16:15-05:15'),lb:['日盤','夜盤']},
+ hk:{d:0,s:SS('09:15-12:00','13:00-16:30','17:15-03:00'),lb:['日盤','日盤','夜盤'],br:{0:'午休'},hol:'hol-hk'},
+ tfx:{d:'us',s:SS('05:55-04:55'),lb:['交易時間'],mon:['06:10','06:10'],fri:['04:00','05:00'],hol:'hol-jp'}
+};
 var TWH=[["2026-12-25", "12/25（五）", "行憲紀念日"], ["2027-01-01", "1/1（五）", "元旦"], ["2027-02-02", "2/2（二）", "春節休市"], ["2027-02-03", "2/3（三）", "春節休市"], ["2027-02-04", "2/4（四）", "春節休市"], ["2027-02-05", "2/5（五）", "除夕"], ["2027-02-08", "2/8（一）", "春節"], ["2027-02-09", "2/9（二）", "春節"], ["2027-02-10", "2/10（三）", "春節"], ["2027-03-01", "3/1（一）", "和平紀念日補假"], ["2027-04-05", "4/5（一）", "兒童節"], ["2027-04-06", "4/6（二）", "清明節"], ["2027-04-30", "4/30（五）", "勞動節補假"], ["2027-06-09", "6/9（三）", "端午節"], ["2027-09-15", "9/15（三）", "中秋節"], ["2027-09-28", "9/28（二）", "教師節"], ["2027-10-11", "10/11（一）", "國慶日補假"], ["2027-10-25", "10/25（一）", "光復節"], ["2027-12-24", "12/24（五）", "行憲紀念日補假"], ["2027-12-31", "12/31（五）", "元旦補假"]];
 var MSD=["2026-12-16", "2027-01-20", "2027-02-17", "2027-03-17", "2027-04-21", "2027-05-19", "2027-06-16", "2027-07-21", "2027-08-18", "2027-09-16", "2027-10-20", "2027-11-17", "2027-12-15"];
-var BR={hk:{0:'午休'},gr:{0:'暫停'}};
-var HOL={us:'hol-us',gc:'hol-us',gr:'hol-us',hk:'hol-hk',jp:'hol-jp'};
+function euDST(t){var y=t.getFullYear();function lastSun(m){var d=new Date(y,m+1,0);return d.getDate()-d.getDay()}
+ return t>=new Date(y,2,lastSun(2),9,0)&&t<new Date(y,9,lastSun(9),9,0)}
+function isS(c,t){return c.d==='us'?usDST(t):c.d==='eu'?euDST(t):true}
+function daySess(c,dow,sm){var o=(c.d&&!sm)?60:0,S=c.s.map(function(x){return [x[0]+o,x[1]+o]});
+ if(c.mon&&dow===1)S[0][0]=H(c.mon[sm?0:1]);
+ if(c.fri&&dow===5){var f=H(c.fri[sm?0:1]);S[S.length-1][1]=f<S[S.length-1][0]?f+1440:f}
+ return S}
+function stat(c,t,sm){var mins=t.getHours()*60+t.getMinutes(),dow=t.getDay();
+ for(var bk=1;bk>=0;bk--){var d=(dow-bk+7)%7;if(d<1||d>5)continue;var S=daySess(c,d,sm);
+  for(var i=0;i<S.length;i++){var x=mins+bk*1440;if(x>=S[i][0]&&x<S[i][1])return {open:true,end:S[i][1]-bk*1440,i:i,S:S,off:bk*1440}}}
+ for(var fw=0;fw<=6;fw++){var d2=(dow+fw)%7;if(d2<1||d2>5)continue;var S2=daySess(c,d2,sm);
+  for(var j=0;j<S2.length;j++){var a=S2[j][0]+fw*1440;if(a>mins)return {open:false,next:a}}}
+ return {open:false}}
 function nz(x){return x.toLowerCase().replace(/[\s、・（）()&]/g,'')}
 function sub(n,w){var i=0;for(var j=0;j<n.length&&i<w.length;j++)if(n[j]===w[i])i++;return i===w.length}
-function find(q){var w=nz(q);if(!w)return [];var a=[],b=[];
- P.forEach(function(p){var n=nz(p[0]),al=p[1].toLowerCase().split(' ');
-  if(n===w||al.indexOf(w)>-1)a.push(p);
-  else if(n.indexOf(w)>-1||al.some(function(x){return x.indexOf(w)>-1}))b.push(p);
-  else if(w.length>1&&w.charCodeAt(0)>127&&sub(n,w))b.push(p)});
- return a.concat(b)}
+function find(q){var w=nz(q);if(!w)return [];var a=[],b=[],c=[];
+ P.forEach(function(p){var n=nz(p[0]),cd=p[1].toLowerCase(),al=p[2].toLowerCase().split(' ').filter(Boolean);
+  if(cd===w||n===w||al.indexOf(w)>-1)a.push(p);
+  else if(n.indexOf(w)>-1||al.some(function(x){return x.indexOf(w)>-1})||(w.length>1&&cd.indexOf(w)===0))b.push(p);
+  else if(w.length>1&&w.charCodeAt(0)>127&&sub(n,w))c.push(p)});
+ return a.concat(b,c)}
 function dur(x){var h=Math.floor(x/60),m=x%60;return (h?h+' 小時 ':'')+m+' 分'}
 function rng(a,b){return fmt(a)+'～'+(b>=1440?'次日 ':'')+fmt(b)}
 function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
-function hol(k,t){var id=HOL[k];if(!id)return '';var el=$(id);if(!el)return '';
- var y=new Date(t.getFullYear(),t.getMonth(),t.getDate()-1),e=new Date(t.getFullYear(),t.getMonth(),t.getDate()+7),ys=ymd(y),es=ymd(e),out='';
+function hol(id,t){if(!id)return '';var el=$(id);if(!el)return '';
+ var ys=ymd(new Date(t.getFullYear(),t.getMonth(),t.getDate()-1)),es=ymd(new Date(t.getFullYear(),t.getMonth(),t.getDate()+7)),out='';
  [].some.call(el.querySelectorAll('.hol-l li'),function(li){var d=li.getAttribute('data-d');if(d>=ys&&d<=es){out=li.querySelector('.hd').textContent+' '+li.querySelector('.hn b').textContent;return true}});
  return out}
-function show(p){var t=twNow(),dst=usDST(t),mins=t.getHours()*60+t.getMinutes(),h='',k=p[2];
- [].forEach.call($('fdPop').querySelectorAll('button'),function(b){b.classList.toggle('on',b.textContent===p[0])});
- if(k==='tfx'){
-  h='<div class="fd-hd"><b>'+p[0]+'</b><span>外匯保證金期貨・'+(dst?'目前美國夏令':'目前美國冬令')+'</span></div>'+
-  '<dl class="fd-tb"><dt>週二～四</dt><dd>'+(dst?'05:55～次日 04:55':'06:55～次日 05:55')+'</dd><dt>週一</dt><dd>06:10 開盤</dd><dt>週五</dt><dd>'+(dst?'04:00':'05:00')+' 收盤</dd></dl>';
- }else{
-  var m=M.filter(function(x){return x.k===k})[0],S=sess(m,dst),st=status(m,t,dst),lb=LB[k]||[];
-  h='<div class="fd-hd"><b>'+p[0]+'</b><span>'+m.n+'・'+(m.fixed?'全年同一時間':(dst?'目前美國夏令時間':'目前美國冬令時間'))+'</span></div>';
-  var tod=ymd(t),twh=(k==='tx'||k==='sf')?TWH.filter(function(x){return x[0]===tod})[0]:null;
-  if(twh)h+='<div class="fd-st cl"><i></i><div>今天台灣休市・'+twh[2]+'<small>下次開盤時間以期交所公告為準</small></div></div>';
-  else if(st.open){var bi=-1;S.forEach(function(x,i){if(x[1]%1440===st.end%1440)bi=i});var br=(BR[k]||{})[bi];
-   h+='<div class="fd-st op"><i></i><div>交易中・'+(st.end>=1440?'明天 ':'今天 ')+fmt(st.end)+(br?' '+br:' 收盤')+'<small>還有 '+dur(st.end-mins)+(br?'・'+fmt(S[bi+1][0])+' 繼續交易':'')+'</small></div></div>'}
-  else if(st.next!=null)h+='<div class="fd-st cl"><i></i><div>休息中・'+(st.next>=1440?dayLbl(st.next):'今天 ')+fmt(st.next)+' 開盤<small>再 '+dur(st.next-mins)+'</small></div></div>';
-  h+='<p class="fd-k">每個交易日的台灣時間</p><dl class="fd-tb">';
-  if(k==='gr')h+='<dt>交易時間</dt><dd>'+rng(S[0][0],S[1][1])+'<small>'+rng(S[0][1],S[1][0]).replace('次日 ','')+' 暫停</small></dd>';
-  else if(k==='hk')h+='<dt>日盤</dt><dd>'+fmt(S[0][0])+'～'+fmt(S[1][1])+'<small>'+fmt(S[0][1])+'～'+fmt(S[1][0])+' 午休</small></dd><dt>夜盤</dt><dd>'+rng(S[2][0],S[2][1])+'</dd>';
-  else S.forEach(function(x,i){h+='<dt>'+(lb[i]||'')+'</dt><dd>'+rng(x[0],x[1])+'</dd>'});
-  h+='</dl>';
-  if(!m.fixed)h+='<p class="fd-k">美國夏令、冬令會差 1 小時，'+(dst?'11 月第一個星期日後改冬令':'3 月第二個星期日後改夏令')+'。</p>';
-  if(p[4]){var e7s=ymd(new Date(t.getFullYear(),t.getMonth(),t.getDate()+7));MSD.forEach(function(x){var a=x.split('-'),dd=new Date(+a[0],+a[1]-1,+a[2]),lb=(+a[1])+'/'+(+a[2])+'（'+WK[dd.getDay()]+'）';
-   if(x===tod)h+='<div class="fd-nt">⚠️ 今天是月結算日：到期的契約 <b>13:30</b> 收盤，當天沒有夜盤。</div>';
-   else if(x>tod&&x<=e7s)h+='<div class="fd-nt">近期月結算日：<b>'+lb+'</b>，到期契約當天 13:30 收盤、沒有夜盤。</div>'})}
-  if(k==='tx'||k==='sf'){var e7=ymd(new Date(t.getFullYear(),t.getMonth(),t.getDate()+7));var G=[];TWH.forEach(function(x){if(x[0]>tod&&x[0]<=e7){var l=G[G.length-1];if(l&&l.n===x[2])l.b=x[1];else G.push({a:x[1],b:'',n:x[2]})}});
-   if(G.length)h+='<div class="fd-nt">近期台灣休市：<b>'+G.map(function(g){return g.a+(g.b?'～'+g.b:'')+' '+g.n}).join('、')+'</b>，國內期貨休市。</div>'}
-  var ho=hol(k,t);if(ho)h+='<div class="fd-nt">近期當地假日：<b>'+ho+'</b>，交易時間可能調整，以華南期貨公告為準。</div>';
- }
- h+='<div class="fd-ln">'+p[3].map(function(l){return '<a href="'+l[0]+'">'+l[1]+' ›</a>'}).join('')+'<a href="'+(k==='tx'||k==='sf'?'#tw':'#world')+'">看完整時間表 ›</a></div>';
- var r=$('fdR');r.innerHTML=h;r.hidden=false;$('fdSug').hidden=true}
-$('fdPop').innerHTML+=POP.map(function(n){return '<button type="button">'+n+'</button>'}).join('');
-[].forEach.call($('fdPop').querySelectorAll('button'),function(b){b.onclick=function(){var p=P.filter(function(x){return x[0]===b.textContent})[0];$('fdQ').value=p[0];show(p)}});
+function day(x){return x>=1440?dayLbl(x):'今天 '}
+function show(p){var t=twNow(),mins=t.getHours()*60+t.getMinutes(),c=SC[p[3]],sm=isS(c,t),h='',tw=(p[3]==='tx'||p[3]==='sf'),tod=ymd(t);
+ [].forEach.call($('fdPop').querySelectorAll('button'),function(b){b.classList.toggle('on',b.dataset.c===p[1]&&!!p[1])});
+ var zone=c.d==='us'?(sm?'目前美國夏令時間':'目前美國冬令時間'):c.d==='eu'?(sm?'目前歐洲夏令時間':'目前歐洲冬令時間'):'全年同一時間';
+ h='<div class="fd-hd"><b>'+p[0]+(p[1]?' <em>'+p[1]+'</em>':'')+'</b><span>'+p[4]+'・'+zone+'</span></div>';
+ var twh=tw?TWH.filter(function(x){return x[0]===tod})[0]:null,st=stat(c,t,sm);
+ if(twh)h+='<div class="fd-st cl"><i></i><div>今天台灣休市・'+twh[2]+'<small>下次開盤時間以期交所公告為準</small></div></div>';
+ else if(st.open){var S=st.S,i=st.i,br=(c.br||{})[i],nx=S[i+1],lb=c.lb[i]||'',ln=nx?(c.lb[i+1]||''):'';
+  var main=day(st.end)+fmt(st.end)+(br?' '+br:(nx&&lb!==ln?' '+lb+'收盤':' 收盤'));
+  var sm2='還有 '+dur(st.end-mins)+(nx?'・'+fmt(nx[0]-st.off)+(br?' 繼續交易':' '+ln+'開盤'):'');
+  h+='<div class="fd-st op"><i></i><div>交易中・'+main+'<small>'+sm2+'</small></div></div>'}
+ else if(st.next!=null)h+='<div class="fd-st cl"><i></i><div>休息中・'+day(st.next)+fmt(st.next)+' 開盤<small>再 '+dur(st.next-mins)+'</small></div></div>';
+ var D=daySess(c,3,sm);h+='<p class="fd-k">每個交易日的台灣時間</p><dl class="fd-tb">';
+ for(var k=0;k<D.length;k++){var b2=(c.br||{})[k];
+  if(b2&&D[k+1]){h+='<dt>'+c.lb[k]+'</dt><dd>'+rng(D[k][0],D[k+1][1])+'<small>'+fmt(D[k][1])+'～'+fmt(D[k+1][0])+' '+b2+'</small></dd>';k++}
+  else h+='<dt>'+(c.lb[k]||'')+'</dt><dd>'+rng(D[k][0],D[k][1])+'</dd>'}
+ h+='</dl>';
+ var ex=[];
+ if(c.mon)ex.push('週一 '+c.mon[sm?0:1]+' 開盤');
+ if(c.fri)ex.push('週五 '+c.fri[sm?0:1]+' 收盤');
+ if(p[5]){var lt=H(p[5])+((c.d&&!sm)?60:0);ex.push('到期契約在最後交易日 '+fmt(lt)+' 收盤')}
+ if(ex.length)h+='<p class="fd-k">'+ex.join('、')+'。</p>';
+ if(c.d==='us')h+='<p class="fd-k">美國夏令、冬令差 1 小時，'+(sm?'11 月第一個星期日後改冬令':'3 月第二個星期日後改夏令')+'。</p>';
+ if(c.d==='eu')h+='<p class="fd-k">歐洲夏令、冬令差 1 小時，'+(sm?'10 月最後一個星期日後改冬令':'3 月最後一個星期日後改夏令')+'。</p>';
+ if(p[7]){var e7s=ymd(new Date(t.getFullYear(),t.getMonth(),t.getDate()+7));MSD.forEach(function(x){var a=x.split('-'),dd=new Date(+a[0],+a[1]-1,+a[2]),l=(+a[1])+'/'+(+a[2])+'（'+WK[dd.getDay()]+'）';
+  if(x===tod)h+='<div class="fd-nt">⚠️ 今天是月結算日：到期的契約 <b>13:30</b> 收盤，當天沒有夜盤。</div>';
+  else if(x>tod&&x<=e7s)h+='<div class="fd-nt">近期月結算日：<b>'+l+'</b>，到期契約當天 13:30 收盤、沒有夜盤。</div>'})}
+ if(tw){var e7=ymd(new Date(t.getFullYear(),t.getMonth(),t.getDate()+7)),G=[];TWH.forEach(function(x){if(x[0]>tod&&x[0]<=e7){var l=G[G.length-1];if(l&&l.n===x[2])l.b=x[1];else G.push({a:x[1],b:'',n:x[2]})}});
+  if(G.length)h+='<div class="fd-nt">近期台灣休市：<b>'+G.map(function(g){return g.a+(g.b?'～'+g.b:'')+' '+g.n}).join('、')+'</b>，國內期貨休市。</div>'}
+ var ho=hol(c.hol,t);if(ho)h+='<div class="fd-nt">近期當地假日：<b>'+ho+'</b>，交易時間可能調整，以華南期貨公告為準。</div>';
+ h+='<div class="fd-ln">'+(p[6]?'<a href="'+p[6][0]+'">'+p[6][1]+' ›</a>':'')+'<a href="'+(tw?'#tw':'#world')+'">看完整時間表 ›</a></div>';
+ var r=$('fdR');r.innerHTML=h;r.hidden=false}
+function byCode(cd){return P.filter(function(x){return x[1]===cd})[0]}
+$('fdPop').innerHTML+=POP.map(function(x){return '<button type="button" data-c="'+x[1]+'">'+x[0]+'</button>'}).join('');
+[].forEach.call($('fdPop').querySelectorAll('button'),function(b){b.onclick=function(){var p=byCode(b.dataset.c);$('fdQ').value=p[0];$('fdSug').hidden=true;show(p)}});
+function clearOn(){[].forEach.call($('fdPop').querySelectorAll('button'),function(b){b.classList.remove('on')})}
 $('fdQ').addEventListener('input',function(){var q=this.value,R=find(q),sg=$('fdSug');
- if(!nz(q)){sg.hidden=true;$('fdR').hidden=true;return}
- if(!R.length){sg.innerHTML='<p>找不到這個商品，可以試試其他名稱或代碼，或<a href="https://line.me/ti/p/4zGcdXcFRZ">問 KiKi</a>。</p>';sg.hidden=false;$('fdR').hidden=true;return}
- if(R.length===1){show(R[0]);return}
- show(R[0]);sg.innerHTML=R.slice(1,9).map(function(p,i){return '<button type="button" data-i="'+P.indexOf(p)+'">'+p[0]+'</button>'}).join('');sg.hidden=R.length<2;
- [].forEach.call(sg.querySelectorAll('button'),function(b){b.onclick=function(){var p=P[+b.dataset.i];$('fdQ').value=p[0];show(p)}})});
+ if(!nz(q)){sg.hidden=true;$('fdR').hidden=true;clearOn();return}
+ if(!R.length){sg.innerHTML='<p>找不到這個商品，可以試試其他名稱或代碼，或<a href="https://line.me/ti/p/4zGcdXcFRZ">問 KiKi</a>。</p>';sg.hidden=false;$('fdR').hidden=true;clearOn();return}
+ show(R[0]);
+ if(R.length>1){sg.innerHTML='<p>其他符合：</p>'+R.slice(1,13).map(function(p){return '<button type="button" data-i="'+P.indexOf(p)+'">'+p[0]+(p[1]?'<small>'+p[1]+'</small>':'')+'</button>'}).join('');sg.hidden=false;
+  [].forEach.call(sg.querySelectorAll('button'),function(b){b.onclick=function(){var p=P[+b.dataset.i];show(p);$('fdR').scrollIntoView({behavior:'smooth',block:'nearest'})}})}
+ else sg.hidden=true});
 /* 國外卡片：標示現在適用的夏令或冬令 */
 function markNow(){var dst=usDST(twNow());
  [].forEach.call(document.querySelectorAll('#world .ex dt'),function(dt){var tx=dt.textContent.replace('現在','');if(tx!=='美國夏令'&&tx!=='美國冬令')return;
