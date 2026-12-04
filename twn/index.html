@@ -747,6 +747,7 @@ html,body{margin:0}
     <div class="q"><span>交易時間</span><b>08:45～次日 05:15</b></div>
   </div>
 </section>
+<div class="wrap"><div class="mk-now" data-k="twn"></div></div>
 
 <div class="wrap body">
   <article>
@@ -803,7 +804,7 @@ html,body{margin:0}
           <tr><th>指數漲跌 10 點</th><td>損益 400 美元</td><td class="hl">損益 40 美元</td></tr>
           <tr><th>保證金</th><td>微型富台的 10 倍</td><td class="hl">富台的 1/10</td></tr>
           <tr><th>交易月份</th><td colspan="2" class="mid">近 2 個月＋12 個季月</td></tr>
-          <tr><th>最後交易日</th><td colspan="2" class="mid">每月不同，例如 <b class="wr">2026/12 合約 12/30</b></td></tr>
+          <tr><th>最後交易日</th><td colspan="2" class="mid">每月不同，請看<a href="/lasttradingday/">最後交易日總表</a></td></tr>
           <tr><th>結算方式</th><td colspan="2" class="mid">現金結算</td></tr>
         </tbody>
       </table>
@@ -1017,5 +1018,6 @@ document.addEventListener('DOMContentLoaded',function(){
  var on=function(){h.classList.toggle('sc',window.scrollY>10)};on();window.addEventListener('scroll',on,{passive:true});
 });
 </script>
+<script src="/assets/js/mktnow.js" defer></script>
 </body>
 </html>
