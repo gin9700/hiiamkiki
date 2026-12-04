@@ -1505,7 +1505,7 @@ body{background:#fbf7ee}
 .hol-l li.pa{opacity:.45}
 .hol-n{margin:12px 0 0;font-size:14px;color:#4f4540;background:#f6efe1;border-radius:10px;padding:10px 12px}
 .hol-wait{font-size:15px;color:#4f4540;background:#fff4dc;border:1.8px dashed #d9a14e;border-radius:12px 16px 10px 14px;padding:14px 16px}
-@media(max-width:600px){.hol-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.hol-tabs button{font-size:14px;padding:6px 2px}.hol h3{font-size:16.5px}.hol{padding:12px 12px}.hol-l li{grid-template-columns:6.4em minmax(0,1fr);row-gap:4px}.hol-l .ht{grid-column:2;justify-content:flex-start}}
+@media(max-width:600px){.hol-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.hol-tabs button{font-size:13px;padding:6px 0;letter-spacing:-.02em;white-space:nowrap}.hol h3{font-size:16.5px}.hol{padding:12px 12px}.hol-l li{grid-template-columns:6.4em minmax(0,1fr);row-gap:4px}.hol-l .ht{grid-column:2;justify-content:flex-start}}
 .wsh{position:absolute;left:50%;top:50%;width:0;height:0;z-index:0;pointer-events:none;animation:wshR 60s steps(60) infinite}
 .wsh::before{content:"";position:absolute;left:-1px;bottom:-14px;width:2px;height:calc(var(--wr,110px) + 14px);background:rgba(184,101,26,.12);border-radius:2px}
 .wsh::after{content:"";position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:rgba(184,101,26,.16)}
@@ -1721,9 +1721,9 @@ main.sp .tp{border-radius:8px 8px 14px 14px!important}
 
 <section class="sp-sec" id="holiday">
   <div class="sp-w narrow">
-    <div class="sp-h"><span>Holidays</span><h2>2027 美股、港股、日股休市日</h2><p>點國旗切換市場，日期是當地日期。</p></div>
+    <div class="sp-h"><span>Holidays</span><h2>2027 美股、港股、日股、歐洲休市日</h2><p>點國旗切換市場，日期是當地日期。</p></div>
     <div class="hol-tabs" role="tablist" aria-label="切換市場">
-      <button type="button" class="on" data-h="us">🇺🇸 美國</button><button type="button" data-h="hk">🇭🇰 香港</button><button type="button" data-h="jp">🇯🇵 日本</button><button type="button" data-h="kr">🇰🇷 韓國</button>
+      <button type="button" class="on" data-h="us">🇺🇸 美國</button><button type="button" data-h="eu">🇪🇺 歐洲</button><button type="button" data-h="jp">🇯🇵 日本</button><button type="button" data-h="hk">🇭🇰 香港</button><button type="button" data-h="kr">🇰🇷 韓國</button>
     </div>
     <div class="hol on" id="hol-us">
       <h3>2027 美股休市日（紐約證交所、那斯達克）</h3>
@@ -1787,11 +1787,25 @@ main.sp .tp{border-radius:8px 8px 14px 14px!important}
       </ul>
       <p class="hol-n">大阪交易所有「假日交易」，日本國定假日現貨休市，但<b>日經期貨大多照常交易</b>（元旦、12/31 除外）。標「期貨待公告」的日子，交易所還沒正式確定。假日能不能下單，以華南期貨公告為準。</p>
     </div>
+    <div class="hol" id="hol-eu" hidden>
+      <h3>2026 年底～2027 歐洲期貨休市日（Eurex）</h3>
+      <ul class="hol-l">
+          <li data-d="2026-12-24"><span class="hd">12/24（四）</span><span class="hn"><b>聖誕夜</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2026-12-25"><span class="hd">12/25（五）</span><span class="hn"><b>聖誕節</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2026-12-31"><span class="hd">12/31（四）</span><span class="hn"><b>跨年夜</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-01-01"><span class="hd">1/1（五）</span><span class="hn"><b>元旦</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-03-26"><span class="hd">3/26（五）</span><span class="hn"><b>耶穌受難日</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-03-29"><span class="hd">3/29（一）</span><span class="hn"><b>復活節星期一</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-12-24"><span class="hd">12/24（五）</span><span class="hn"><b>聖誕夜</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+          <li data-d="2027-12-31"><span class="hd">12/31（五）</span><span class="hn"><b>跨年夜</b></span><span class="ht"><em class="t-x">休市</em></span></li>
+      </ul>
+      <p class="hol-n">這些日子 Eurex 全天休市，<b>德指、歐盤（藍籌 50）、歐債期貨都不能交易</b>。日期是德國當地日期，台灣時間是當天上午到隔天清晨沒有交易。2027 年的 5/1 勞動節、12/25 聖誕節、12/26 節禮日剛好是週末。英國富時、英國長債在倫敦交易，休市日依英國假日，以華南期貨公告為準。</p>
+    </div>
     <div class="hol" id="hol-kr" hidden>
       <h3>2027 韓股休市日（韓國交易所）</h3>
       <div class="hol-wait">📅 韓國交易所（KRX）每年 12 月下旬公布隔年休市日，<b>公布後會更新在這裡</b>。</div>
     </div>
-    <p class="sp-src">資料來源：紐約證交所、香港交易所、日本交易所集團、日本內閣府國民祝日，2026 年 12 月整理。遇到臨時休市以交易所公告為準。</p>
+    <p class="sp-src">資料來源：紐約證交所、香港交易所、日本交易所集團、日本內閣府國民祝日、Eurex，2026 年 12 月整理。遇到臨時休市以交易所公告為準。</p>
   </div>
 </section>
 
@@ -2008,7 +2022,7 @@ var SC={
  ct:{d:'us',s:SS('09:00-02:20'),lb:['交易時間'],hol:'hol-us'},
  ffi:{d:'eu',s:SS('08:00-04:00'),lb:['交易時間']},
  flg:{d:'eu',s:SS('15:00-01:00'),lb:['交易時間']},
- eux:{d:'eu',s:SS('08:15-04:00'),lb:['交易時間']},
+ eux:{d:'eu',s:SS('08:15-04:00'),lb:['交易時間'],hol:'hol-eu'},
  jp:{d:0,s:SS('07:45-14:45','16:00-05:00'),lb:['日盤','夜盤'],hol:'hol-jp'},
  jgb:{d:0,s:SS('07:45-10:02','11:30-14:02','14:30-05:00'),lb:['日盤','日盤','夜盤'],br:{0:'午休'},hol:'hol-jp'},
  jru:{d:0,s:SS('08:00-14:45','16:00-18:00'),lb:['日盤','夜盤'],hol:'hol-jp'},
