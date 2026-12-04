@@ -2138,10 +2138,11 @@ function clearOn(){[].forEach.call($('fdPop').querySelectorAll('button'),functio
 $('fdQ').addEventListener('input',function(){var q=this.value,R=find(q),sg=$('fdSug');
  if(!nz(q)){sg.hidden=true;$('fdR').hidden=true;clearOn();return}
  if(!R.length){sg.innerHTML='<p>找不到這個商品，可以試試其他名稱或代碼，或<a href="https://line.me/ti/p/4zGcdXcFRZ">問 KiKi</a>。</p>';sg.hidden=false;$('fdR').hidden=true;clearOn();return}
- show(R[0]);
- if(R.length>1){sg.innerHTML='<p>其他符合：</p>'+R.slice(1,13).map(function(p){return '<button type="button" data-i="'+P.indexOf(p)+'">'+p[0]+(p[1]?'<small>'+p[1]+'</small>':'')+'</button>'}).join('');sg.hidden=false;
-  [].forEach.call(sg.querySelectorAll('button'),function(b){b.onclick=function(){var p=P[+b.dataset.i];show(p);$('fdR').scrollIntoView({behavior:'smooth',block:'nearest'})}})}
- else sg.hidden=true});
+ show(R[0]);sugs(R,R[0])});
+function sugs(R,cur){var sg=$('fdSug'),O=R.filter(function(p){return p!==cur}).slice(0,12);
+ if(!O.length){sg.hidden=true;return}
+ sg.innerHTML='<p>其他符合：</p>'+O.map(function(p){return '<button type="button" data-i="'+P.indexOf(p)+'">'+p[0]+(p[1]?'<small>'+p[1]+'</small>':'')+'</button>'}).join('');sg.hidden=false;
+ [].forEach.call(sg.querySelectorAll('button'),function(b){b.onclick=function(){var p=P[+b.dataset.i];show(p);sugs(R,p);$('fdR').scrollIntoView({behavior:'smooth',block:'nearest'})}})}
 /* 國外卡片：標示現在適用的夏令或冬令 */
 function markNow(){var dst=usDST(twNow());
  [].forEach.call(document.querySelectorAll('#world .ex dt'),function(dt){var tx=dt.textContent.replace('現在','');if(tx!=='美國夏令'&&tx!=='美國冬令')return;
