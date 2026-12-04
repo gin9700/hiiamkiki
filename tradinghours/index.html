@@ -1542,6 +1542,24 @@ body{background:#fbf7ee}
 .fd-nt{font-size:14px;line-height:1.7;background:#fff3c9;border-radius:10px;padding:8px 12px;color:#5c4a1c}
 .fd-ln{display:flex;flex-wrap:wrap;gap:4px 14px}
 .fd-ln a{font-size:14px;font-weight:700;text-decoration:none}
+.f-sg{background:#f6d5d5}.f-sg::before{content:"新"}
+.ex-t{background:#fbf5ea;border-radius:10px;padding:6px 12px;font-variant-numeric:tabular-nums}
+.ex-t .r{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.25fr);gap:8px;padding:7px 0;border-top:1.5px dashed #e7dccb;align-items:center;font-size:14.5px}
+.ex-t .r:first-child{border-top:0}
+.ex-t .r.h span{font-size:13px;font-weight:700;color:#b8651a}
+.ex-t .r:not(.h) span:first-child{font-weight:700;color:var(--ink)}
+.ex-t .r:not(.h) span:not(:first-child){font-weight:700;color:var(--ink)}
+.ex-t small{display:block;font-weight:400;font-size:12px;color:var(--mut)}
+.ex-n{margin:0;font-size:13.5px;color:var(--mut)}
+.ex-t .r:not(.h) span:not(:first-child){white-space:nowrap}
+.ex-t .r.h{display:none}
+.ex-t .r{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:2px 10px;padding:9px 0}
+.ex-t .r:nth-child(2){border-top:0}
+.ex-t .r span:first-child{grid-column:1/-1}
+.ex-t .r:not(.h) span:nth-child(2)::before,.ex-t .r:not(.h) span:nth-child(3)::before{display:block;font-size:12px;font-weight:700;color:#b8651a}
+.ex-t .r:not(.h) span:nth-child(2)::before{content:"日盤"}
+.ex-t .r:not(.h) span:nth-child(3)::before{content:"夜盤"}
+.ex-t small{display:inline;margin-left:6px}
 /* 國外卡片：現在適用的時段 */
 .ex dt.now,.ex dd.now{order:-1}
 .ex dt.now::after{content:"現在";display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:#fff;background:var(--p);border-radius:6px;padding:0 6px;vertical-align:1px}
@@ -1697,6 +1715,15 @@ main.sp .tp{border-radius:8px 8px 14px 14px!important}
       <div class="ex"><div class="ex-h"><i class="f-hk"></i><b>香港 HKEX 恆生</b><span>恆生、小恆指、恆生科技</span></div>
         <dl><dt>日盤</dt><dd>09:15～16:30<small>12:00～13:00 午休</small></dd><dt>夜盤</dt><dd>17:15～次日 03:00</dd></dl>
         <a href="/hke/">香港指數期貨 ›</a></div>
+      <div class="ex"><div class="ex-h"><i class="f-sg"></i><b>新加坡 SGX</b><span>摩台、A50、新加坡日經、新加坡指數、越南 30</span></div>
+        <div class="ex-t"><div class="r h"><span>商品</span><span>日盤</span><span>夜盤</span></div>
+          <div class="r"><span>富時台灣（摩台）<small>含微型摩台</small></span><span>08:45～13:50</span><span>14:00～次日 05:15</span></div>
+          <div class="r"><span>富時中國 A50</span><span>09:00～16:35</span><span>16:45～次日 05:15</span></div>
+          <div class="r"><span>日經 225</span><span>07:30～15:00</span><span>15:10～次日 05:15</span></div>
+          <div class="r"><span>新加坡指數</span><span>08:30～17:25</span><span>17:35～次日 05:15</span></div>
+          <div class="r"><span>富時越南 30</span><span>09:00～16:05</span><span>16:15～次日 05:15</span></div>
+        </div>
+        <p class="ex-n">新加坡沒有夏令時間，全年都一樣；夜盤都到次日 05:15。</p></div>
       <div class="ex"><div class="ex-h"><i class="f-jp"></i><b>東京 TFX 天天期貨</b><span>外匯保證金期貨</span></div>
         <dl><dt>美國夏令</dt><dd>週二～四<br>05:55～次日 04:55<small>週一 06:10 開盤、週五 04:00 收盤</small></dd><dt>美國冬令</dt><dd>週二～四<br>06:55～次日 05:55<small>週一 06:10 開盤、週五 05:00 收盤</small></dd></dl>
         <a href="/tfx/">天天期貨介紹 ›</a></div>
