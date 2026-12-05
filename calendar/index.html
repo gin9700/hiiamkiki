@@ -1983,6 +1983,11 @@ var f=0;[].forEach.call(box.querySelectorAll('.ec-l li[data-d]'),function(li){va
 var K={nfp:1,cpi:1,ppi:1,pce:1,gdp:1,fomc:1};
 [].forEach.call(document.querySelectorAll('.ec-flt button'),function(b){b.onclick=function(){var k=b.getAttribute('data-k');K[k]=!K[k];b.classList.toggle('on',!!K[k]);
  [].forEach.call(box.querySelectorAll('.ec-l li'),function(li){li.classList.toggle('off',!K[li.getAttribute('data-k')])})}});
+/* 從文章連過來：?k=nfp 或 ?k=cpi,ppi,pce 只顯示指定數據 */
+var qk=(location.search.match(/[?&]k=([a-z0-9,]+)/)||[])[1];
+if(qk){var W=qk.split(',');[].forEach.call(document.querySelectorAll('.ec-flt button'),function(b){var k=b.getAttribute('data-k'),v=W.indexOf(k)>-1;K[k]=v;b.classList.toggle('on',v)});
+ [].forEach.call(box.querySelectorAll('.ec-l li'),function(li){li.classList.toggle('off',!K[li.getAttribute('data-k')])});
+ var ls=$('list');if(ls)setTimeout(function(){ls.scrollIntoView()},0)}
 })();
 </script>
 </body>
