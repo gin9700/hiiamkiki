@@ -86,6 +86,11 @@
     <image:image><image:loc>https://hiiamkiki.com/tfx/img/og.png</image:loc></image:image>
   </url>
   <url>
+    <loc>https://hiiamkiki.com/active-etf/</loc>
+    <lastmod>2026-12-05T10:00:00+00:00</lastmod>
+    <image:image><image:loc>https://hiiamkiki.com/active-etf/img/og.png</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://hiiamkiki.com/europe/</loc>
     <lastmod>2026-12-05T10:00:00+00:00</lastmod>
     <image:image><image:loc>https://hiiamkiki.com/europe/img/og.png</image:loc></image:image>
