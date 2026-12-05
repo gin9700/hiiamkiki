@@ -48,8 +48,8 @@
 .oh{letter-spacing:normal;line-height:1.5;font-size:16px;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:#fff;border-bottom:1px solid #ececec;transition:box-shadow .3s}
 .oh.sc{box-shadow:0 2px 12px rgba(0,0,0,.08);border-bottom-color:transparent}
 .oh-in{display:flex;align-items:center;height:100px;transition:height .3s;padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px))}
-.oh-logo{margin-left:-14px;flex:none}
-.oh-logo img{display:block;height:74px;width:auto;transition:height .3s}
+.oh-logo{margin-left:0;flex:none}
+.oh-logo img{display:block;height:auto;width:min(264px,calc(100vw - 1225px))}
 
 .oh-nav{margin-left:auto}
 .oh-menu{list-style:none;margin:0;padding:0;display:flex;align-items:center}
@@ -115,11 +115,11 @@ html,body{margin:0}
 }
 @media (max-width:1180px){.oh-menu ul .oh-grp:not(:first-child){margin-top:4px}}
 
-@media (max-width:1400px){.oh-menu>li>a{padding:0 11px;font-size:17px}.oh-menu>li>a::before{left:11px;right:11px}.oh-logo img,.oh.sc .oh-logo img{height:62px}.oh-soc{gap:10px;margin-left:12px}.oh-fi{font-size:23px;width:25px}.oh-search{margin-left:10px}}
-@media (max-width:1280px){.oh-in{padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}.oh-menu>li>a{padding:0 8px;font-size:16px}.oh-menu>li>a::before{left:8px;right:8px}.oh-logo img,.oh.sc .oh-logo img{height:56px}.oh-soc{gap:8px;margin-left:8px}.oh-fi{font-size:21px;width:22px}.oh-search{margin-left:6px}}
+@media (max-width:1400px){.oh-menu>li>a{padding:0 11px;font-size:17px}.oh-menu>li>a::before{left:11px;right:11px}.oh-logo img,.oh.sc .oh-logo img{width:min(240px,calc(100vw - 1103px))}.oh-soc{gap:10px;margin-left:12px}.oh-fi{font-size:23px;width:25px}.oh-search{margin-left:10px}}
+@media (max-width:1280px){.oh-in{padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}.oh-menu>li>a{padding:0 8px;font-size:16px}.oh-menu>li>a::before{left:8px;right:8px}.oh-logo img,.oh.sc .oh-logo img{width:min(240px,calc(100vw - 999px))}.oh-soc{gap:8px;margin-left:8px}.oh-fi{font-size:21px;width:22px}.oh-search{margin-left:6px}}
 @media (max-width:1180px){
  .oh-in,.oh.sc .oh-in{height:84px;justify-content:center;position:relative;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
- .oh-logo{margin:0}.oh-logo img,.oh.sc .oh-logo img{height:62px}
+ .oh-logo{margin:0}.oh-logo img,.oh.sc .oh-logo img{width:200px}
  .oh-burger{display:flex;position:absolute;left:max(12px,env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%)}
  .oh-search{position:absolute;right:max(12px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);margin:0}
  .oh-search svg{width:22px;height:22px}
@@ -564,9 +564,9 @@ main i,main em,main cite,main address{font-style:normal}
 <header class="oh" id="oh">
  <div class="oh-in">
   <button type="button" class="oh-burger" id="ohBurger" aria-label="開啟選單" aria-expanded="false" aria-controls="ohNav"><span></span><span></span><span></span></button>
-  <a class="oh-logo" href="/" aria-label="華南期貨 KiKi 首頁"><img src="/assets/home/logo.webp" alt="華南期貨 HUA NAN FUTURES" width="360" height="165"></a>
+  <a class="oh-logo" href="/" aria-label="華南期貨 KiKi 首頁"><img src="/assets/home/logo-kiki-huanan-wide.webp" alt="謝雯菁 KiKi × 華南期貨" width="1333" height="163"></a>
   <nav class="oh-nav" id="ohNav" aria-label="主選單">
-   <div class="oh-dtop"><a href="/" aria-label="華南期貨 KiKi 首頁"><img src="/assets/home/logo.webp" alt="華南期貨 HUA NAN FUTURES" width="360" height="165"></a><i class="oh-dline"></i>
+   <div class="oh-dtop"><a href="/" aria-label="華南期貨 KiKi 首頁"><img src="/assets/home/logo-kiki-huanan.webp" alt="謝雯菁 KiKi × 華南期貨" width="503" height="425"></a><i class="oh-dline"></i>
     <div class="oh-dsoc"><a href="https://www.facebook.com/hiiamkiki" target="_blank" rel="noopener" aria-label="Facebook"><i class="oh-fi fb"></i></a><a href="https://www.instagram.com/hnf.kiki" target="_blank" rel="noopener" aria-label="Instagram"><i class="oh-fi ig"></i></a><a href="https://youtube.com/@goodluckiki?si=QlLJS1YD3w_Z8r7N" target="_blank" rel="noopener" aria-label="YouTube"><i class="oh-fi yt"></i></a><a href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener" aria-label="LINE"><i class="oh-fi line"></i></a></div></div>
    <ul class="oh-menu">
     <li><a href="/">首頁</a></li>
@@ -600,8 +600,8 @@ main i,main em,main cite,main address{font-style:normal}
  .oh-fi.line::before{content:"";display:inline-block;width:.86em;height:.86em;vertical-align:-.06em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5.6' fill='%23222'/%3E%3Cpath d='M12 4.6c-4.6 0-8.2 2.9-8.2 6.6 0 3.3 2.9 6 6.9 6.5.3.1.6.2.7.5.1.2 0 .6 0 .8l-.1.7c0 .2-.2.8.7.4.9-.4 4.8-2.8 6.5-4.8 1.2-1.3 1.7-2.6 1.7-4.1 0-3.7-3.6-6.6-8.2-6.6z' fill='%23fff'/%3E%3Ctext x='12' y='13.3' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='900' font-size='5' fill='%23222' letter-spacing='.1'%3ELINE%3C/text%3E%3C/svg%3E") center/contain no-repeat}
  @media (max-width:1180px){
  .oh-dtop{display:flex;flex-direction:column;align-items:center;padding:4px 0 26px}
- .oh-dtop img{height:72px;width:auto}
- .oh-dline{display:block;width:96px;height:2px;background:#b3261e;margin:8px 0 18px}
+ .oh-dtop img{height:120px;width:auto}
+ .oh-dline{display:block;width:96px;height:2px;background:#b3261e;margin:22px 0 30px}
  .oh-dsoc{display:flex;gap:16px;align-items:center}.oh-dsoc a{text-decoration:none;color:#222}.oh-dsoc .oh-fi{font-size:24px;width:26px;color:#222}
  .oh-menu>li:first-child>a{text-transform:uppercase;font-weight:500}
  .oh-x{position:fixed;z-index:41;top:calc(16px + env(safe-area-inset-top,0px));left:calc(min(300px,82vw) + 10px);width:32px;height:32px;border-radius:50%;border:0;background:#fff;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}
