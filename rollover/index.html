@@ -619,7 +619,7 @@ html,body{margin:0}
 @media (max-width:560px){.share{flex-direction:column;align-items:stretch;text-align:center}.share-b{justify-content:center}.share-b{gap:8px;flex-wrap:nowrap}.share-b a,.share-b button{flex:1 1 auto;justify-content:center;padding:11px 10px;font-size:14px;gap:5px}.share-b svg{width:16px;height:16px}}
 @media (max-width:380px){.share{padding:16px 10px}.share-b{gap:6px}.share-b a,.share-b button{padding:11px 8px}}
 </style>
-<style>.chip{border-color:#e6cfc9}.q span{color:#e0cbb0}.q small{color:#c9b292}.timeline::before{background:#e6d6bf}.card2.up{background:#f8efe9;border-color:#e6cfc9}.case{border-color:#d9c6ab}.lq.big{background:#f3e2d6;color:#5a2a22}table.cmp td.hl{background:#fdfaf6}.bars svg{filter:drop-shadow(0 16px 26px rgba(90,42,34,.18))}.f .fi{background:#8c1c13}.go-sm{background:var(--cocoa)!important}</style></head>
+<style>.chip{border-color:#e6cfc9}.q span{color:#e0cbb0}.q small{color:#c9b292}.timeline::before{background:#e6d6bf}.card2.up{background:#f8efe9;border-color:#e6cfc9}.case{border-color:#d9c6ab}.lq.big{background:#f3e2d6;color:#5a2a22}table.cmp td.hl{background:#fdfaf6}.bars svg{filter:drop-shadow(0 16px 26px rgba(90,42,34,.18))}.f .fi{background:#8c1c13}.go-sm{background:var(--cocoa)!important}.alert{background:#fdf1ee;border:2px solid #d9584c;border-radius:14px;padding:18px 20px;margin:0 0 20px}.alert .hd{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:900;color:#b3261e;margin-bottom:8px}.alert .ic{flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#d9584c;color:#fff;display:grid;place-items:center;font-size:18px}.alert p{margin:0;font-size:15.5px;line-height:1.8;color:#4a4540}.alert p em{font-style:normal;font-weight:700;color:#b3261e;background:linear-gradient(transparent 62%,#f7d37a 62%)}</style></head>
 <body>
 <header class="oh" id="oh">
  <div class="oh-in">
@@ -736,7 +736,7 @@ html,body{margin:0}
       <div class="card2"><span class="ct">多單轉倉</span><b>賣出近月＋買進遠月</b><span>例如手上有 12 月小台多單，賣掉 12 月平倉，同時買進 1 月小台。</span></div>
       <div class="card2"><span class="ct">空單轉倉</span><b>買回近月＋賣出遠月</b><span>例如手上有 12 月小台空單，買回 12 月平倉，同時賣出 1 月小台。</span></div>
     </div>
-    <div class="note"><b>期貨不會自動轉倉：</b>期貨商不會幫你把部位換到下個月，沒有自己轉倉，部位就會在到期時結算掉。</div>
+    <div class="alert"><div class="hd"><span class="ic">!</span>期貨不會自動轉倉</div><p>期貨商不會幫你把部位換到下個月，<em>沒有自己轉倉，部位就會在到期時結算掉</em>。</p></div>
 
     <h2 id="when">什麼時候要轉倉？</h2>
     <p>不同商品的到期規則不一樣，最晚要在什麼時候轉倉也不同：</p>
