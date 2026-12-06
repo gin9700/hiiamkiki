@@ -743,6 +743,15 @@ main i,main em,main cite,main address{font-style:normal}
 .pn-n{list-style:none;margin:40px auto 0;padding:24px 30px;max-width:1040px;background:#fff;border:1px solid #ece3d6;display:grid;gap:10px}
 .pn-n li{font-size:15px;line-height:1.85;color:#4f473f}
 .pn-n b{color:var(--gold);letter-spacing:.08em;margin-right:14px;font-weight:700}
+.cmp{margin:40px auto 0;max-width:1040px}
+.cmp h3{font-family:"Noto Serif TC",serif;font-size:22px;font-weight:600;text-align:center;margin:0 0 18px}
+.cmp table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #ece3d6;font-variant-numeric:tabular-nums}
+.cmp th,.cmp td{padding:13px 10px;text-align:center;border-bottom:1px solid #ece3d6;font-size:15px;white-space:nowrap}
+.cmp th{background:#efe6d8;font-weight:700;color:#4f473f;font-size:14px}
+.cmp td:first-child,.cmp th:first-child{text-align:left;padding-left:20px}
+.cmp tr.me td{background:#fbf3e4;font-weight:700;color:var(--red)}
+.cmp tr.me td:first-child{color:var(--ink)}
+.cmp .nt{font-size:13px;color:#7a7066;line-height:1.8;margin:12px 4px 0}
 .cmp-l{text-align:center;margin:34px 0 0}
 
 .mcf{background:#fbf8f3}
@@ -796,6 +805,7 @@ main i,main em,main cite,main address{font-style:normal}
  .tw{padding:30px 24px 26px}
  .pc strong{font-size:40px}
  .pn-n{padding:20px}.pn-n b{display:block;margin:0}
+ .cmp th,.cmp td{padding:10px 4px;font-size:13px}.cmp th{font-size:12px}.cmp td:first-child,.cmp th:first-child{padding-left:8px}.cmp .hm{display:none}
  .lim summary{padding:18px 20px;font-size:16px}.lim ol{padding:0 20px 22px 38px}
  .as li{gap:14px}
  .api-nav span{min-width:0;font-size:13px}
@@ -990,6 +1000,20 @@ document.addEventListener('DOMContentLoaded',function(){
    <li><b>購買期間</b>上限為一年，到期前三個月可提前續約。</li>
    <li><b>退費</b>若申請退費，已使用期間按原價 $1,200／月計算。</li>
   </ul>
+  <div class="cmp rv">
+   <h3>各家 MultiCharts 券商版費用比較</h3>
+   <table>
+    <thead><tr><th>期貨商</th><th>月</th><th>季</th><th>半年</th><th>年</th><th class="hm">年約月均</th><th>國外報價／月</th></tr></thead>
+    <tbody>
+    <tr class="me"><td>華南期貨</td><td>1,200</td><td>3,000</td><td>5,000</td><td>9,600</td><td class="hm">800</td><td>+250</td></tr>
+    <tr><td>元x期貨</td><td>1,500</td><td>3,300</td><td>6,300</td><td>12,000</td><td class="hm">1,000</td><td>+250</td></tr>
+    <tr><td>凱x期貨</td><td>1,500</td><td>3,300</td><td>6,300</td><td>12,000</td><td class="hm">1,000</td><td>+250</td></tr>
+    <tr><td>群x期貨</td><td>1,500</td><td>4,500</td><td>—</td><td>18,000</td><td class="hm">1,500</td><td>+250 起</td></tr>
+    <tr><td>統x期貨</td><td>1,500</td><td>3,600</td><td>6,000</td><td>10,800</td><td class="hm">900</td><td>未列</td></tr>
+    </tbody>
+   </table>
+   <p class="nt">單位：新台幣元。資料取自各期貨商官網公開資訊（2026 年 12 月查詢），「—」表示沒有該方案，「未列」表示官網未列出；實際費用與優惠以各期貨商公告為準。</p>
+  </div>
  </div>
 </section>
 
