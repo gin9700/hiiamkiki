@@ -73,3 +73,7 @@
 /trading-app    /tradetools/#app    301
 /trading-platforms/    /tradetools/#pc    301
 /trading-platforms    /tradetools/#pc    301
+
+# 舊文章 tradepayment 轉到入出金
+/tradepayment/    /deposit-withdraw/    301
+/tradepayment    /deposit-withdraw/    301
