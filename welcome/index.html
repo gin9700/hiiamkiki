@@ -41,9 +41,11 @@ p{margin:0 0 12px}
 .sn{display:inline-flex;align-items:center;gap:8px;font-weight:900;color:var(--red);margin-bottom:6px}
 .sn i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px}
 .apps{display:grid;gap:8px;margin:10px 0 12px}
-.app{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:center;background:#f8f2e8;border-radius:12px;padding:10px 12px}
+.app{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:8px;align-items:center;background:#f8f2e8;border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink)}
+.app em{font-style:normal;font-size:13px;font-weight:700;color:var(--gold);border:1.5px solid var(--gold);border-radius:999px;padding:4px 11px;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.app:active{background:#f1e6d4}
 .app span{font-size:13px;color:var(--muted);font-weight:700}
-.app b{font-size:16px}
+.app b{font-size:15px;white-space:nowrap}
 .alert{background:var(--warnbg);border:1.5px solid #f1c4b8;border-radius:14px;padding:14px 16px;margin:6px 0 14px}
 .alert .t{font-weight:900;color:var(--warn);margin-bottom:4px}
 .alert .big{font-size:20px;font-weight:900;color:var(--warn);line-height:1.5;margin:6px 0 0}
@@ -68,6 +70,15 @@ p{margin:0 0 12px}
 .links a{display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-height:84px;text-decoration:none;color:var(--ink);background:#f8f2e8;border:1px solid var(--line);border-radius:14px;padding:12px;font-weight:700;line-height:1.45}
 .links a span{font-size:12px;color:var(--red);font-weight:700}
 .links a:active{background:#f1e6d4}
+.aps{display:grid;gap:10px;margin:4px 0 14px}
+.ap{background:#f8f2e8;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.ap-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.ap-h span{font-size:12px;color:var(--muted);font-weight:700}
+.ap-h b{font-size:17px}
+.ap p{font-size:14px;color:#4a4038;margin:4px 0 10px;line-height:1.65}
+.dl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dl a{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:var(--gold);border:1.5px solid var(--gold);border-radius:999px;padding:4px 11px;text-decoration:none;white-space:nowrap}
+.dl a.more{border:0;color:var(--red);padding:4px 2px;margin-left:auto}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:560px;width:100%;margin:0 auto;padding:6px 16px calc(env(safe-area-inset-bottom,0px) + 12px)}
 .nav button{border:0;border-radius:999px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer;background:var(--paper);color:var(--ink);border:1px solid var(--line);min-width:104px}
 .nav button.nx{background:var(--red);color:#fff;border-color:var(--red)}
@@ -83,7 +94,7 @@ p{margin:0 0 12px}
 <body>
 <header class="top">
   <a href="/" aria-label="華南期貨 KiKi 首頁"><img src="/assets/home/logo-kiki-huanan-wide.webp" alt="謝雯菁 KiKi × 華南期貨" width="1333" height="163"></a>
-  <span class="cnt" id="cnt">1 / 6</span>
+  <span class="cnt" id="cnt">1 / 7</span>
 </header>
 <div class="bar"><i id="bar"></i></div>
 
@@ -99,7 +110,8 @@ p{margin:0 0 12px}
     <ul class="toc">
       <li><button type="button" data-go="2"><i>1</i>變更密碼、下載憑證<span>›</span></button></li>
       <li><button type="button" data-go="4"><i>2</i>入金<span>›</span></button></li>
-      <li><button type="button" data-go="5"><i>3</i>交易相關規則<span>›</span></button></li>
+      <li><button type="button" data-go="5"><i>3</i>App 介紹與下載<span>›</span></button></li>
+      <li><button type="button" data-go="6"><i>4</i>交易相關規則<span>›</span></button></li>
     </ul>
     <p class="hint">往左滑或點下方「下一頁」開始 →</p>
   </div></section>
@@ -115,8 +127,8 @@ p{margin:0 0 12px}
       <div class="sn"><i>2</i>Step 2</div>
       <p>請依作業系統到手機 APP 商店搜尋：</p>
       <div class="apps">
-        <div class="app"><span>Android</span><b>華南永昌G PHONE版</b></div>
-        <div class="app"><span>iOS</span><b>華南永昌綜合證券</b></div>
+        <a class="app" href="https://play.google.com/store/apps/details?id=com.hns&amp;hl=zh_TW" target="_blank" rel="noopener"><span>Android</span><b>華南永昌G PHONE版</b><em><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>下載</em></a>
+        <a class="app" href="https://apps.apple.com/tw/app/%E8%8F%AF%E5%8D%97%E6%B0%B8%E6%98%8C%E7%B6%9C%E5%90%88%E8%AD%89%E5%88%B8/id403185365" target="_blank" rel="noopener"><span>iOS</span><b>華南永昌綜合證券</b><em><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>下載</em></a>
       </div>
       <p>用密碼函的密碼登入，依照指示做<b>密碼變更</b>、<b>下載手機憑證</b>。</p>
     </div>
@@ -152,6 +164,25 @@ p{margin:0 0 12px}
 
   <section class="pg" id="p5"><div class="sheet">
     <span class="chap">CHAPTER 3</span>
+    <h2>App 介紹與下載</h2>
+    <p>華南期貨有多種手機 APP 可以下單，各由不同廠商維護，可以互為備援：</p>
+    <div class="aps">
+      <div class="ap">
+        <div class="ap-h"><span>三竹資訊</span><b>華南永昌證券</b></div>
+        <p>市面上最多券商合作的三竹系統，介面熟悉、上手快，可交易國內外期貨與證券。</p>
+        <div class="dl"><a href="https://apps.apple.com/tw/app/%E8%8F%AF%E5%8D%97%E6%B0%B8%E6%98%8C%E7%B6%9C%E5%90%88%E8%AD%89%E5%88%B8/id403185365" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>iOS</a><a href="https://play.google.com/store/apps/details?id=com.hns&amp;hl=zh_TW" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Android</a><a class="more" href="/huananapp/">完整介紹 ›</a></div>
+      </div>
+      <div class="ap">
+        <div class="ap-h"><span>艾揚資訊</span><b>華南 e 指贏</b></div>
+        <p>手機也能閃電觸價、雲端單、長效單，還有 TradingView 技術分析。</p>
+        <div class="dl"><a href="https://apps.apple.com/tw/app/%E8%8F%AF%E5%8D%97e%E6%8C%87%E8%B4%8F/id6511213622" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>iOS</a><a href="https://play.google.com/store/apps/details?id=com.huanan.x4&amp;hl=zh-TW" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Android</a><a class="more" href="/ewinapp/">完整介紹 ›</a></div>
+      </div>
+    </div>
+    <a class="btn gold" href="/tradetools/">電腦、手機下單軟體比較 →</a>
+  </div></section>
+
+  <section class="pg" id="p6"><div class="sheet">
+    <span class="chap">CHAPTER 4</span>
     <h2>交易相關規則</h2>
     <div class="links">
       <a href="/risk/">砍倉規定<span>請點 →</span></a>
@@ -165,7 +196,7 @@ p{margin:0 0 12px}
     </div>
   </div></section>
 
-  <section class="pg" id="p6"><div class="sheet cover">
+  <section class="pg" id="p7"><div class="sheet cover">
     <div class="ok">💬</div>
     <h2>有任何問題，隨時找 KiKi</h2>
     <p>交易、帳務、下單軟體都可以直接問我。</p>
