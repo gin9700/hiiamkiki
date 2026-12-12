@@ -78,6 +78,10 @@ p{margin:0 0 12px}
 .links a{display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-height:84px;text-decoration:none;color:var(--ink);background:#f8f2e8;border:1px solid var(--line);border-radius:14px;padding:12px;font-weight:700;line-height:1.45}
 .links a span{font-size:12px;color:var(--red);font-weight:700}
 .links a:active{background:#f1e6d4}
+.links a.shine{position:relative;overflow:hidden}
+.links a.shine::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(105deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.6) 30%,#fff 50%,rgba(255,255,255,.6) 70%,rgba(255,255,255,0) 100%);transform:skewX(-18deg);animation:shine 2.6s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%{left:-60%}35%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.links a.shine::after{animation:none;display:none}}
 .aps{display:grid;gap:10px;margin:4px 0 14px}
 .ap{background:#f8f2e8;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .ap-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
@@ -196,7 +200,7 @@ p{margin:0 0 12px}
     <span class="chap">CHAPTER 4</span>
     <h2>交易相關規則</h2>
     <div class="links">
-      <a href="/risk/">砍倉規定<span>請點 ›</span></a>
+      <a class="shine" href="/risk/">砍倉說明 (重要！)<span>請點 ›</span></a>
       <a href="/2022accountrule/">額度說明<span>請點 ›</span></a>
       <a href="/day-trading/">保證金減半的當沖申請<span>請點 ›</span></a>
       <a href="/ahtrade/#sign">盤後非豁免商品簽署<span>請點 ›</span></a>
