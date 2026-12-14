@@ -1069,8 +1069,8 @@ article h2{border-left-color:#5a3d7a}
         <tr><td>原始保證金</td><td><b>41,000</b></td><td><b>26,000</b></td></tr>
         <tr><td>維持保證金</td><td>32,000</td><td>20,000</td></tr>
         <tr><td>部位限制（自然人）</td><td colspan="2">8,000 口</td></tr>
-        <tr><td>2026/12/4 ETF 收盤價</td><td>23.13 元</td><td>13.30 元</td></tr>
-        <tr><td>一口契約價值</td><td>約 231,300 元</td><td>約 133,000 元</td></tr>
+        <tr><td>2026/12/14 ETF 收盤價</td><td>19.98 元</td><td>11.20 元</td></tr>
+        <tr><td>一口契約價值</td><td>約 199,800 元</td><td>約 112,000 元</td></tr>
       </tbody>
     </table></div>
     <p class="small upd">資料來源：臺灣期貨交易所主動式 ETF 期貨宣導講義（2026/12/2）、證交所收盤行情。保證金單位為新臺幣元／口，期交所會依市場波動調整，以最新公告為準。</p>
@@ -1096,16 +1096,16 @@ article h2{border-left-color:#5a3d7a}
     <h2 id="margin">保證金怎麼算</h2>
     <p>ETF 期貨的保證金是期交所用<b>契約價值 × 風險價格係數</b>算出來的，再公告成每口的固定金額。首波公告的金額：</p>
     <div class="formula">VX 原始保證金 41,000 元／維持 32,000 元<br>VY 原始保證金 26,000 元／維持 20,000 元</div>
-    <p>以 2026/12/4 收盤價試算，VX 一口契約價值約 23.1 萬，保證金 4.1 萬，大約是<b>契約價值的 18%</b>，槓桿約 5.6 倍。</p>
+    <p>以 2026/12/14 收盤價試算，VX 一口契約價值約 20 萬，保證金 4.1 萬，大約是<b>契約價值的 21%</b>，槓桿約 4.9 倍。</p>
     <h3 class="sub sqh">保證金試算</h3>
     <div class="calc" id="qcalc">
       <div class="calc-in">
-        <label>商品<select id="c-p"><option value="41000" data-mm="32000" data-s="23.13" selected>VX 主動統一台股增長</option><option value="26000" data-mm="20000" data-s="13.30">VY 主動復華未來50</option></select></label>
-        <label>ETF 價格（元）<input id="c-s" type="number" inputmode="decimal" value="23.13" min="0.01" step="0.01"></label>
+        <label>商品<select id="c-p"><option value="41000" data-mm="32000" data-s="19.98" selected>VX 主動統一台股增長</option><option value="26000" data-mm="20000" data-s="11.20">VY 主動復華未來50</option></select></label>
+        <label>ETF 價格（元）<input id="c-s" type="number" inputmode="decimal" value="19.98" min="0.01" step="0.01"></label>
         <label>口數<input id="c-n" type="number" inputmode="numeric" value="1" min="1"></label>
       </div>
       <div class="calc-out">
-        <div><span>契約價值</span><b id="c-v">231,300</b></div>
+        <div><span>契約價值</span><b id="c-v">199,800</b></div>
         <div class="big"><span>原始保證金</span><b id="c-m">41,000</b></div>
         <div><span>價格跳一檔</span><b id="c-t">100 元</b></div>
       </div>
@@ -1117,48 +1117,48 @@ article h2{border-left-color:#5a3d7a}
     <div class="tablewrap"><table class="tt cmp2">
       <thead><tr><th>項目</th><th>買 ETF 10 張</th><th>VX 期貨 1 口</th></tr></thead>
       <tbody>
-        <tr><td>需要的資金</td><td>全額約 231,300</td><td><b>保證金 41,000</b></td></tr>
+        <tr><td>需要的資金</td><td>全額約 199,800</td><td><b>保證金 41,000</b></td></tr>
         <tr><td>放空</td><td>要融券，看券源</td><td><b>直接賣出，不用借券</b></td></tr>
         <tr><td>交易稅</td><td>賣出時 0.1%</td><td><b>買賣各十萬分之二</b></td></tr>
-        <tr><td>配息</td><td>領現金配息</td><td>不領配息，除息時調整權益數</td></tr>
+        <tr><td>配息</td><td>領現金配息</td><td>不直接領現金，除息時<b>息值加進多單權益數</b></td></tr>
         <tr><td>到期</td><td>沒有到期日</td><td>有到期日，長抱要轉倉</td></tr>
       </tbody>
     </table></div>
     <h3 class="sub sqh">交易成本試算</h3>
-    <p>假設 00981A <b>23.13 元買進、23.63 元賣出</b>，每單位賺 0.5 元：</p>
+    <p>假設 00981A <b>19.98 元買進、20.48 元賣出</b>，每單位賺 0.5 元：</p>
     <div class="vs">
       <div class="vs-c">
         <span class="vs-t">ETF 10 張</span>
-        <b>證交稅 236 元</b>
-        <small>23.63 × 10,000 × 0.1%</small>
-        <small>手續費 0.1425%（以 4 折試算）買 131＋賣 134 ＝ 265 元</small>
-        <div class="vs-ex"><span>扣掉稅費後獲利</span><b class="up">＋4,499 元</b><span>投入 231,300，報酬約 1.9%</span></div>
+        <b>證交稅 205 元</b>
+        <small>20.48 × 10,000 × 0.1%</small>
+        <small>手續費 0.1425%（以 4 折試算）買 113＋賣 116 ＝ 229 元</small>
+        <div class="vs-ex"><span>扣掉稅費後獲利</span><b class="up">＋4,566 元</b><span>投入 199,800，報酬約 2.3%</span></div>
       </div>
       <div class="vs-mid">VS</div>
       <div class="vs-c hl">
         <span class="vs-t">VX 期貨 1 口</span>
-        <b>期交稅約 10 元</b>
-        <small>買 231,300 × 0.002% ≈ 5＋賣 236,300 × 0.002% ≈ 5</small>
+        <b>期交稅約 8 元</b>
+        <small>買 199,800 × 0.002% ≈ 4＋賣 204,800 × 0.002% ≈ 4</small>
         <small>手續費每口固定金額，<a href="https://line.me/ti/p/4zGcdXcFRZ" target="_blank" rel="noopener">問 KiKi 優惠</a></small>
-        <div class="vs-ex"><span>扣掉期交稅後獲利</span><b class="up">＋4,990 元</b><span>保證金 41,000，報酬約 12.2%（未扣手續費）</span></div>
+        <div class="vs-ex"><span>扣掉期交稅後獲利</span><b class="up">＋4,992 元</b><span>保證金 41,000，報酬約 12.2%（未扣手續費）</span></div>
       </div>
     </div>
-    <div class="note"><b>重點：</b>同樣的漲幅，期貨的稅負比較低，交易越頻繁差距越明顯。但期貨的報酬率被槓桿放大，<b>虧損也一樣會放大</b>，而且不領配息。</div>
+    <div class="note"><b>重點：</b>同樣的漲幅，期貨的稅負比較低，交易越頻繁差距越明顯。但期貨的報酬率被槓桿放大，<b>虧損也一樣會放大</b>。</div>
 
     <h2 id="risk">槓桿與風險</h2>
-    <p>以 VX、00981A 價格 23.13 元、持有 1 口多單為例：</p>
+    <p>以 VX、00981A 價格 19.98 元、持有 1 口多單為例：</p>
     <div class="tablewrap"><table class="tt cmp2">
       <thead><tr><th>00981A 走勢</th><th>1 口損益</th><th>佔保證金</th></tr></thead>
       <tbody>
-        <tr><td>上漲 1%（約 0.23 元）</td><td class="up">＋2,300</td><td class="up">＋5.6%</td></tr>
-        <tr><td>下跌 0.91 元（約 3.9%）</td><td class="dn">－9,100</td><td>跌破維持保證金</td></tr>
-        <tr><td>跌停 10%（約 2.31 元）</td><td class="dn">－23,100</td><td class="dn">－56%</td></tr>
+        <tr><td>上漲 1%（約 0.20 元）</td><td class="up">＋2,000</td><td class="up">＋4.9%</td></tr>
+        <tr><td>下跌 0.91 元（約 4.6%）</td><td class="dn" style="white-space:nowrap">－9,100</td><td>跌破維持保證金</td></tr>
+        <tr><td>跌停 10%（約 2.00 元）</td><td class="dn" style="white-space:nowrap">－20,000</td><td class="dn">－49%</td></tr>
       </tbody>
     </table></div>
-    <div class="tip" data-label="要注意">權益數低於<b>維持保證金 32,000 元</b>時會收到追繳通知；風險指標太低，期貨商會<b>代為沖銷</b>。只放剛好一口保證金的話，ETF 跌 4% 左右就會被追繳，建議多留一些備用資金。規則請看<a href="/risk/">風險砍倉說明</a>。</div>
+    <div class="tip" data-label="要注意">權益數低於<b>維持保證金 32,000 元</b>時會收到追繳通知；風險指標太低，期貨商會<b>代為沖銷</b>。只放剛好一口保證金的話，ETF 跌 4.5% 左右就會被追繳，建議多留一些備用資金。規則請看<a href="/risk/">風險砍倉說明</a>。</div>
 
     <h2 id="div">除息怎麼處理</h2>
-    <p>持有 ETF 期貨不會領到配息，但 ETF 除息時，期交所會做<b>契約調整</b>：開盤參考價扣掉息值，同時<b>買方權益數加上息值、賣方扣掉</b>，讓除息前後雙方的權益不變。商品代號、契約單位都不變。</p>
+    <p>ETF 期貨不會像 ETF 一樣由投信匯入現金配息，而是 ETF 除息時，期交所會做<b>契約調整</b>：開盤參考價扣掉息值，同時<b>買方權益數加上息值、賣方扣掉</b>。所以多單等於是<b>從權益數領到這筆息值</b>，空單則要付出。商品代號、契約單位都不變。</p>
     <p>期交所講義的例子：假設 00981A 除息，每單位配 <b>0.63 元</b>，前一天結算價 28.86 元：</p>
     <div class="tablewrap"><table class="tt cmp2">
       <thead><tr><th>項目</th><th>買方（多單）</th><th>賣方（空單）</th></tr></thead>
@@ -1169,7 +1169,7 @@ article h2{border-left-color:#5a3d7a}
         <tr><td>合計</td><td><b>0</b></td><td><b>0</b></td></tr>
       </tbody>
     </table></div>
-    <p class="small">例子中的價格與配息為期交所講義的假設數字，實際除息日和金額以投信公告、期交所契約調整公告為準。契約調整不是額外的配息收入，要跟期貨價格變動一起看整體損益。</p>
+    <p class="small">例子中的價格與配息為期交所講義的假設數字，實際除息日和金額以投信公告、期交所契約調整公告為準。多單權益數加上的息值，會跟除息後的價格下調互相抵銷，就像持有 ETF 領到配息、同時股價除息一樣，要一起看整體損益。</p>
 
     <h2 id="notice">交易前要知道的事</h2>
     <div class="rgrid ckb">
@@ -1196,7 +1196,7 @@ article h2{border-left-color:#5a3d7a}
       <details><summary>跟被動式 ETF 期貨有什麼不一樣？</summary><div class="acc"><p>交易制度沒有差異，交易時間、委託方式、保證金計算、除息調整都跟現在的 ETF 期貨一樣。差別在<b>標的</b>：被動式 ETF 追蹤指數，主動式 ETF 由經理人選股。</p></div></details>
       <details><summary>之後還會有其他主動式 ETF 期貨嗎？</summary><div class="acc"><p>期交所會<b>每季評選</b>符合選股標準的主動式 ETF，再依市場需求審定公告。新上市的名單可以到期交所「<a href="https://www.taifex.com.tw/cht/2/stockLists" target="_blank" rel="noopener">股票期貨標的證券名單</a>」查詢。</p></div></details>
     </div>
-    <p class="small upd">資料來源：臺灣期貨交易所主動式 ETF 期貨宣導專區、問題與解答，2026/12/5 查詢。試算以 2026/12/4 收盤價計算，僅供參考。</p>
+    <p class="small upd">資料來源：臺灣期貨交易所主動式 ETF 期貨宣導專區、問題與解答，2026/12/5 查詢。試算以 2026/12/14 收盤價計算，僅供參考。</p>
 
     <div class="share">
       <span class="share-t">覺得有幫助？分享給朋友</span>
