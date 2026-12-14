@@ -469,6 +469,7 @@ mark{background:linear-gradient(transparent 55%,#f8dfb8 55%);color:inherit;font-
 .deptable td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:middle}
 .deptable{border-style:hidden}
 .deptable th,.deptable td{border:1px solid var(--line)}
+.deptable tr.fx td:nth-last-child(-n+2){background:#fcfbf8}
 .deptable code{font-family:inherit;font-weight:900;font-size:16px;color:var(--navy);letter-spacing:.03em}
 .timecards,.batches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px}
 .tc,.bt{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:4px;background:#fff}
@@ -777,11 +778,11 @@ html,body{margin:0}
         <thead><tr><th>銀行</th><th>分行</th><th>類別</th><th>轉帳帳號</th></tr></thead>
         <tbody>
           <tr><td rowspan="2"><b>008</b> 華南銀行</td><td rowspan="2">民生分行</td><td>國內期貨</td><td><code>96600</code> + 期貨帳號 7 碼</td></tr>
-          <tr><td>國外期貨</td><td><code>96210</code> + 期貨帳號 7 碼</td></tr>
+          <tr class="fx"><td>國外期貨</td><td><code>96210</code> + 期貨帳號 7 碼</td></tr>
           <tr><td rowspan="2"><b>013</b> 國泰世華</td><td>南京東路分行</td><td>國內期貨</td><td><code>9393</code> + 期貨帳號 7 碼</td></tr>
-          <tr><td>復興分行</td><td>國外期貨</td><td><code>9345</code> + 期貨帳號 7 碼</td></tr>
+          <tr class="fx"><td>復興分行</td><td>國外期貨</td><td><code>9345</code> + 期貨帳號 7 碼</td></tr>
           <tr><td rowspan="2"><b>822</b> 中國信託</td><td>市府分行／營業部</td><td>國內期貨</td><td><code>98918</code> + 期貨帳號 7 碼</td></tr>
-          <tr><td>營業部</td><td>國外期貨</td><td><code>98352</code> + 期貨帳號 7 碼</td></tr>
+          <tr class="fx"><td>營業部</td><td>國外期貨</td><td><code>98352</code> + 期貨帳號 7 碼</td></tr>
           <tr><td><b>812</b> 台新銀行</td><td>建北分行</td><td>國內期貨</td><td><code>9987000</code> + 期貨帳號 7 碼</td></tr>
           <tr><td><b>050</b> 台灣企銀</td><td>松山分行</td><td>國內期貨</td><td><code>9900140</code> + 期貨帳號 7 碼</td></tr>
         </tbody>
