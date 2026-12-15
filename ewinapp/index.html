@@ -846,9 +846,14 @@ html,body{margin:0}
 
     <div class="fcard col">
       <div class="fcard-txt"><span class="fno">特色 05</span><h3 id="f5">TradingView 技術分析</h3>
-        <p>採用 TradingView 基礎技術分析，內含多種技術指標，還有<b>日期跳轉</b>功能，可以直接跳到指定日期看 K 棒，不用一直往右滑。</p>
+        <p>採用 TradingView 基礎技術分析：</p>
+        <ol class="circle">
+          <li>內含多種技術指標</li>
+          <li><b>日期跳轉</b>：可以直接跳到指定日期看 K 棒，不用一直往右滑</li>
+          <li><b>委託價格線</b>：可以點擊刪改價<br><b>部位的成本線</b>：可以直接點擊下單<br>（若覺得會影響看 K 棒也可以關掉）</li>
+        </ol>
       </div>
-      <div class="slider" data-prefix="tvx" data-count="2" data-w="471" data-h="1024" data-caps="技術分析畫面|日期跳轉"></div>
+      <div class="slider" data-prefix="tvx" data-v="2" data-count="4" data-w="471" data-h="1024" data-caps="技術分析畫面|日期跳轉|委託價格線、部位成本線|關掉價格線"></div>
     </div>
 
     <div class="fcard col">
@@ -961,7 +966,7 @@ document.querySelectorAll('.slider').forEach(s => {
   track.setAttribute('aria-label', '步驟截圖，可左右滑動');
   for (let i = 1; i <= n; i++) {
     const f = document.createElement('figure'); f.className = 'slide';
-    const img = new Image(); img.src = `img/${pre}${i + st - 1}.webp`; img.loading = 'lazy'; img.width = iw; img.height = ih; img.style.aspectRatio = iw + '/' + ih;
+    const img = new Image(); img.src = `img/${pre}${i + st - 1}.webp` + (s.dataset.v ? `?v=${s.dataset.v}` : ''); img.loading = 'lazy'; img.width = iw; img.height = ih; img.style.aspectRatio = iw + '/' + ih;
     img.alt = caps[i - 1] || `步驟畫面 ${i}`; f.append(img);
     if (caps[i - 1]) { const c = document.createElement('figcaption'); c.textContent = caps[i - 1]; f.append(c); }
     track.append(f);
