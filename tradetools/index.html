@@ -654,6 +654,7 @@ main i,main em,main cite,main address{font-style:normal}
 .algo-in{display:flex;align-items:center;justify-content:space-between;gap:40px;padding-block:44px;border-top:1px solid #d9ccb8;border-bottom:1px solid #d9ccb8}
 .algo h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(24px,2.6vw,32px);margin:6px 0 8px}
 .algo p{margin:0;color:#6b6157;max-width:40em}
+.algo-lk{display:flex;flex-direction:column;gap:14px;flex:none}
 
 @media(max-width:980px){
  .sw3{grid-template-columns:1fr;max-width:560px;margin:0 auto}
@@ -892,8 +893,8 @@ document.addEventListener('DOMContentLoaded',function(){
 
 <section class="sec algo">
  <div class="w algo-in rv">
-  <div><span class="eb">Algorithmic Trading</span><h2>想做程式交易？</h2><p>華南期貨也提供 MultiCharts 券商版與報價、下單 API，讓您的策略自動執行。</p></div>
-  <a class="lk" href="/multicharts-api/">了解程式交易</a>
+  <div><span class="eb">Algorithmic Trading</span><h2>想做程式交易？</h2><p>華南期貨也提供 MultiCharts 券商版與報價、下單 API，讓您的策略自動執行。不會寫程式也可以用 AI 程式交易。</p></div>
+  <div class="algo-lk"><a class="lk" href="/multicharts-api/">了解程式交易</a><a class="lk" href="/qutorion/">AI 程式交易（華南期投贏）</a></div>
  </div>
 </section>
 

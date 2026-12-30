@@ -728,6 +728,9 @@ main i,main em,main cite,main address{font-style:normal}
 .tw b{font-family:"Noto Serif TC",serif;font-size:26px;margin:4px 0 14px}
 .tw p{margin:0 0 26px;color:#5b524a;line-height:1.95;flex:1}
 .tw .lk{font-style:normal;align-self:flex-start}
+.two.three{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1180px;gap:24px}
+.two.three .tw{padding:34px 28px 30px}
+@media(max-width:900px){.two.three{grid-template-columns:minmax(0,1fr)}}
 
 .mcp{background:var(--bg)}
 .pr4c{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;max-width:1040px;margin:0 auto}
@@ -970,8 +973,8 @@ document.addEventListener('DOMContentLoaded',function(){
 
 <section class="sec mcw">
  <div class="w">
-  <div class="hd2 rv"><span class="eb">Two Ways</span><h2>兩種程式交易方式</h2></div>
-  <div class="two">
+  <div class="hd2 rv"><span class="eb">Two Ways</span><h2>三種程式交易方式</h2></div>
+  <div class="two three">
    <a class="tw rv" href="#multicharts">
     <span class="eb">MultiCharts</span><b>MultiCharts 券商版</b>
     <p>市面上最多人使用的程式交易平台。券商版租用費用比專業版優惠，適合想用現成平台撰寫、回測策略的人。</p>
@@ -981,6 +984,11 @@ document.addEventListener('DOMContentLoaded',function(){
     <span class="eb">API</span><b>華南期貨 API</b>
     <p>用自己撰寫的程式串接報價與下單，適合會寫程式、想完全自訂交易系統的人。</p>
     <i class="lk">看 API 申請流程</i>
+   </a>
+   <a class="tw rv" href="/qutorion/">
+    <span class="eb">AI</span><b>AI 程式交易：華南期投贏</b>
+    <p>不會寫程式也能用。用中文描述交易想法，AI 幫你寫策略、跑回測，再接到期貨自動下單。</p>
+    <i class="lk">看華南期投贏 Qutorion</i>
    </a>
   </div>
  </div>
