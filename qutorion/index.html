@@ -939,19 +939,27 @@ article h2{border-left-color:#1f5f8b}
 .flow4 li span{font-size:14.5px;line-height:1.75}
 @media (max-width:760px){.flow4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:420px){.flow4{grid-template-columns:minmax(0,1fr)}}
-.chat{background:var(--sky);border-radius:14px;padding:14px 16px;margin:0 0 20px;display:flex;flex-direction:column;gap:10px}
-.chat p{margin:0;max-width:88%;padding:10px 14px;border-radius:14px;font-size:15px;line-height:1.7}
-.chat .me{align-self:flex-end;background:var(--theme);color:#fff;border-bottom-right-radius:4px}
-.chat .ai{align-self:flex-start;background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px}
-.chat small{display:block;font-size:12px;opacity:.7;margin-bottom:2px}
-.chat.anim p{display:none}.chat.anim p.on{display:block;animation:cin .35s ease-out}
-@keyframes cin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.chat .dots{display:inline-flex;gap:4px;padding:4px 0}.chat .dots i{width:7px;height:7px;border-radius:50%;background:#9fb3c4;animation:cdot 1s infinite}
-.chat .dots i:nth-child(2){animation-delay:.15s}.chat .dots i:nth-child(3){animation-delay:.3s}
-@keyframes cdot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
-.chat .tcur::after{content:"";display:inline-block;width:2px;height:1em;background:currentColor;margin-left:2px;vertical-align:-2px;animation:cblink .8s steps(1) infinite}
+.qbox{background:#1e1e1e;color:#d4d4d4;border:1px solid #3a3a3a;border-radius:10px;margin:0 0 20px;font-size:14.5px;line-height:1.7;overflow:hidden;display:flex;flex-direction:column}
+.qh{padding:10px 14px 2px;font-size:16px;color:#e6e6e6;letter-spacing:.5px}.qlogo i{font-style:normal;color:#9a9a9a;font-size:13px}
+.qs{display:flex;justify-content:space-between;align-items:center;padding:2px 14px 8px;font-size:13.5px;color:#cfcfcf;border-bottom:1px solid #2c2c2c}
+.qic{display:flex;gap:12px;color:#a8a8a8}
+.qm{display:flex;flex-direction:column;gap:9px;padding:14px;height:430px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#444 transparent}
+.qm .me{align-self:flex-end;max-width:86%;margin:0 0 4px;background:#3a3a3a;color:#e8e8e8;padding:6px 12px;border-radius:8px}
+.qm .st{border:1px solid #3c3c3c;border-radius:6px;padding:3px 10px;color:#cfcfcf;font-size:13.5px}
+.qm .st::before{content:"✓";display:inline-block;width:1.4em;color:#8fd18f}
+.qm .st.run::before{content:"";width:11px;height:11px;margin-right:calc(1.4em - 11px);border:2px solid #666;border-top-color:#dcdcdc;border-radius:50%;vertical-align:-1px;animation:qspin .7s linear infinite}
+@keyframes qspin{to{transform:rotate(360deg)}}
+.qm .ai{color:#e2e2e2}.qm .ai span,.qm .ai b{display:block}.qm .ai b{color:#fff;margin-top:6px}
+.qin{position:relative;margin:0 12px;border:1px solid #3e6fb0;border-bottom:0;border-radius:8px 8px 0 0;padding:8px 10px;min-height:58px;font-size:13.5px;color:#e6e6e6}
+.qph{color:#8a8a8a}.qtx:not(:empty)+.qph{display:none}
+.qf{display:flex;gap:22px;margin:0 12px 12px;border:1px solid #3e6fb0;border-top:0;border-radius:0 0 8px 8px;padding:2px 10px 6px;font-size:12.5px;color:#bdbdbd}
+.qbox.anim .qm>*{display:none}.qbox.anim .qm>.on{display:block;animation:cin .3s ease-out}
+.qbox.anim .ai span,.qbox.anim .ai b{visibility:hidden}.qbox.anim .ai .vis{visibility:visible}
+@keyframes cin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.qbox .tcur::after{content:"";display:inline-block;width:2px;height:1em;background:currentColor;margin-left:2px;vertical-align:-2px;animation:cblink .8s steps(1) infinite}
 @keyframes cblink{50%{opacity:0}}
-.chat-re{align-self:center;font:inherit;font-size:13.5px;font-weight:700;color:var(--theme);background:#fff;border:1.5px solid #cfe0ec;border-radius:999px;padding:5px 14px;cursor:pointer}
+.chat-re{align-self:center;margin:0 0 12px;font:inherit;font-size:13px;font-weight:700;color:#e6e6e6;background:transparent;border:1.5px solid #4a4a4a;border-radius:999px;padding:4px 14px;cursor:pointer}
+@media(max-width:600px){.qm{height:400px}}
 .apply{list-style:none;counter-reset:a;margin:0 0 20px;padding:0;display:flex;flex-direction:column;gap:10px}
 .apply li{counter-increment:a;position:relative;padding:12px 14px 12px 54px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:15.5px;line-height:1.75}
 .apply li::before{content:counter(a);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--theme);color:#fff;font-weight:900;display:grid;place-items:center;font-size:14px}
@@ -1097,11 +1105,21 @@ article h2{border-left-color:#1f5f8b}
     <h2 id="what">什麼是華南期投贏 Qutorion（AI 程式交易平台）</h2>
     <figure class="kv"><picture><source media="(max-width:600px)" srcset="img/kv-m.webp" width="767" height="830"><img src="img/kv.webp" alt="華南期投贏 Qutorion：華南期貨客戶免費體驗 2027/1/1～2/28" width="1200" height="675"></picture><figcaption>圖片來源：華南期貨官方活動頁</figcaption></figure>
     <p>華南期投贏 Qutorion 是華南期貨推出的 <b>AI 量化交易平台</b>，可以把它想成一位「AI 量化工程師」：你用中文說出交易想法，AI 幫你寫成策略程式、跑完回測、分析績效，最後一鍵串接自動下單。</p>
-    <div class="chat" id="qchat">
-      <p class="me"><small>你</small><span>幫我寫一個突破策略，台指期 5 分 K，突破前 20 根高點就做多。</span></p>
-      <p class="ai"><small>AI</small><span>好的！想請你再確認幾件事：只做多還是也要做空？停損停利怎麼設？回測要從哪一天開始？</span></p>
-      <p class="me"><small>你</small><span>只做多，停損 50 點，回測從 2024 年 1 月開始。</span></p>
-      <p class="ai"><small>AI</small><span>收到！策略程式寫好了，正在幫你自動回測，完成後就能看績效報告 📊</span></p>
+    <div class="qbox" id="qchat">
+      <div class="qh"><span class="qlogo">✦ Qutorion <i>⌄</i></span></div>
+      <div class="qs"><span>撰寫突破策略</span><span class="qic"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span></div>
+      <div class="qm">
+        <p class="me">幫我寫一個突破策略，台指期 5 分 K，突破前 20 根高點就做多。</p>
+        <div class="st">參考「策略撰寫」指南</div>
+        <div class="st">搜尋指標「Highest」</div>
+        <div class="ai"><span>好的！建議用「收盤突破前 20 根 K 棒最高點」當進場訊號。</span><b>需要你確認：</b><span>1. 只做多，還是也要做空？</span><span>2. 停損、停利怎麼設？</span><span>3. 回測要從哪一天開始？</span></div>
+        <p class="me">只做多，停損 50 點，回測從 2024 年 1 月開始。</p>
+        <div class="st">撰寫策略程式</div>
+        <div class="st">執行回測</div>
+        <div class="ai"><span>策略程式寫好了，回測也跑完了！可以打開績效報告，看看獲利、最大回落和勝率。</span></div>
+      </div>
+      <div class="qin"><span class="qtx"></span><span class="qph">輸入訊息…(Enter 送出，Shift+Enter 換行)</span></div>
+      <div class="qf"><span>default-model</span><span>Low</span></div>
       <button type="button" class="chat-re" hidden>↻ 再看一次</button>
     </div>
     <p class="small">以上對話是示意，實際畫面與 AI 回覆以系統為準。</p>
@@ -1314,17 +1332,21 @@ document.addEventListener('DOMContentLoaded',function(){
 (function(){
 var c=document.getElementById('qchat');if(!c||!('IntersectionObserver' in window))return;
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var ps=[].slice.call(c.querySelectorAll('p')),T=ps.map(function(p){return p.querySelector('span').textContent}),re=c.querySelector('.chat-re'),run=0;
-function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
-async function type(sp,t,id,sp2){sp.textContent='';sp.classList.add('tcur');for(var i=0;i<t.length;i++){if(id!==run)return;sp.textContent+=t[i];await wait(sp2)}sp.classList.remove('tcur')}
-async function play(){var id=++run;c.classList.add('anim');re.hidden=true;ps.forEach(function(p){p.classList.remove('on')});
- for(var k=0;k<ps.length;k++){if(id!==run)return;var p=ps[k],sp=p.querySelector('span');
-  if(p.classList.contains('ai')){sp.innerHTML='<span class="dots"><i></i><i></i><i></i></span>';p.classList.add('on');await wait(1100);if(id!==run)return;await type(sp,T[k],id,28)}
-  else{sp.textContent='';p.classList.add('on');await wait(250);await type(sp,T[k],id,55)}
-  await wait(500)}
+var m=c.querySelector('.qm'),it=[].slice.call(m.children),tx=c.querySelector('.qtx'),re=c.querySelector('.chat-re'),run=0;
+var T=it.map(function(e){return e.classList.contains('me')?e.textContent:''});
+function w(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function bot(){m.scrollTop=m.scrollHeight}
+async function type(el,t,id,sp){el.textContent='';el.classList.add('tcur');for(var i=0;i<t.length;i++){if(id!==run)return false;el.textContent+=t[i];if(i%4==0)bot();await w(sp)}el.classList.remove('tcur');return true}
+async function play(){var id=++run;c.classList.add('anim');re.hidden=true;tx.textContent='';m.scrollTop=0;
+ it.forEach(function(e){e.classList.remove('on','run');[].forEach.call(e.querySelectorAll('span,b'),function(x){x.classList.remove('vis')})});
+ for(var k=0;k<it.length;k++){var e=it[k];if(id!==run)return;
+  if(e.classList.contains('me')){await w(500);if(!await type(tx,T[k],id,45))return;await w(350);tx.textContent='';e.classList.add('on')}
+  else if(e.classList.contains('st')){e.classList.add('run','on');bot();await w(900);e.classList.remove('run')}
+  else{e.classList.add('on');var ls=e.querySelectorAll('span,b');for(var j=0;j<ls.length;j++){var l=ls[j],t=l.textContent;l.classList.add('vis');if(!await type(l,t,id,22))return}}
+  bot();await w(400)}
  if(id===run)re.hidden=false}
 re.addEventListener('click',play);
-var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();play()}},{threshold:.5});
+var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();play()}},{threshold:.4});
 c.classList.add('anim');io.observe(c);
 })();
 </script>
